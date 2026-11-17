@@ -1,0 +1,90 @@
+# Garamont 1592: Garamont romans + Granjon italics from the Berner specimens
+
+The same method as `N:\Claude Work\Caslon 1734`: fonts measured from printed impressions,
+never drawn. See `SURVEY.md` for the sources and the reasons for the pilot.
+
+## Sources (ground truth)
+- `source/specimens/berner1592_UBFfm_7499396.jpg`: Conrad Berner's 1592 specimen,
+  UB Frankfurt (urn:nbn:de:hebis:30:2-246255), 400 ppi colour (confirmed by the library; archival TIFFs in UB_Frankfurt_7499387+10875802).
+- `source/specimens/berner1622_UBFfm_10865369.jpg`: Johann Berner's 1622 specimen,
+  same library (VD17 30:760659A), 400 ppi. The Cicero blocks are a **different setting**
+  of the same type (other line breaks, "mihi" for "michi"), so each copy has its own
+  transcription.
+
+## Fonts and coverage (Nov 13 2026)
+`fonts/` holds each face in two versions: clean and `Impression` (the averaged printed impression).
+TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`). The fonts are not installed.
+- **Parangon and Garamond:** from the 1592/1622 Berner sheets only. The italics are TIFF builds.
+- **S. Augustin and Cicero (v6):** the sheets plus letters averaged from books printed in the same type, used only
+  for letters the sheet lacks or shows ≤ 3 times. S. Augustin uses Fludd 1617 and Egenolff 1571; Cicero uses Bringer 1613
+  (all 607 pages). Letters judged wrong by eye are in `work/bk6/reject_*.json`. Pre-merge fonts: `work/_before_v6_merge_nov5/`.
+
+| Face | Glyphs | Capitals | Lowercase missing | Figures | Other | Ligatures, alternates |
+|---|---|---|---|---|---|---|
+| Parangon roman | 38 | ADEIOS | jkwxyz | – | & , - . æ ſ | ct ſt ſſ, m/n/t alternates |
+| Parangon italic | 36 | EJMQ | kwxyz | – | & , - . ſ | ct ſt ſſ, swash A M N |
+| S. Augustin roman | 68 | ABCDEFGHILMNOPQRSTUVX | kw | 2 7 | & ) , - . : ; ? à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi, q alternate |
+| S. Augustin italic | 42 | AIMNQV | jkwz | – | , - . ? à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
+| Cicero roman | 62 | ABCDFGHILMNOPQRSTVX | jkw | 2 7 | & ) , - . ; à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi |
+| Cicero italic | 41 | AEIMV | jkwz | – | & , - . à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
+| Garamond roman | 28 | EI | jklwyz | – | & , . æ ſ | ſt |
+| Garamond italic | 27 | OQ | fhjkwxyz | – | & , . ſ | ct ſt, & alternate |
+
+J, U, W, K, k and w were barely used in Latin of the 1590s (I and V stood for J and U), so their absence is
+authentic. The italic capitals are few because the sheets show few, and the books set upright roman capitals in
+italic text. Vervliet records that Granjon's early S. Augustin italic was issued with upright capitals, so those may
+be original; they are held back for now.
+
+**Sheet mis-cuts fixed (Nov 13 2026).** The sheets had mis-cut some letters (S. Augustin roman ſi = "di", ſt = "ta",
+g = "af", J = "u"; S. Augustin italic g, period and ſ; Cicero italic fi = a fragment, j = "lij", ct = "un").
+- Those sheet labels are now ignored (`sheet_drop` in configs/v6) and the books supply the letters. The books were
+  re-harvested against templates cleared of the mis-cuts (`work/*_avg3c`, `work/book_harvest_v7`); the old templates
+  had rejected the books' real letters.
+- The roman g comes from the sources that print its lower bowl solidly: Egenolff for S. Augustin, the sheet for Cicero.
+- Where no good book letter exists, the glyph is left out (`scripts/reject_glyphs.json`): S. Augustin roman J,
+  Cicero roman J, Cicero italic j. Cicero italic fi has no good book impression either, so text sets f + i.
+- Fonts before this fix: `work/_fonts_before_misscut_fix_nov13/`.
+
+**Known remaining flaws:** the S. Augustin roman g reaches about 72% of p's depth (a full roman g reaches nearly p's);
+the Cicero roman has a slightly wide space before X.
+
+**Size check:** body sizes in Vervliet's measure (20 lines, mm) agree with his size classes. Cicero 82.2 (Pica 82),
+S. Augustin 95–97 (English 89–98), Garamond 67–69 (Long Primer 65–67), Parangon 128 (Paragon 130).
+
+## Pilot: Cicero roman (Garamont) + Cicero italic (Granjon)
+
+### 1. Block preparation (`scripts/prep_block.py`, `configs/blocks.json`)
+Each block is cut from its sheet, then:
+1. Areas that must not be read are blanked: the inserted Greek, the letterspaced
+   IEHOVAH, torn or repaired areas, and the borders.
+2. The block is resampled to 600 ppi. The Caslon scripts' pixel constants (gaps,
+   smoothing, line spacing) were tuned at 600 ppi, so they then apply unchanged. The
+   Cicero body comes out at ~97 px, between Caslon's Pica and English.
+3. It is deskewed, using rotations measured by cross-correlating the left and right
+   ink profiles: 1592 roman −0.35°, 1592 italic +0.35°, 1622 roman 1.7°, 1622 italic
+   2.8°. Residual offset ≤ 1 px across the block.
+4. Italics are sheared upright at 13.5°, the angle measured on the undamaged 1592
+   block and used for both.
+
+Blanks in `blank_out` are in output pixels. `blank_ref` records the geometry they were
+drawn on, so they stay on the same ink if the rotation changes.
+
+Excluded on purpose:
+- The note line under the 1592 italic ("Est & hæc melioris nota Litera Currens
+  Ciceroniana … vulgo Scolasticalis …"). It announces a *different* Granjon Cicero
+  italic.
+- IEHOVAH, which is set in spaced capitals.
+- The Greek, and the torn starts of the 1622 italic lines.
+
+### 2. Transcriptions (`transcriptions/cicero_*_{1592,1622}.txt`)
+- Sorts identified at full size: roman {ſi}; italic {ſi} {ſſi} {ſt} {ct} {fi}.
+- Swash capitals are separate glyphs, `{M.sw}` and `{N.sw}`, named M.swsh and N.swsh.
+- Where a word space is narrower than the gaps inside words (e.g. 1622 "longeaberisab",
+  "doctiàIehouah,"), the words are written joined. Forced alignment places the letters
+  either way. Joining only avoids a wrong word split.
+
+### 3. Changes to the Caslon scripts
+- `run_size.py`: `trans` may be a per-copy dict.
+- `glyphnames.py`: à, and `.sw` swash names.
+- `build.py`: the font description names these sources.
+- Configs use `no_alpha_merge`, because the Berner sheet has no alphabet lines.

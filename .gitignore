@@ -1,0 +1,16 @@
+# Private backup of the Garamont revival: code, configs, transcriptions, fonts and notes only.
+# Scans (source/, Additional Source Materials/, UB_Frankfurt*), work files and proofs stay local.
+/*
+!/.gitignore
+!/*.md
+!/scripts/
+!/configs/
+!/transcriptions/
+!/fonts/
+!/work/
+/work/*
+!/work/bk6/
+/work/bk6/*
+!/work/bk6/reject_*.json
+__pycache__/
+*.pyc

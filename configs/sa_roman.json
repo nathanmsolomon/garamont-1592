@@ -1,0 +1,31 @@
+{
+ "name": "sa_roman",
+ "family": "Garamont 1592 S. Augustin",
+ "style": "Roman",
+ "trans": {
+  "0": "transcriptions/saugustin_roman_1592.txt",
+  "1": "transcriptions/saugustin_roman_1622.txt"
+ },
+ "images": {
+  "0": "work/sa_rom_p0.png",
+  "1": "work/sa_rom_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   3366,
+   651
+  ],
+  "1": [
+   0,
+   0,
+   3231,
+   543
+  ]
+ },
+ "ntext": 6,
+ "no_alpha_merge": true,
+ "rounds": 3,
+ "synth": "ſi:ſ+i,ſt:ſ+t,ffi:f+f+i,ct:c+t,q.alt:q"
+}

@@ -1,0 +1,31 @@
+{
+ "name": "ga_roman",
+ "family": "Garamont 1592 Garamond",
+ "style": "Roman",
+ "trans": {
+  "0": "transcriptions/garamond_roman_1592.txt",
+  "1": "transcriptions/garamond_roman_1622.txt"
+ },
+ "images": {
+  "0": "work/ga_rom_p0.png",
+  "1": "work/ga_rom_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   3366,
+   337
+  ],
+  "1": [
+   0,
+   0,
+   3271,
+   429
+  ]
+ },
+ "ntext": 4,
+ "no_alpha_merge": true,
+ "rounds": 3,
+ "synth": "ſt:ſ+t,ct:c+t"
+}

@@ -1,0 +1,35 @@
+{
+ "name": "par_italic",
+ "family": "Garamont 1592 Parangon",
+ "style": "Italic",
+ "trans": {
+  "0": "transcriptions/parangon_italic_1592.txt",
+  "1": "transcriptions/parangon_italic_1622.txt"
+ },
+ "images": {
+  "0": "work/par_ital_p0.png",
+  "1": "work/par_ital_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   3549,
+   1203
+  ],
+  "1": [
+   0,
+   0,
+   3460,
+   1000
+  ]
+ },
+ "ntext": 7,
+ "no_alpha_merge": true,
+ "rounds": 3,
+ "slant": 15.25,
+ "skip_segment": true,
+ "start_avg": "work/cic_italic_avg3",
+ "borrow": "&!:work/cic_italic_avg3:1.597,&.alt!:work/cic_italic_avg3:1.597,-!:work/cic_italic_avg3:1.597,.!:work/cic_italic_avg3:1.597,A!:work/cic_italic_avg3:1.597,E!:work/cic_italic_avg3:1.597,I!:work/cic_italic_avg3:1.597,M!:work/cic_italic_avg3:1.597,M.sw!:work/cic_italic_avg3:1.597,V!:work/cic_italic_avg3:1.597,a!:work/cic_italic_avg3:1.597,b!:work/cic_italic_avg3:1.597,c!:work/cic_italic_avg3:1.597,ct!:work/cic_italic_avg3:1.597,d!:work/cic_italic_avg3:1.597,e!:work/cic_italic_avg3:1.597,f!:work/cic_italic_avg3:1.597,fi!:work/cic_italic_avg3:1.597,g!:work/cic_italic_avg3:1.597,i!:work/cic_italic_avg3:1.597,j!:work/cic_italic_avg3:1.597,l!:work/cic_italic_avg3:1.597,m!:work/cic_italic_avg3:1.597,n!:work/cic_italic_avg3:1.597,o!:work/cic_italic_avg3:1.597,p!:work/cic_italic_avg3:1.597,q!:work/cic_italic_avg3:1.597,r!:work/cic_italic_avg3:1.597,s!:work/cic_italic_avg3:1.597,t!:work/cic_italic_avg3:1.597,u!:work/cic_italic_avg3:1.597,x!:work/cic_italic_avg3:1.597,à!:work/cic_italic_avg3:1.597,ſ!:work/cic_italic_avg3:1.597,ſi!:work/cic_italic_avg3:1.597,ſt!:work/cic_italic_avg3:1.597,ſſi!:work/cic_italic_avg3:1.597",
+ "synth": "ſt:ſ+t,ct:c+t,ſſ:ſ+ſ,e.alt:e,v:u,h:b,N.sw:M.sw,A.sw:A,Q:o,J:I"
+}

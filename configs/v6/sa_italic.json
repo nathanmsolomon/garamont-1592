@@ -1,0 +1,46 @@
+{
+ "name": "sa_italic",
+ "family": "Garamont 1592 S. Augustin",
+ "style": "Italic",
+ "trans": {
+  "0": "transcriptions/saugustin_italic_1592.txt",
+  "1": "transcriptions/saugustin_italic_1622.txt"
+ },
+ "images": {
+  "0": "work/sa_ital_p0.png",
+  "1": "work/sa_ital_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   3359,
+   452
+  ],
+  "1": [
+   0,
+   0,
+   3093,
+   500
+  ]
+ },
+ "ntext": 4,
+ "no_alpha_merge": true,
+ "rounds": 3,
+ "synth": "ct:c+t,v:u,h:b,A.sw:A,O:o,Q:o",
+ "slant": 13.5,
+ "skip_segment": true,
+ "start_avg": "work/cic_italic_avg3",
+ "borrow": "&!:work/cic_italic_avg3:1.167,&.alt!:work/cic_italic_avg3:1.167,-!:work/cic_italic_avg3:1.167,.!:work/cic_italic_avg3:1.167,A!:work/cic_italic_avg3:1.167,E!:work/cic_italic_avg3:1.167,I!:work/cic_italic_avg3:1.167,M!:work/cic_italic_avg3:1.167,M.sw!:work/cic_italic_avg3:1.167,V!:work/cic_italic_avg3:1.167,a!:work/cic_italic_avg3:1.167,b!:work/cic_italic_avg3:1.167,c!:work/cic_italic_avg3:1.167,ct!:work/cic_italic_avg3:1.167,d!:work/cic_italic_avg3:1.167,e!:work/cic_italic_avg3:1.167,f!:work/cic_italic_avg3:1.167,fi!:work/cic_italic_avg3:1.167,g!:work/cic_italic_avg3:1.167,i!:work/cic_italic_avg3:1.167,j!:work/cic_italic_avg3:1.167,l!:work/cic_italic_avg3:1.167,m!:work/cic_italic_avg3:1.167,n!:work/cic_italic_avg3:1.167,o!:work/cic_italic_avg3:1.167,p!:work/cic_italic_avg3:1.167,q!:work/cic_italic_avg3:1.167,r!:work/cic_italic_avg3:1.167,s!:work/cic_italic_avg3:1.167,t!:work/cic_italic_avg3:1.167,u!:work/cic_italic_avg3:1.167,x!:work/cic_italic_avg3:1.167,à!:work/cic_italic_avg3:1.167,ſ!:work/cic_italic_avg3:1.167,ſi!:work/cic_italic_avg3:1.167,ſt!:work/cic_italic_avg3:1.167,ſſi!:work/cic_italic_avg3:1.167",
+ "note": "round 1 from the Cicero italic scaled 1.167; gap-cut version kept in work/sa_italic_result_gapcut.json",
+ "supp": "work/bk6/fl_sa_italic/p*,work/bk6/eg_sa_italic/p*",
+ "fonts_dir": "fonts/_v6_candidate",
+ "tag": "_v6",
+ "note_v6": "Nov 5: v6 book letters (work/bk6, by-eye rejects in reject_*.json) for letters the sheet lacks or shows <= 3 times",
+ "sheet_drop": [
+  "g",
+  ".",
+  "ſ"
+ ],
+ "note_sheet_drop": "Nov 10: these sheet labels are mis-cuts; the books (re-harvested with work/<face>_avg3c, book_harvest_v7) supply them"
+}

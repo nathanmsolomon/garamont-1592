@@ -1,0 +1,31 @@
+{
+ "name": "par_roman",
+ "family": "Garamont 1592 Parangon",
+ "style": "Roman",
+ "trans": {
+  "0": "transcriptions/parangon_roman_1592.txt",
+  "1": "transcriptions/parangon_roman_1622.txt"
+ },
+ "images": {
+  "0": "work/par_rom_p0.png",
+  "1": "work/par_rom_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   3366,
+   1203
+  ],
+  "1": [
+   0,
+   0,
+   3200,
+   929
+  ]
+ },
+ "ntext": 8,
+ "no_alpha_merge": true,
+ "rounds": 3,
+ "synth": "ſt:ſ+t,ct:c+t,ſſ:ſ+ſ,m.alt:m,n.alt:n,t.alt:t"
+}

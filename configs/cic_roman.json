@@ -1,0 +1,31 @@
+{
+ "name": "cic_roman",
+ "family": "Garamont 1592 Cicero",
+ "style": "Roman",
+ "trans": {
+  "0": "transcriptions/cicero_roman_1592.txt",
+  "1": "transcriptions/cicero_roman_1622.txt"
+ },
+ "images": {
+  "0": "work/cic_rom_p0.png",
+  "1": "work/cic_rom_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   3395,
+   622
+  ],
+  "1": [
+   0,
+   0,
+   3214,
+   514
+  ]
+ },
+ "ntext": 6,
+ "no_alpha_merge": true,
+ "rounds": 3,
+ "synth": "ſi:ſ+i"
+}

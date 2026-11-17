@@ -1,0 +1,36 @@
+{
+ "name": "ga_italic",
+ "family": "Garamont 1592 Garamond",
+ "style": "Italic",
+ "trans": {
+  "0": "transcriptions/garamond_italic_1592.txt",
+  "1": "transcriptions/garamond_italic_1622.txt"
+ },
+ "images": {
+  "0": "work/ga_ital_p0.png",
+  "1": "work/ga_ital_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   3316,
+   407
+  ],
+  "1": [
+   0,
+   0,
+   3311,
+   357
+  ]
+ },
+ "ntext": 4,
+ "no_alpha_merge": true,
+ "rounds": 3,
+ "synth": "ſt:ſ+t,ct:c+t,v:u,h:b,O:o,Q:o",
+ "slant": 15.0,
+ "skip_segment": true,
+ "start_avg": "work/cic_italic_avg3",
+ "borrow": "&!:work/cic_italic_avg3:0.858,&.alt!:work/cic_italic_avg3:0.858,-!:work/cic_italic_avg3:0.858,.!:work/cic_italic_avg3:0.858,A!:work/cic_italic_avg3:0.858,E!:work/cic_italic_avg3:0.858,I!:work/cic_italic_avg3:0.858,M!:work/cic_italic_avg3:0.858,M.sw!:work/cic_italic_avg3:0.858,V!:work/cic_italic_avg3:0.858,a!:work/cic_italic_avg3:0.858,b!:work/cic_italic_avg3:0.858,c!:work/cic_italic_avg3:0.858,ct!:work/cic_italic_avg3:0.858,d!:work/cic_italic_avg3:0.858,e!:work/cic_italic_avg3:0.858,f!:work/cic_italic_avg3:0.858,fi!:work/cic_italic_avg3:0.858,g!:work/cic_italic_avg3:0.858,i!:work/cic_italic_avg3:0.858,j!:work/cic_italic_avg3:0.858,l!:work/cic_italic_avg3:0.858,m!:work/cic_italic_avg3:0.858,n!:work/cic_italic_avg3:0.858,o!:work/cic_italic_avg3:0.858,p!:work/cic_italic_avg3:0.858,q!:work/cic_italic_avg3:0.858,r!:work/cic_italic_avg3:0.858,s!:work/cic_italic_avg3:0.858,t!:work/cic_italic_avg3:0.858,u!:work/cic_italic_avg3:0.858,x!:work/cic_italic_avg3:0.858,à!:work/cic_italic_avg3:0.858,ſ!:work/cic_italic_avg3:0.858,ſi!:work/cic_italic_avg3:0.858,ſt!:work/cic_italic_avg3:0.858,ſſi!:work/cic_italic_avg3:0.858",
+ "note": "round 1 from the Cicero italic scaled by body ratio 80.2/93.5 (gap-cut bootstrap failed: small, tightly fitted italic)"
+}

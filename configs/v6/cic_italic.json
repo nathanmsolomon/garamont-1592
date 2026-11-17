@@ -1,0 +1,42 @@
+{
+ "name": "cic_italic",
+ "family": "Garamont 1592 Cicero",
+ "style": "Italic",
+ "trans": {
+  "0": "transcriptions/cicero_italic_1592.txt",
+  "1": "transcriptions/cicero_italic_1622.txt"
+ },
+ "images": {
+  "0": "work/cic_ital_p0.png",
+  "1": "work/cic_ital_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   3342,
+   563
+  ],
+  "1": [
+   0,
+   0,
+   3251,
+   500
+  ]
+ },
+ "ntext": 6,
+ "no_alpha_merge": true,
+ "rounds": 3,
+ "slant": 13.5,
+ "synth": "fi:f+i,ſi:ſ+i,ſſi:ſ+ſ+i,ſt:ſ+t,ct:c+t",
+ "supp": "work/bk6/br_cic_italic/p*",
+ "fonts_dir": "fonts/_v6_candidate",
+ "tag": "_v6",
+ "note_v6": "Nov 5: v6 book letters (work/bk6, by-eye rejects in reject_*.json) for letters the sheet lacks or shows <= 3 times",
+ "sheet_drop": [
+  "fi",
+  "ct",
+  "j"
+ ],
+ "note_sheet_drop": "Nov 10: these sheet labels are mis-cuts; the books (re-harvested with work/<face>_avg3c, book_harvest_v7) supply them"
+}
