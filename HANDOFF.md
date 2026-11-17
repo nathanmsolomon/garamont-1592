@@ -1,5 +1,8 @@
 # Handoff (started Oct 28 2026; status block updated Nov 11 2026, 06:30)
 
+**Git (Nov 17 2026):** this folder is a git repo, pushed to the PRIVATE GitHub repo nathanmsolomon/garamont-1592
+(user's go-ahead). The whitelist `.gitignore` keeps scans, work files and proofs local. Commit and push after real changes.
+
 ## Nov 17 2026: MDZ job sped up; Munich letters now vetted (user's go-ahead for both)
 - **`mdz_full.py` runs as TWO workers with batched Kraken** (`_typelib/kraken_batch.py`, 8 pages per launch;
   benchmarked ~3.5x faster, identical output). Worker k takes list positions % 2 == k; status files
