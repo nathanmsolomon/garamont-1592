@@ -11,13 +11,14 @@ never drawn. See `SURVEY.md` for the sources and the reasons for the pilot.
   of the same type (other line breaks, "mihi" for "michi"), so each copy has its own
   transcription.
 
-## Fonts and coverage (Nov 13 2026)
+## Fonts and coverage (Nov 18 2026)
 `fonts/` holds each face in two versions: clean and `Impression` (the averaged printed impression).
 TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`). The fonts are not installed.
 - **Parangon and Garamond:** from the 1592/1622 Berner sheets only. The italics are TIFF builds.
 - **S. Augustin and Cicero (v6):** the sheets plus letters averaged from books printed in the same type, used only
   for letters the sheet lacks or shows ≤ 3 times. S. Augustin uses Fludd 1617 and Egenolff 1571; Cicero uses Bringer 1613
-  (all 607 pages). Letters judged wrong by eye are in `work/bk6/reject_*.json`. Pre-merge fonts: `work/_before_v6_merge_nov5/`.
+  (all 607 pages) and, since Nov 18, eye-checked letters from Munich book bsb11764429 (roman K W Z j k;
+  italic capitals B C D F G H J L N O P Q R S T U X and k). Letters judged wrong by eye are in `work/bk6/reject_*.json`. Pre-merge fonts: `work/_before_v6_merge_nov5/`.
 
 | Face | Glyphs | Capitals | Lowercase missing | Figures | Other | Ligatures, alternates |
 |---|---|---|---|---|---|---|
@@ -25,14 +26,14 @@ TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`)
 | Parangon italic | 36 | EJMQ | kwxyz | – | & , - . ſ | ct ſt ſſ, swash A M N |
 | S. Augustin roman | 68 | ABCDEFGHILMNOPQRSTUVX | kw | 2 7 | & ) , - . : ; ? à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi, q alternate |
 | S. Augustin italic | 42 | AIMNQV | jkwz | – | , - . ? à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
-| Cicero roman | 62 | ABCDFGHILMNOPQRSTVX | jkw | 2 7 | & ) , - . ; à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi |
-| Cicero italic | 41 | AEIMV | jkwz | – | & , - . à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
+| Cicero roman | 67 | ABCDFGHIKLMNOPQRSTVWXZ | w | 2 7 | & ) , - . ; à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi |
+| Cicero italic | 59 | ABCDEFGHIJLMNOPQRSTUVX | jwz | – | & , - . à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
 | Garamond roman | 28 | EI | jklwyz | – | & , . æ ſ | ſt |
 | Garamond italic | 27 | OQ | fhjkwxyz | – | & , . ſ | ct ſt, & alternate |
 
 J, U, W, K, k and w were barely used in Latin of the 1590s (I and V stood for J and U), so their absence is
-authentic. The italic capitals are few because the sheets show few, and the books set upright roman capitals in
-italic text. Vervliet records that Granjon's early S. Augustin italic was issued with upright capitals, so those may
+authentic. The italic capitals are few because the sheets show few, and most books set upright roman capitals in
+italic text; the Cicero italic now has a nearly full set, from a Munich book that prints true italic capitals. Vervliet records that Granjon's early S. Augustin italic was issued with upright capitals, so those may
 be original; they are held back for now.
 
 **Sheet mis-cuts fixed (Nov 13 2026).** The sheets had mis-cut some letters (S. Augustin roman ſi = "di", ſt = "ta",

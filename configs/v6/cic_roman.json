@@ -28,8 +28,9 @@
  "no_alpha_merge": true,
  "rounds": 3,
  "synth": "ſi:ſ+i",
- "supp": "work/bk6/br_cic_roman/p*",
+ "supp": "work/bk6/br_cic_roman/p*,work/bk6/m29_cic_roman/p*",
  "fonts_dir": "fonts/_v6_candidate",
  "tag": "_v6",
- "note_v6": "Nov 5: v6 book letters (work/bk6, by-eye rejects in reject_*.json) for letters the sheet lacks or shows <= 3 times"
+ "note_v6": "Nov 5: v6 book letters (work/bk6, by-eye rejects in reject_*.json) for letters the sheet lacks or shows <= 3 times",
+ "note_mdz1": "Nov 18: Munich bsb11764429 letters KWYZjk only (eye-checked, vet_mdz)"
 }

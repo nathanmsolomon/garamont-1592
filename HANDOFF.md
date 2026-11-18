@@ -749,3 +749,7 @@ sheets; configs `sa_*.json`, `ga_*.json`.
   fonts/_v6_candidate, and writes proofs/v10/<face>.png (v9 candidate vs new) + work/pipeline_mdz1_summary.json.
   Backups: work/_before_mdz1/ (bk6, _v6_candidate, the two configs). fonts/ is untouched: the v9 candidates
   (pipeline_v8, Nov 14) were never swapped in either. Swap only with the user's OK, after a look at proofs/v10.
+- **Nov 18 2026, ~13:30: SWAPPED IN (user's go-ahead; user judged the roman W and italic J fine).** The 4 Cicero fonts
+  (roman, italic, clean and Impression) copied from fonts/_v6_candidate into fonts/ (verified identical), fonts/ttf
+  regenerated (glyph counts match), README coverage updated (roman 67 glyphs, italic 59). Pre-swap fonts/ and ttf in
+  work/_before_mdz1_swap_nov18/. The S. Augustin v9 candidates (Nov 14) are still NOT swapped in.
