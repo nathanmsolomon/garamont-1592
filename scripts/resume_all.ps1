@@ -47,6 +47,12 @@ foreach ($b in 'fl', 'eg', 'br') {
 if (Running 'pipeline_v8\.py') { 'pipeline_v8 running' }
 elseif (Test-Path "$root\work\pipeline_v8_summary.json") { 'pipeline_v8 finished' }
 else { Launch 'pipeline_v8' "`"$root\scripts\pipeline_v8.py`"" }
+
+# pipeline_mdz1.py: first Munich letters into the Cicero fonts (Nov 18); finished when
+# work\pipeline_mdz1_summary.json exists
+if (Running 'pipeline_mdz1\.py') { 'pipeline_mdz1 running' }
+elseif (Test-Path "$root\work\pipeline_mdz1_summary.json") { 'pipeline_mdz1 finished' }
+else { Launch 'pipeline_mdz1' "`"$root\scripts\pipeline_mdz1.py`"" }
 # mdz_full.py runs as two workers since Nov 17 (batched Kraken); each is finished when the log holds "WORKER <k> DONE"
 foreach ($w in 0, 1) {
   if (Running "mdz_full\.py`"? --workers 2 --worker $w") { "mdz_full worker $w running" }

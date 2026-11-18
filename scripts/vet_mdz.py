@@ -160,6 +160,9 @@ def vet(d, sheets, frame):
         res["implied_ppi"] = round(frame[face] / res["scale"])
     avgs = {}
     for ch, items in sorted(by_ch.items(), key=lambda kv: -len(kv[1])):
+        n_all = len(items)
+        if n_all > 600:  # cap: 110k crops of "e" need 20 GB; 600 is plenty for an average
+            items = [items[k] for k in np.random.default_rng(0).choice(n_all, 600, replace=False)]
         st = [c for c in (place(p, i, geo) for p, i in items) if c is not None]
         if len(st) < 3:
             res["letters"][ch] = {"n": len(st)}
@@ -168,7 +171,7 @@ def vet(d, sheets, frame):
         m, kept = average(st)
         mask = center(m >= 0.5)
         half = iou(center(st[0::2].mean(0) >= 0.5), center(st[1::2].mean(0) >= 0.5))
-        r = {"n": len(st), "kept": kept, "split_half": round(half, 3)}
+        r = {"n": n_all, "used": len(st), "kept": kept, "split_half": round(half, 3)}
         if ch in S:
             r["iou_sheet"] = round(iou(mask, S[ch]), 3)
         if ch in So:

@@ -736,3 +736,16 @@ sheets; configs `sa_*.json`, `ga_*.json`.
   - Write spaced commas as separate words.
 - **Deskew every block.** Rotations were measured by profile correlation (up to 2.8° on
   the 1622 italic).
+
+## Nov 18 2026: first vetting results (work/vet_mdz/SUMMARY.md)
+- Vetting run fixed (it ran out of memory on 110k crops of "e"; now max 600 per letter) and finished: 6 Munich books, 12 harvests.
+- Pass = core IoU vs sheet within the Frankfurt controls' range (0.669-0.82). All pass except bsb00047165 cic_italic (0.631).
+- Eye check, bsb11764429 cic_roman: K Y Z j k W good; w weak (12); J is really ")" (reject); E average carries a "t" (reject); ? blurry (reject).
+- Eye check, bsb11764429 cic_italic: real italic capitals B C D F G H L N O P Q R S T U X plus k z j J, all look right. bsb11725114's italic "capitals" are upright roman caps (reject).
+- Nothing packed into bk6 or rebuilt; waiting for the user's OK. Munich job: 7-8 of 170 books per worker so far (Nov 18 06:47).
+- **Nov 18 06:52: user said "Yes, rebuild". `scripts/pipeline_mdz1.py` RUNNING (in resume_all.ps1; log work/pipeline_mdz1.log).**
+  Packs ONLY the eye-checked bsb11764429 letters (whitelist reject lists work/bk6/reject_m29_cic_*.json) into
+  work/bk6/m29_cic_{roman,italic}, adds them to "supp" in configs/v6/cic_*.json, rebuilds both Cicero faces into
+  fonts/_v6_candidate, and writes proofs/v10/<face>.png (v9 candidate vs new) + work/pipeline_mdz1_summary.json.
+  Backups: work/_before_mdz1/ (bk6, _v6_candidate, the two configs). fonts/ is untouched: the v9 candidates
+  (pipeline_v8, Nov 14) were never swapped in either. Swap only with the user's OK, after a look at proofs/v10.
