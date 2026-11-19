@@ -11,7 +11,7 @@ never drawn. See `SURVEY.md` for the sources and the reasons for the pilot.
   of the same type (other line breaks, "mihi" for "michi"), so each copy has its own
   transcription.
 
-## Fonts and coverage (Nov 18 2026)
+## Fonts and coverage (Nov 19 2026)
 `fonts/` holds each face in two versions: clean and `Impression` (the averaged printed impression).
 TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`). The fonts are not installed.
 - **Parangon and Garamond:** from the 1592/1622 Berner sheets only. The italics are TIFF builds.
@@ -41,13 +41,13 @@ g = "af", J = "u"; S. Augustin italic g, period and ſ; Cicero italic fi = a fra
 - Those sheet labels are now ignored (`sheet_drop` in configs/v6) and the books supply the letters. The books were
   re-harvested against templates cleared of the mis-cuts (`work/*_avg3c`, `work/book_harvest_v7`); the old templates
   had rejected the books' real letters.
-- The roman g comes from the sources that print its lower bowl solidly: Egenolff for S. Augustin, the sheet for Cicero.
+- The roman g: Fludd and Egenolff for S. Augustin (since Nov 19, re-harvested with a deeper line band so the lower
+  loop is no longer clipped; it now reaches p's full depth), the sheet for Cicero.
 - Where no good book letter exists, the glyph is left out (`scripts/reject_glyphs.json`): S. Augustin roman J,
   Cicero roman J, Cicero italic j. Cicero italic fi has no good book impression either, so text sets f + i.
 - Fonts before this fix: `work/_fonts_before_misscut_fix_nov13/`.
 
-**Known remaining flaws:** the S. Augustin roman g reaches about 72% of p's depth (a full roman g reaches nearly p's);
-the Cicero roman has a slightly wide space before X.
+**Known remaining flaws:** the Cicero roman has a slightly wide space before X.
 
 **Size check:** body sizes in Vervliet's measure (20 lines, mm) agree with his size classes. Cicero 82.2 (Pica 82),
 S. Augustin 95–97 (English 89–98), Garamond 67–69 (Long Primer 65–67), Parangon 128 (Paragon 130).

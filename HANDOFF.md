@@ -92,7 +92,8 @@ are in fonts/; fonts/ttf is regenerated; all are verified identical to the candi
       - MDZ books harvested from now on get the 0.45 band; the 2 S. Augustin books and Lipsius done earlier still have 0.28.
 
 **Shared library and automatic glyph checks (Nov 11 2026, cross-project audit session).** Read `N:\Claude Work\_typelib\README.md`.
-- `N:\Claude Work\_typelib` holds ONE merged copy of the scripts that Caslon, Garamont and Colines each had (63 were identical, 12 had drifted). Each project's differences are settings in `_typelib\profiles\<project>.json`. A/B tests (own scripts against the library, same inputs: align, average, spacing, builds, fidelity) came out identical for all three: Garamont cic_roman 443 of 443 files, Caslon gp_roman 377 of 377, Colines ang_italic 1296 of 1296 (`_typelib\ab\<project>eport.md`). **This project still runs its own `scripts\`; it is NOT switched.** Switching (`make_stubs.py --switch`) needs the user's go-ahead and no job running here. Until then, a fix made in `scripts\` must also be made in `_typelib` (or the A/B will show it).
+- `N:\Claude Work\_typelib` holds ONE merged copy of the scripts that Caslon, Garamont and Colines each had (63 were identical, 12 had drifted). Each project's differences are settings in `_typelib\profiles\<project>.json`. A/B tests (own scripts against the library, same inputs: align, average, spacing, builds, fidelity) came out identical for all three: Garamont cic_roman 443 of 443 files, Caslon gp_roman 377 of 377, Colines ang_italic 1296 of 1296 (`_typelib\ab\<project>
+eport.md`). **This project still runs its own `scripts\`; it is NOT switched.** Switching (`make_stubs.py --switch`) needs the user's go-ahead and no job running here. Until then, a fix made in `scripts\` must also be made in `_typelib` (or the A/B will show it).
 - `_typelib\check_glyphs.py <avg dir> --ref=<avg dirs>`: is each averaged glyph the letter its label says (build class, comparison with other faces, agreement). A flag means look at it. Results for every face: `_typelib\reports\SUMMARY.md`; what was real: `_typelib\reports\FINDINGS.md`.
 - `_typelib\kraken_batch.py`: many pages per Kraken launch. Benchmark Nov 11 (4 pages, machine loaded): one launch per page 407 s a page, one launch for all 115 s a page, identical output; the graphics card gave no gain in a batch (113 s). Nothing uses it yet.
 - `scripts/run_size.py` now runs the glyph checks at the end of every build (result key `glyph_checks`, report in `<averages>/checks/`; it never stops a build), so the v7 and floor-3 rebuilds will carry them.
@@ -753,3 +754,7 @@ sheets; configs `sa_*.json`, `ga_*.json`.
   (roman, italic, clean and Impression) copied from fonts/_v6_candidate into fonts/ (verified identical), fonts/ttf
   regenerated (glyph counts match), README coverage updated (roman 67 glyphs, italic 59). Pre-swap fonts/ and ttf in
   work/_before_mdz1_swap_nov18/. The S. Augustin v9 candidates (Nov 14) are still NOT swapped in.
+- **Nov 19 2026: S. Augustin v9 SWAPPED IN (user's go-ahead).** The 4 S. Augustin fonts (pipeline_v8, Nov 14; proofs/v9)
+  copied from fonts/_v6_candidate into fonts/ (verified identical), fonts/ttf regenerated (glyph counts match: roman 70,
+  italic 44 incl. .notdef/space). Coverage unchanged (68 / 42 glyphs). Roman g now full depth with a closed loop
+  (proofs/v9/g.png); README flaw note removed. Pre-swap fonts/ and ttf in work/_before_sa_v9_swap_nov19/.
