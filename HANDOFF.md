@@ -758,3 +758,15 @@ sheets; configs `sa_*.json`, `ga_*.json`.
   copied from fonts/_v6_candidate into fonts/ (verified identical), fonts/ttf regenerated (glyph counts match: roman 70,
   italic 44 incl. .notdef/space). Coverage unchanged (68 / 42 glyphs). Roman g now full depth with a closed loop
   (proofs/v9/g.png); README flaw note removed. Pre-swap fonts/ and ttf in work/_before_sa_v9_swap_nov19/.
+
+## Nov 21 2026: vetting of three more Munich books (work/vet_mdz/SUMMARY.md)
+- 11 of 170 books harvested. New: bsb11703240, bsb11925236, bsb11926719 (all Cicero). All six harvests pass
+  (core vs sheet 0.68-0.84, inside the controls' 0.669-0.82 range or above).
+- Eye check of the letters the fonts still lack:
+  - bsb11926719 cic_roman: **Y (23) and ? (83) look real** (candidates). E is again "Et" junk; J junk.
+  - cic_italic ?: real in bsb11926719 (15) and bsb11703240 (6) (candidates).
+  - cic_italic j: bsb11703240 (14) faint and smeared, bsb11926719 (7) doubtful: not accepted.
+  - bsb11926719's italic "capitals" B L P R etc. look upright (as bsb11725114): not for the italic.
+  - Not eye-checked: bsb11703240 / bsb11925236 roman ? J E (small counts, J and E junk in every book so far).
+- Nothing packed or rebuilt. Next, with the user's OK: a second supplement (Cicero roman Y ?, italic ?) the way
+  pipeline_mdz1 did it, then proofs and the user's OK before any swap.
