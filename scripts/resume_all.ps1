@@ -53,6 +53,10 @@ else { Launch 'pipeline_v8' "`"$root\scripts\pipeline_v8.py`"" }
 if (Running 'pipeline_mdz1\.py') { 'pipeline_mdz1 running' }
 elseif (Test-Path "$root\work\pipeline_mdz1_summary.json") { 'pipeline_mdz1 finished' }
 else { Launch 'pipeline_mdz1' "`"$root\scripts\pipeline_mdz1.py`"" }
+# pipeline_mdz2.py: second Munich supplement (Nov 24); finished when work\pipeline_mdz2_summary.json exists
+if (Running 'pipeline_mdz2\.py') { 'pipeline_mdz2 running' }
+elseif (Test-Path "$root\work\pipeline_mdz2_summary.json") { 'pipeline_mdz2 finished' }
+else { Launch 'pipeline_mdz2' "`"$root\scripts\pipeline_mdz2.py`"" }
 # mdz_full.py runs as two workers since Nov 17 (batched Kraken); each is finished when the log holds "WORKER <k> DONE"
 foreach ($w in 0, 1) {
   if (Running "mdz_full\.py`"? --workers 2 --worker $w") { "mdz_full worker $w running" }

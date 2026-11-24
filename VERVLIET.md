@@ -21,7 +21,7 @@ H. D. L. Vervliet, *French Renaissance Printing Types: A Conspectus*, 2010). Not
 | Cicero italic | Granjon's Pica Italic A 270 (1548), B 272 (1554), C 'droite' 274 (1565), all [It 82] (`granjon pica or cicero*.jpg`, `granjon droit or cicero.jpg`) | 82 | 81.2 | Tentatively **A (270)**. Our round, hooked v and curled h match A's matrix alphabet; C has a plain v, so C is out. B's v is cut off at the edge of the scan. Comparison image: `proofs/vervliet/cic_italic_vs_granjon_pica.png`. |
 | S. Augustin italic | Granjon's English-sized Italic: 278 state A, sloped capitals [It 98]; 279/280 states B/C, upright capitals [It 96]; 281 'De Tournes' [It 97]; 283 D [It 96] (`granjon english-sized*.jpg`, `…saint augustin*.jpg`). 282 'couché' is [It 93], too small. | 96–98 | 97.1 | Open. The books' upright capitals point to states B/C (1545/49), which Vervliet says were issued with upright capitals. |
 | Garamond italic | **250. Granjon's 'Immortelle' Long Primer Italic E [It 65], 1559**. Vervliet cites **Berner 1592** itself as its specimen (`granjon immportelle long primer.jpg`). | 65 | 69.1 | Confirmed by name ("Curs. Garamond ou Immortel de Granjon"). Our measure is 6% larger: check. |
-| Garamond roman | Garamont's Long Primer Roman B/C (nos. 43, 45; [R 68] / [R 67]) | 67–68 | 67.3 | **Not scanned.** Ask for these pages. |
+| Garamond roman | 43. Garamont's Long Primer Roman B [R 68], 1555 (`garamont roman.jpg`: Plantin *Index* specimen + matrix alphabet 43a, MA 48) and 45. Long Primer Roman C [R 67], *ante* 1562 (`garamont roman1.jpg`: Le Bé–Moretus specimen, labelled "Lettre ditte Petit Romain de la taille de Garamond", + matrix alphabet 45a, MA 47) | 68 / 67 | 67.3 | One of the two. Vervliet: C is "all but undistinguishable" from B. Since our sheet is a Frankfurt specimen, C (the Le Bé type) is slightly favoured, but that is not settled. |
 | Parangon roman | 128. Garamont's Paragon Roman [R 128], 1557 (`paragon roman*.jpg`; the second is the Le Bé specimen, labelled "Parangon de la taille de Garamond") | 128 | 127–128 | Fits. |
 | Parangon italic | 298. Granjon's Paragon Italic [It 130], 1554 (`granjon paragon or petit-parangon*.jpg`) | 130 | ~128 | Fits. |
 | Gros Texte (not built) | 117/119. Garamont's Great Primer Roman A/B [R 113/118]. `great primer roman3.jpg` is a Le Bé specimen, labelled "Gros Romain taille de Claude Garamond". Granjon's and Garamont's Great Primer Italics are nos. 287–295. | 113–118 | ~117 (16.6 pt) | A new size the sheet has and we haven't built. |
@@ -40,6 +40,10 @@ italic (Granjon brevier 226/227), if that size is ever wanted.
    - Cicero italic (270a/272a/274a, once the cutting is settled): w, z, j, Y, Z, ?, figures (272a and 274a).
    - S. Augustin italic (278a): sloped capitals A–Z including J, W, Y; k, w, z; ? !.
    - Garamond italic (250a): capitals A–Z (we have only O and Q), k, z, ? !.
+   - **Garamond roman (43a / 45a): the biggest gain.** Our font has 28 glyphs; the capitals are only E and I, and
+     j k l w y z are missing. The matrix sets have capitals A–Z, j k l y z (no w), small capitals, figures 0–9, ? ! ( [.
+     The *Index* and Le Bé text specimens (figs. 43 and 45) are real 16th-century impressions, nearer the sheet's
+     weight, so use them first where they have the letter.
 
    **Caveats:**
    - They are modern castings, printed clean, so they are **much thinner** than 16th-century impressions (see the
@@ -78,8 +82,7 @@ with no plates or measurements beyond the 20-line figure. What they settle:
   already settled by the Le Bé–Moretus "CICERO, DE GARAMOND" plate.
 - **Still wanted from that book:** the catalogue entries, with facsimiles, for the Pica Italics A/B/C, the
   English-sized Italics A–D, Immortelle, the Paragon Italic, the Great Primer Italics, and the English-sized Roman B
-  'Gregoriana' and Great Primer Roman B (for the check above). From the Conspectus: Garamont's Long Primer Romans
-  (nos. 43, 45), for the Garamond roman.
+  'Gregoriana' and Great Primer Roman B (for the check above). (Conspectus nos. 43 and 45, the Garamond roman, arrived Nov 24.)
 
 ## Suggested pipeline (not built yet)
 `scripts/vervliet_plates.py`:

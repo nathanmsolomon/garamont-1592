@@ -790,4 +790,11 @@ sheets; configs `sa_*.json`, `ga_*.json`.
   - Main use: the Plantin-Moretus "cast from matrices" alphabets as a source for letters the fonts lack (figures, ? !, capitals for the
     Garamond italic, etc.). These need weight calibration and the user's OK as an exception to the 3-impression floor.
   - Cicero roman = Vervliet 73 (confirmed). Cicero italic tentatively Granjon Pica Italic A (270).
-  - The Garamond roman pages (Conspectus nos. 43, 45) are not scanned.
+  - Garamond roman: Conspectus nos. 43 and 45 arrived (Nov 24), with matrix alphabets; the biggest gain is for that font.
+- **Nov 24 15:25: user said "Yes, build it". `scripts/pipeline_mdz2.py` RUNNING** (in resume_all.ps1; log work/pipeline_mdz2.log).
+  - It packs only the whitelisted letters into work/bk6/m2_<book>_<face>:
+    - Cicero roman: w ? (bsb00089206); Y ? (bsb11926719); ? (bsb11936258).
+    - Cicero italic: z Z ? (bsb11922697); ? (bsb11926719, bsb11703240).
+  - It adds them to "supp", rebuilds both Cicero faces into fonts/_v6_candidate, and writes the proofs in proofs/v11/ and
+    work/pipeline_mdz2_summary.json. Backups are in work/_before_mdz2/. fonts/ is untouched: swap only with the user's OK.
+    The first supplement took ~6 h.
