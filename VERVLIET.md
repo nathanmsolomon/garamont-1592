@@ -84,7 +84,62 @@ with no plates or measurements beyond the 20-line figure. What they settle:
   English-sized Italics A–D, Immortelle, the Paragon Italic, the Great Primer Italics, and the English-sized Roman B
   'Gregoriana' and Great Primer Roman B (for the check above). (Conspectus nos. 43 and 45, the Garamond roman, arrived Nov 24.)
 
-## Suggested pipeline (not built yet)
+## Results of the plate pipeline (Nov 24 2026): `scripts/vervliet_plates.py`
+- **Spec:** `configs/vervliet_plates.json`. 13 alphabets: 10 matrix castings and 3 period impressions.
+- **Outputs:** `work/vervliet/` holds SUMMARY.md, `<id>.json`, `<id>_seg.png` (labels drawn on the plate) and `<id>_review.png`.
+  `eyecheck/<id>.png` shows the letters each font lacks.
+- **Rerun:** `python -I -X utf8 scripts/vervliet_plates.py [ids]` (about 1 minute for all 13).
+- **How it works:**
+  - Rows are found from the ink profile.
+  - Letters are split on the x-height zone, so tails, f/ſ hooks and Q tails don't merge with their neighbours.
+  - Baselines are fitted per row by RANSAC, because the scans are rotated by up to about 1°.
+  - Each alphabet gets one fitted scale and a weight correction k.
+  - Every letter is scored by IoU against the sheet template and against the current font.
+
+| Alphabet | Scale | IoU vs sheet (n) | IoU vs font (n) | Reading |
+|---|---|---|---|---|
+| 73a Cicero roman (matrix) | 0.971 | **0.807** (28) | 0.748 | **Confirmed: same type.** The scale is exactly "actual size" (the sheet frame is ~585 ppi, so 585/600 = 0.975). |
+| 97b S. Augustin roman (matrix) | 0.958 | **0.789** (31) | 0.775 | **Confirmed** (Roman B, no. 97). |
+| 97a S. Augustin roman (1562 register, impression) | 0.938 | 0.643 (54) | 0.698 | Same type; period print is noisier. 2 of its 7 rows didn't segment. |
+| 45a Garamond roman C (matrix) | 0.943 | **0.791** (19) | 0.747 | Best match. |
+| 43a Garamond roman B (matrix) | 0.946 | 0.754 (23) | 0.775 | Close. Vervliet calls B and C "all but undistinguishable"; the sheet slightly favours **C (no. 45)**. |
+| 274a Granjon Pica Italic C 'droite' | 0.956 | 0.652 (27) | 0.576 | |
+| 272a Pica Italic B | 1.000 | 0.582 (23) | 0.680 | |
+| 270a Pica Italic A | 0.989 | 0.499 (26) | 0.616 | |
+| 268a Garamont Pica Italic (control) | 0.944 | 0.613 (15) | 0.669 | Lowercase only. |
+| 278a Granjon English Italic A (matrix) | 0.977 | 0.603 (24) | 0.643 | |
+| 282a English Italic C 'couché' (matrix) | 0.956 | 0.543 (25) | 0.759 | |
+| 281a English Italic B 'De Tournes' (1559 impression) | 0.935 | 0.423 (23) | 0.567 | |
+| 250a Granjon 'Immortelle' (matrix) | 0.912 | 0.494 (23) | 0.693 | The only candidate. |
+
+**Reading:**
+- **The romans are settled.** All three plates score 0.79–0.81 against the sheet, inside the 0.67–0.82 range of the
+  accepted Frankfurt books, at actual-size scale. The plate letters are the same type as our fonts.
+- **The italics are not settled.**
+  - Every italic plate scores lower (0.42–0.65), even against its own font. Also, the sheet's italic templates are
+    built from few letters (Cicero 30, S. Augustin 24).
+  - **For both italics, the sheet and the font rank the cuttings differently:**
+    - Cicero: the sheet favours C 'droite'; the font favours B, then A.
+    - S. Augustin: the sheet favours A; the font favours C 'couché'.
+  - The fonts contain book letters (Bringer, Fludd, Egenolff, Munich). So the books we harvested may be set in a
+    different Granjon cutting from the sheet's. That would fit the two Munich italics that failed vetting.
+  - Next test: score each Munich and Frankfurt book harvest against each plate (the vet_mdz method with the plates
+    as templates). That should sort the books by cutting.
+  - My Nov 24 eye guess that the Cicero italic is "A (270)" is **not** supported; disregard it.
+
+**Eye check of the letters the fonts lack** (`work/vervliet/eyecheck/`): all are clean, correctly labelled letters,
+except the 45a "’", which is a mis-cut comma. Leave it out. Candidates:
+- Cicero roman (73a): figures 0 1 3 4 5 6 8 9, ! ( : ?, **E**, Y.
+- S. Augustin roman (97b): figures, ! (, K Y Z k.
+- Garamond roman (45a, or 43a): **capitals A–Z** (the font has only E I), j k l y z, all figures, ! ( : ; ?.
+- Garamond italic (250a): **capitals A–Z**, f h k x y z, ! ( - : ?.
+- Cicero and S. Augustin italics: figures, j w z, K Y Z, capitals (S. Augustin), punctuation. Hold these back until
+  the cutting question above is settled.
+
+None of these feed the fonts yet. That needs your decisions on the 3-impression floor (each plate letter is one
+impression) and on the weight (k = 0 or 1 px fits best, so the castings are close to the sheet's weight).
+
+## Original plan for the pipeline (now built, above)
 `scripts/vervliet_plates.py`:
 1. Crop each matrix-cast alphabet at full resolution and deskew.
 2. Segment the letters and label them from the known printed sequence. The sequences are on the plates, so no OCR is needed.

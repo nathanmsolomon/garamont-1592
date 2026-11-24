@@ -798,3 +798,10 @@ sheets; configs `sa_*.json`, `ga_*.json`.
   - It adds them to "supp", rebuilds both Cicero faces into fonts/_v6_candidate, and writes the proofs in proofs/v11/ and
     work/pipeline_mdz2_summary.json. Backups are in work/_before_mdz2/. fonts/ is untouched: swap only with the user's OK.
     The first supplement took ~6 h.
+- **Nov 24 ~15:50: Vervliet plate pipeline built and run** (user's go-ahead): `scripts/vervliet_plates.py` + `configs/vervliet_plates.json`
+  (13 alphabets), eye-check sheets by `scripts/vervliet_eyecheck.py`, outputs in work/vervliet/. Results in VERVLIET.md:
+  - Romans confirmed at actual-size scale: Cicero 73 (IoU 0.81), S. Augustin 97 (0.79), Garamond 45 (0.79) over 43 (0.75).
+  - Italic cuttings unresolved: the sheet and the fonts rank the Granjon cuttings differently. The books in the fonts may be another cutting.
+    Next: vet the book harvests against each plate.
+  - Eye-checked candidate letters are listed in VERVLIET.md. None feed the fonts: that needs the user's decision on the
+    3-impression floor and the weight.

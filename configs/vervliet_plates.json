@@ -1,0 +1,378 @@
+{
+ "note": "Vervliet Conspectus plates (N:/Claude Work/French Renaissance Printing). box = [x0,y0,x1,y1] on a 1100-px-wide copy. rows = every text row in the box, top to bottom; null = not used (small capitals, ligatures, accents). seq: letters in printed order (space-separated tokens when a label has more than one character). prefix: label only the first len(seq) letters.",
+ "alphabets": [
+  {
+   "id": "v073a_cic_roman",
+   "face": "cic_roman",
+   "kind": "matrix MA 36a",
+   "file": "Pica Roman2.jpg",
+   "box": [
+    180,
+    980,
+    620,
+    1180
+   ],
+   "note": "73. Garamont Pica Roman B [R 83], 1552",
+   "rows": [
+    {
+     "seq": "ABCDEFGHIKLMNOPQRSTVXYZ"
+    },
+    null,
+    {
+     "seq": "abcdefghijklmnopqrsſtuvxyz"
+    },
+    null,
+    null,
+    null,
+    {
+     "seq": "1234567890"
+    },
+    {
+     "seq": ",.’;:?!(",
+     "prefix": true
+    }
+   ]
+  },
+  {
+   "id": "v097b_sa_roman",
+   "face": "sa_roman",
+   "kind": "matrix MA 25a",
+   "file": "english sized roman 4.jpg",
+   "box": [
+    180,
+    720,
+    680,
+    980
+   ],
+   "note": "97. Garamont English-sized Roman B [R 95], 1556",
+   "rows": [
+    {
+     "seq": "ABDEFGHIKLMNOPQRSTVXYZ"
+    },
+    null,
+    {
+     "seq": "abcdefhijklmopqrsſtuvxyz"
+    },
+    null,
+    null,
+    null,
+    {
+     "seq": "1234567890"
+    },
+    {
+     "seq": ",.;:!?(",
+     "prefix": true
+    }
+   ]
+  },
+  {
+   "id": "v097a_sa_roman",
+   "face": "sa_roman",
+   "kind": "impression, Paris 1562",
+   "file": "english sized roman 4.jpg",
+   "box": [
+    100,
+    170,
+    830,
+    410
+   ],
+   "note": "97. Garamont English-sized Roman B, as printed (Guilliaud, F. Morel 1562): the register",
+   "rows": [
+    {
+     "seq": "¶abcdefghiklmnopqrſtvxyz."
+    },
+    {
+     "seq": "ABCDEFGHIKLMNOPQRSTVXYZ."
+    },
+    {
+     "seq": "AaBbCcDdEeFfGgHhIiKkLlMmNnOoPpQqRrSſTt"
+    },
+    {
+     "seq": "VvXxYyZz."
+    },
+    {
+     "seq": "AAaBBbCCcDDdEEeFFfGGgHHhIIiKKkLLlMMmNNn"
+    },
+    {
+     "seq": "OOoPPpQQqRRrSSſTTtVVvXXxYYyZZz."
+    },
+    {
+     "seq": "AAABBBCCCDDDEEEFFFGGGHHHIIIKKKLLLMMM."
+    },
+    null
+   ]
+  },
+  {
+   "id": "v270a_cic_italic",
+   "face": "cic_italic",
+   "kind": "matrix MA 133",
+   "file": "granjon pica or cicero.jpg",
+   "box": [
+    680,
+    530,
+    1078,
+    712
+   ],
+   "note": "270. Granjon Pica Italic A [It 82], 1548",
+   "rows": [
+    {
+     "seq": "A.sw B C D E F G H I K L M N O P Q+R S T V X Y Z"
+    },
+    {
+     "seq": "a b c d e f g h i k l m n o p q r s ſ t u v w x y z"
+    },
+    null,
+    null,
+    null,
+    {
+     "seq": ", : ! ? ( -"
+    }
+   ]
+  },
+  {
+   "id": "v272a_cic_italic",
+   "face": "cic_italic",
+   "kind": "matrix MA 113",
+   "file": "granjon pica or cicero 2.jpg",
+   "box": [
+    730,
+    1050,
+    1060,
+    1120
+   ],
+   "note": "272. Granjon Pica Italic B [It 82], 1554 (right of the plate lost in the gutter)",
+   "rows": [
+    {
+     "seq": "ABCEFGHIKLMNOPRS",
+     "prefix": true
+    },
+    {
+     "seq": "a b c d e f g h i k l m n o p q r ſ s t u",
+     "prefix": true
+    }
+   ]
+  },
+  {
+   "id": "v274a_cic_italic",
+   "face": "cic_italic",
+   "kind": "matrix MA 37",
+   "file": "granjon droit or cicero.jpg",
+   "box": [
+    490,
+    1025,
+    880,
+    1215
+   ],
+   "note": "274. Granjon Pica Italic C 'droite' [It 82], 1565",
+   "rows": [
+    {
+     "seq": "ABCDEFGHIKLMNOPQRSTVXYZ"
+    },
+    {
+     "seq": "a b c d e f g h i j k l m n o p q r ſ s t u v w x y z"
+    },
+    null,
+    null,
+    null,
+    {
+     "seq": "1234567890"
+    },
+    {
+     "seq": ",.;:!?)",
+     "prefix": true
+    }
+   ]
+  },
+  {
+   "id": "v268a_cic_italic",
+   "face": "cic_italic",
+   "kind": "impression, Paris 1549",
+   "file": "garamont pica italic.jpg",
+   "box": [
+    90,
+    1030,
+    345,
+    1100
+   ],
+   "note": "268. Garamont's Pica Italic [It 80], 1545 (control: not Granjon) (its capitals row is upright; not used)",
+   "rows": [
+    null,
+    {
+     "seq": "a b c d e f g h i l m n o p q r",
+     "prefix": true
+    }
+   ]
+  },
+  {
+   "id": "v278a_sa_italic",
+   "face": "sa_italic",
+   "kind": "matrix MA 27a",
+   "file": "granjon english-sized.jpg",
+   "box": [
+    370,
+    1015,
+    930,
+    1205
+   ],
+   "note": "278. Granjon English-sized Italic A, state A (sloped capitals) [It 98], 1543",
+   "rows": [
+    {
+     "seq": "A.sw B C D D.alt E F G H I J K L M N O P Q R S T V W X Y Z"
+    },
+    {
+     "seq": "a b c d e f g h i k l m n o p q r s ſ t u v w x y z"
+    },
+    null,
+    null,
+    null,
+    {
+     "seq": ", . ’ ; : ! ? (",
+     "prefix": true
+    }
+   ]
+  },
+  {
+   "id": "v281a_sa_italic",
+   "face": "sa_italic",
+   "kind": "impression, Lyons 1559",
+   "file": "granjon english-sized or saint augustin.jpg",
+   "box": [
+    400,
+    1130,
+    895,
+    1200
+   ],
+   "note": "281. Granjon 'De Tournes' English-sized Italic B [It 97], 1558, assembled from Froissart 1559",
+   "rows": [
+    {
+     "seq": "A.sw B C D E E.alt F G H I L M N O P Q R S T V Z",
+     "prefix": true
+    },
+    {
+     "seq": "a b c d e f g h i l m n o p q r s ſ t u v x y z"
+    }
+   ]
+  },
+  {
+   "id": "v282a_sa_italic",
+   "face": "sa_italic",
+   "kind": "matrix MA 28",
+   "file": "granjon english-sized or saint augustin2.jpg",
+   "box": [
+    268,
+    950,
+    820,
+    1165
+   ],
+   "note": "282. Granjon English-sized Italic C 'couché' [It 93], 1563",
+   "rows": [
+    {
+     "seq": "A B C D E F G H I J K L M N O P Q R S T V X Y Z"
+    },
+    {
+     "seq": "a b c d e f g h i k l m n o p q r s ſ t u v x y z"
+    },
+    null,
+    null,
+    {
+     "seq": "1234567890"
+    },
+    {
+     "seq": ", . ’ : ? ! ( -",
+     "prefix": true
+    }
+   ]
+  },
+  {
+   "id": "v250a_ga_italic",
+   "face": "ga_italic",
+   "kind": "matrix MA 147",
+   "file": "granjon immportelle long primer.jpg",
+   "box": [
+    520,
+    420,
+    900,
+    550
+   ],
+   "note": "250. Granjon 'Immortelle' Long Primer Italic E [It 65], 1559 (Berner 1592 is its specimen)",
+   "rows": [
+    {
+     "seq": "ABCDEFGHIKLMNOPQRSTVXYZ"
+    },
+    {
+     "seq": "a b c d e f g h i k l m n o p q r s ſ t u v x y z"
+    },
+    null,
+    null,
+    {
+     "seq": ", . : ! ? ( -"
+    }
+   ]
+  },
+  {
+   "id": "v043a_ga_roman",
+   "face": "ga_roman",
+   "kind": "matrix MA 48",
+   "file": "garamont roman.jpg",
+   "box": [
+    470,
+    960,
+    840,
+    1170
+   ],
+   "note": "43. Garamont Long Primer Roman B [R 68], 1555",
+   "rows": [
+    {
+     "seq": "ABCDEFGHIKLMNOPQRSTVXYZ"
+    },
+    null,
+    {
+     "seq": "abcdefghijklmnopqsſtvxyz"
+    },
+    null,
+    null,
+    null,
+    {
+     "seq": "1234567890"
+    },
+    {
+     "seq": ",.;:’!?(",
+     "prefix": true
+    }
+   ]
+  },
+  {
+   "id": "v045a_ga_roman",
+   "face": "ga_roman",
+   "kind": "matrix MA 47",
+   "file": "garamont roman1.jpg",
+   "box": [
+    230,
+    1100,
+    610,
+    1300
+   ],
+   "note": "45. Garamont Long Primer Roman C [R 67], ante 1562",
+   "rows": [
+    {
+     "seq": "ABCDEFGHIKLMNOPQRSTVXYZ"
+    },
+    null,
+    {
+     "seq": "bcdefghijklprsſtvxyz"
+    },
+    null,
+    null,
+    null,
+    {
+     "seq": "1234567890"
+    },
+    {
+     "seq": ",.’’;:!?(",
+     "prefix": true
+    },
+    null
+   ]
+  }
+ ]
+}
