@@ -770,3 +770,24 @@ sheets; configs `sa_*.json`, `ga_*.json`.
   - Not eye-checked: bsb11703240 / bsb11925236 roman ? J E (small counts, J and E junk in every book so far).
 - Nothing packed or rebuilt. Next, with the user's OK: a second supplement (Cicero roman Y ?, italic ?) the way
   pipeline_mdz1 did it, then proofs and the user's OK before any swap.
+
+## Nov 24 2026: three more Munich books vetted; Vervliet scans assessed
+- MDZ job: two workers running (PIDs 19436, 29672, since Nov 21 17:31), 14 of 170 books harvested. New: bsb00089206 (1568),
+  bsb11922697 (1593), bsb11936258 (1574). `vet_mdz.py` rerun (log work/vet_mdz_nov24.log, SUMMARY.md updated).
+  - Romans all pass (0.75-0.79). Italics: bsb11922697 0.895 (best so far); bsb00089206 0.625 and bsb11936258 0.608 FAIL
+    (below the controls' 0.669, like bsb00047165's 0.631). Both failing books are 329 ppi, 1568/1574: possibly another
+    Granjon Pica italic cutting (Vervliet A/B/C, see VERVLIET.md). Not used.
+  - Eye check of letters the fonts lack:
+    - **bsb00089206 cic_roman w (197): real**, the Cicero roman's first good w. Its ? (31) is real too. Y (5) is a ghost; J and E are junk.
+    - bsb11936258 cic_roman: ? (41) real. "J" (245) is "]" (junk); w (6) doubtful.
+    - **bsb11922697 cic_italic: z (16), Z (11), ? (7) look real** (candidates).
+- Pending the user's OK: a second supplement, done like pipeline_mdz1:
+  - Cicero roman: w (bsb00089206); ? and Y (bsb11926719, Nov 21); ? (bsb00089206 / bsb11936258).
+  - Cicero italic: z, Z, ? (bsb11922697); ? (bsb11926719 / bsb11703240).
+  Then proofs and the user's OK before any swap.
+- **Vervliet Conspectus scans** (`N:\Claude Work\French Renaissance Printing`, 600 dpi, plates at actual size) and the Granjon
+  chronology (`N:\Claude Work\Granjon`, pp. 57-64): assessed in **VERVLIET.md**.
+  - Main use: the Plantin-Moretus "cast from matrices" alphabets as a source for letters the fonts lack (figures, ? !, capitals for the
+    Garamond italic, etc.). These need weight calibration and the user's OK as an exception to the 3-impression floor.
+  - Cicero roman = Vervliet 73 (confirmed). Cicero italic tentatively Granjon Pica Italic A (270).
+  - The Garamond roman pages (Conspectus nos. 43, 45) are not scanned.
