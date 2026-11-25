@@ -837,3 +837,10 @@ Cicero roman gains ? Y w (font vs impression IoU median 0.820); Cicero italic ga
   - Parangon targets are inferred: plates 128 and 298 are text specimens, with no alphabet.
   - Required gaps today: Cicero roman ’; Cicero italic K Y w ; : !; S. Augustin italic most capitals; Garamond roman
     ) - ’; the Garamond italic and the Parangon faces have large gaps.
+- **Nov 25 2026: plate punctuation.**
+  - Cicero roman ’ comes from plate 73.
+  - The Garamond roman ) is a TURNED ( from plate 45: the plate has ( and [ but no ). The user wants a genuine,
+    unturned ) found: look for one in books at Long Primer size, or on another plate. Noted in configs/target_sets.json "todo".
+  - Garamond hyphen not added: plate 45's dashes sit near the baseline (rules?).
+  - Plate ( ) are now spaced evenly. The sheet-measured Cicero ) is lopsided (-9 / 178 units), so the borrowed spacing was too.
+  - glyphnames.py (Garamont and _typelib) gains ’ = quoteright U+2019.

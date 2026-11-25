@@ -31,6 +31,7 @@
   },
   "ga_roman": {
    "evidence": "Vervliet 45 (Long Primer Roman C, matrices MA 47): IoU 0.791 (43, Roman B: 0.754)",
+   "todo": "The ) is a turned ( from plate 45, which shows ( and [ but no ). Replace it with a genuine ) from books (or another plate) when found (user, Nov 25 2026). The hyphen is still missing: plate 45's three dashes sit near the baseline, so they may be rules rather than hyphens.",
    "required": {"capitals": "ABCDEFGHIKLMNOPQRSTVXYZ", "lowercase": "abcdefghijklmnopqrstuvxyzſ", "figures": "0123456789", "punctuation": ",.;:?!()-&’"},
    "attested": "",
    "optional": {"chars": "JUWw", "why": "not on the plate; only if Frankfurt books show them"},

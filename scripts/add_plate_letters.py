@@ -29,10 +29,10 @@ import vervliet_plates as VP  # noqa: E402
 PY = [sys.executable, "-I", "-X", "utf8"]
 FACES = {
     # face: (plate id, result json of the current font, config, letters to add)
-    "cic_roman": ("v073a_cic_roman", "work/cic_roman_result_v6.json", "configs/v6/cic_roman.json", "!(01345689:E"),
+    "cic_roman": ("v073a_cic_roman", "work/cic_roman_result_v6.json", "configs/v6/cic_roman.json", "!(01345689:E’"),
     "sa_roman": ("v097b_sa_roman", "work/sa_roman_result_v6.json", "configs/v6/sa_roman.json", "!(01345689KYZk"),
     "ga_roman": ("v045a_ga_roman", "work/ga_roman_result.json", "configs/ga_roman.json",
-                 "!(0123456789:;?ABCDFGHKLMNOPQRSTVXYZjklyz"),
+                 "!(0123456789:;?ABCDFGHKLMNOPQRSTVXYZjklyz)"),  # no -: plate 45's dashes sit on the baseline (rules?)
 }
 REPLACE = {"ga_roman": "Ix", "sa_roman": ":X"}   # Garamond I (broken fragment), x (a mis-cut "ɔu"); S. Augustin colon ("n" fragment), X (stands high, wrong design)
 REFS = [("work/cic_roman_avgS", "work/cic_roman_result_v6.json"), ("work/sa_roman_avgS", "work/sa_roman_result_v6.json"),
@@ -91,15 +91,22 @@ def borrowed(ch, pitch, own, skip_own=False):
             if c in m:
                 return m[c]["lsb"] * f, m[c]["rsb"] * f, m[c]["adv"] * f, d or "own"
         return None
-    if ch == "(":
-        r = look(")")
-        return (r[1], r[0], f"mirror of ) ({r[3]})") if r else None
+    if ch in "()":
+        # even on both sides: the sheet-measured Cicero ) is lopsided (-9 / 178 units), its space taken up by the
+        # word space that follows it in the specimen text (Nov 25 2026)
+        r = look(")") if ch == "(" or ")" not in own else None
+        r = r or look("(")
+        m_ = (r[0] + r[1]) / 2 if r else None
+        return (m_, m_, f"even, mean of the reference's sidebearings ({r[3]})") if r else None
     r = look(ch)
     if r:
         return r[0], r[1], r[3]
     if ch in "!:":
         r = look(";")
         return (r[0], r[1], f"like ; ({r[3]})") if r else None
+    if ch == "’":
+        r = look(",")
+        return (r[0], r[1], f"like , ({r[3]})") if r else None
     return None
 
 
@@ -116,6 +123,10 @@ def main():
         up, base_row, Hc, Wc = G["up"], G["base_row"], G["height"], G["width"]
         pr = jl(f"work/vervliet/{pid}.json"); scale = pr["scale"] * up
         PUNCT_ROWS.clear(); L = plate_letters(pid)
+        if ")" in chars and ")" not in L and "(" in L:
+            # the plates show ( but no ): the printer turned a ( sort upside down (Nov 25 2026)
+            d_, y0_, b_, ri_ = L["("]
+            L[")"] = (np.ascontiguousarray(np.rot90(d_, 2)), y0_, b_, ri_)
         pitch = res["pitch_px"]
         def placed(ch):
             d, y0, b, _ = L[ch]
