@@ -118,7 +118,9 @@ def ocr(bid, files):
                 status(book=bid, step="ocr", page=n0 + k, of=len(files))
             except ValueError:
                 pass
-    kraken_batch.read_pages(todo, rv.V6, suffix="_v6", batch=8, device="cpu", log=blog)
+    # Nov 24 2026 (user's go-ahead): GPU, and segmentation without the McCATMuS reading the harvest never uses;
+    # ~36 s/page instead of ~110, same lines and text (see kraken_batch.read_pages)
+    kraken_batch.read_pages(todo, rv.V6, suffix="_v6", batch=8, device="cuda:0", log=blog, mc_read=False)
     for img in todo:                                   # keep the old fail marker the rest of the job knows
         if os.path.exists(img[:-4] + "_v6.fail") and not os.path.exists(img[:-4] + "_v6.xml"):
             open(img[:-4] + ".v6fail", "w").close()

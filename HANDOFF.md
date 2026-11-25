@@ -821,3 +821,12 @@ Cicero roman gains ? Y w (font vs impression IoU median 0.820); Cicero italic ga
   - Cicero, S. Augustin and Garamond romans (clean and Impression) copied from fonts/_v6_candidate, verified identical.
   - fonts/ttf regenerated (glyph orders match). README coverage updated: Cicero 82, S. Augustin 82, Garamond 69.
   - Pre-swap fonts in work/_before_plate_swap_nov24/. Italics: plate letters still held back until the cutting is settled.
+- **Nov 24-25 2026: Munich harvest sped up (user's go-ahead).**
+  - OCR: `mdz_full.py` now calls `kraken_batch.read_pages(..., device="cuda:0", mc_read=False)`. That means GPU, and
+    segmentation without the unused McCATMuS reading. About 36 s a page instead of about 110; same baselines and text
+    on 4 test pages. The option is new in `_typelib/kraken_batch.py`; defaults are unchanged for Colines (paulus_job.py).
+    A failed batch page is retried on the cpu.
+  - Letter cutting: `scripts/ocr_harvest.py` aligns a page's lines 3 at a time (env GARAMONT_ALIGN_JOBS), then reads
+    them in line order. Output is identical on a test page (2808 letters); 218 s instead of about 540.
+  - Workers restarted Nov 24 21:26. Resume at logon is unchanged (Startup shortcut -> _tools/resume_all_fonts.ps1).
+  - Note: iCloudDrive has used about 1 core continuously since Nov 21; told the user.
