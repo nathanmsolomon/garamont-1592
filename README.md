@@ -18,7 +18,7 @@ TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`)
 - **S. Augustin and Cicero (v6):** the sheets plus letters averaged from books printed in the same type, used only
   for letters the sheet lacks or shows ≤ 3 times. S. Augustin uses Fludd 1617 and Egenolff 1571; Cicero uses Bringer 1613
   (all 607 pages) and, since Nov 18, eye-checked letters from Munich book bsb11764429 (roman K W Z j k;
-  italic capitals B C D F G H J L N O P Q R S T U X and k). Letters judged wrong by eye are in `work/bk6/reject_*.json`. Pre-merge fonts: `work/_before_v6_merge_nov5/`.
+  italic capitals B C D F G H J L N O P Q R S T U X and k) and, since Nov 24, from five more (roman ? Y w; italic ? Z z). Letters judged wrong by eye are in `work/bk6/reject_*.json`. Pre-merge fonts: `work/_before_v6_merge_nov5/`.
 
 | Face | Glyphs | Capitals | Lowercase missing | Figures | Other | Ligatures, alternates |
 |---|---|---|---|---|---|---|
@@ -26,8 +26,8 @@ TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`)
 | Parangon italic | 36 | EJMQ | kwxyz | – | & , - . ſ | ct ſt ſſ, swash A M N |
 | S. Augustin roman | 68 | ABCDEFGHILMNOPQRSTUVX | kw | 2 7 | & ) , - . : ; ? à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi, q alternate |
 | S. Augustin italic | 42 | AIMNQV | jkwz | – | , - . ? à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
-| Cicero roman | 67 | ABCDFGHIKLMNOPQRSTVWXZ | w | 2 7 | & ) , - . ; à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi |
-| Cicero italic | 59 | ABCDEFGHIJLMNOPQRSTUVX | jwz | – | & , - . à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
+| Cicero roman | 70 | ABCDFGHIKLMNOPQRSTVWXYZ | – | 2 7 | & ) , - . ; ? à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi |
+| Cicero italic | 62 | ABCDEFGHIJLMNOPQRSTUVXZ | jw | – | & , - . ? à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
 | Garamond roman | 28 | EI | jklwyz | – | & , . æ ſ | ſt |
 | Garamond italic | 27 | OQ | fhjkwxyz | – | & , . ſ | ct ſt, & alternate |
 

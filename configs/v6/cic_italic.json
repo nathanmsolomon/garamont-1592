@@ -29,7 +29,7 @@
  "rounds": 3,
  "slant": 13.5,
  "synth": "fi:f+i,ſi:ſ+i,ſſi:ſ+ſ+i,ſt:ſ+t,ct:c+t",
- "supp": "work/bk6/br_cic_italic/p*,work/bk6/m29_cic_italic/p*",
+ "supp": "work/bk6/br_cic_italic/p*,work/bk6/m29_cic_italic/p*,work/bk6/m2_bsb11922697_cic_italic/p*,work/bk6/m2_bsb11926719_cic_italic/p*,work/bk6/m2_bsb11703240_cic_italic/p*",
  "fonts_dir": "fonts/_v6_candidate",
  "tag": "_v6",
  "note_v6": "Nov 5: v6 book letters (work/bk6, by-eye rejects in reject_*.json) for letters the sheet lacks or shows <= 3 times",
@@ -39,5 +39,6 @@
   "j"
  ],
  "note_sheet_drop": "Nov 10: these sheet labels are mis-cuts; the books (re-harvested with work/<face>_avg3c, book_harvest_v7) supply them",
- "note_mdz1": "Nov 18: Munich bsb11764429 letters BCDFGHJLNOPQRSTUXjkz only (eye-checked, vet_mdz)"
+ "note_mdz1": "Nov 18: Munich bsb11764429 letters BCDFGHJLNOPQRSTUXjkz only (eye-checked, vet_mdz)",
+ "note_mdz2": "Nov 24: Munich letters bsb11922697 zZ?; bsb11926719 ?; bsb11703240 ? only (eye-checked, vet_mdz)"
 }
