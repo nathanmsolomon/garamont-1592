@@ -11,7 +11,7 @@ never drawn. See `SURVEY.md` for the sources and the reasons for the pilot.
   of the same type (other line breaks, "mihi" for "michi"), so each copy has its own
   transcription.
 
-## Fonts and coverage (Nov 19 2026)
+## Fonts and coverage (Nov 24 2026)
 `fonts/` holds each face in two versions: clean and `Impression` (the averaged printed impression).
 TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`). The fonts are not installed.
 - **Parangon and Garamond:** from the 1592/1622 Berner sheets only. The italics are TIFF builds.
@@ -19,16 +19,21 @@ TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`)
   for letters the sheet lacks or shows ≤ 3 times. S. Augustin uses Fludd 1617 and Egenolff 1571; Cicero uses Bringer 1613
   (all 607 pages) and, since Nov 18, eye-checked letters from Munich book bsb11764429 (roman K W Z j k;
   italic capitals B C D F G H J L N O P Q R S T U X and k) and, since Nov 24, from five more (roman ? Y w; italic ? Z z). Letters judged wrong by eye are in `work/bk6/reject_*.json`. Pre-merge fonts: `work/_before_v6_merge_nov5/`.
+- **Plate letters in the romans (Nov 24, provisional):** letters no sheet or book supplied, each from ONE clean
+  impression on a plate in Vervliet's *Conspectus of French Renaissance Printing Types* that matches the face
+  (Cicero no. 73, S. Augustin no. 97, Garamond no. 45). They also replace four broken sheet glyphs: the Garamond I and x
+  and the S. Augustin colon and X. Weight is matched to the sheet, and spacing is borrowed from the other Garamont
+  romans; see VERVLIET.md. Book letters seen 3 or more times will replace them as they are found.
 
 | Face | Glyphs | Capitals | Lowercase missing | Figures | Other | Ligatures, alternates |
 |---|---|---|---|---|---|---|
 | Parangon roman | 38 | ADEIOS | jkwxyz | – | & , - . æ ſ | ct ſt ſſ, m/n/t alternates |
 | Parangon italic | 36 | EJMQ | kwxyz | – | & , - . ſ | ct ſt ſſ, swash A M N |
-| S. Augustin roman | 68 | ABCDEFGHILMNOPQRSTUVX | kw | 2 7 | & ) , - . : ; ? à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi, q alternate |
+| S. Augustin roman | 82 | ABCDEFGHIKLMNOPQRSTUVXYZ | w | 0–9 | & ! ( ) , - . : ; ? à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi, q alternate |
 | S. Augustin italic | 42 | AIMNQV | jkwz | – | , - . ? à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
-| Cicero roman | 70 | ABCDFGHIKLMNOPQRSTVWXYZ | – | 2 7 | & ) , - . ; ? à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi |
+| Cicero roman | 82 | ABCDEFGHIKLMNOPQRSTVWXYZ | – | 0–9 | & ! ( ) , - . : ; ? à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi |
 | Cicero italic | 62 | ABCDEFGHIJLMNOPQRSTUVXZ | jw | – | & , - . ? à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
-| Garamond roman | 28 | EI | jklwyz | – | & , . æ ſ | ſt |
+| Garamond roman | 69 | ABCDEFGHIKLMNOPQRSTVXYZ | w | 0–9 | & ! ( , . : ; ? æ ſ | ſt |
 | Garamond italic | 27 | OQ | fhjkwxyz | – | & , . ſ | ct ſt, & alternate |
 
 J, U, W, K, k and w were barely used in Latin of the 1590s (I and V stood for J and U), so their absence is

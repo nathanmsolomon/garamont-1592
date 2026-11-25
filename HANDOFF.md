@@ -815,3 +815,9 @@ Cicero roman gains ? Y w (font vs impression IoU median 0.820); Cicero italic ga
   OK after the proofs.
   - Glyph counts: Cicero roman 70 -> 82, S. Augustin roman 68 -> 82, Garamond roman 28 -> 69.
   - Pre-existing flaws seen, not touched: Garamond roman I (broken) and x (mis-cut "ɔu"); S. Augustin roman colon and X.
+- **Nov 24 2026, ~21:40: plate-letter romans SWAPPED IN.** The user's rule: "single impression is fine if it's clean
+  and for a character we need". Also replaced from the plates: the broken Garamond I and x, and the S. Augustin colon
+  and X (add_plate_letters.py REPLACE).
+  - Cicero, S. Augustin and Garamond romans (clean and Impression) copied from fonts/_v6_candidate, verified identical.
+  - fonts/ttf regenerated (glyph orders match). README coverage updated: Cicero 82, S. Augustin 82, Garamond 69.
+  - Pre-swap fonts in work/_before_plate_swap_nov24/. Italics: plate letters still held back until the cutting is settled.

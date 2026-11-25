@@ -168,6 +168,7 @@ averages to `work/<face>_avgV`, where the letters are flagged `provisional`, `pl
   - ! is spaced like ;
   - figures are centred on the 2's advance;
   - j is spaced like the face's i, with its hook kerning left.
-- **Flaws seen in the current fonts, not touched:**
-  - Garamond roman: its I is a broken fragment, and its x is a mis-cut "ɔu". Plate 45a has a good I and x.
-  - S. Augustin roman: its colon is an "n" fragment, and its X stands high.
+- **Broken sheet glyphs replaced from the plates (user's rule: a clean single impression is fine for a character we need):**
+  - Garamond roman: the I (a broken fragment) and the x (a mis-cut "ɔu").
+  - S. Augustin roman: the colon (an "n" fragment) and the X (stood high; wrong design).
+- Swapped into fonts/ on Nov 24 with the user's OK.

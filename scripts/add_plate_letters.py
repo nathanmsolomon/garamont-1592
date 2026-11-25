@@ -34,6 +34,7 @@ FACES = {
     "ga_roman": ("v045a_ga_roman", "work/ga_roman_result.json", "configs/ga_roman.json",
                  "!(0123456789:;?ABCDFGHKLMNOPQRSTVXYZjklyz"),
 }
+REPLACE = {"ga_roman": "Ix", "sa_roman": ":X"}   # Garamond I (broken fragment), x (a mis-cut "ɔu"); S. Augustin colon ("n" fragment), X (stands high, wrong design)
 REFS = [("work/cic_roman_avgS", "work/cic_roman_result_v6.json"), ("work/sa_roman_avgS", "work/sa_roman_result_v6.json"),
         ("work/ga_roman_avg3", "work/ga_roman_result.json"), ("work/par_roman_avg3", "work/par_roman_result.json")]
 
@@ -81,10 +82,10 @@ def plate_letters(pid):
     return out
 
 
-def borrowed(ch, pitch, own):
+def borrowed(ch, pitch, own, skip_own=False):
     """(lsb, rsb) in this face's scan px, from the same letter in a reference face, scaled by body size."""
     def look(c):
-        for d, rj in [(None, None)] + REFS:
+        for d, rj in ([] if skip_own and c == ch else [(None, None)]) + REFS:
             m = own if d is None else jl(f"{d}/metrics.json")["glyphs"]
             f = 1.0 if d is None else pitch / jl(rj)["pitch_px"]
             if c in m:
@@ -132,7 +133,7 @@ def main():
         tgt = {v["ch"]: v["target_area"] for v in G["glyphs"].values() if v.get("target_area")}
         rats = []
         for ch in L:
-            if ch in tgt and len(ch) == 1 and ch.isalpha():
+            if ch in tgt and len(ch) == 1 and ch.isalpha() and ch not in REPLACE.get(face, ""):
                 c_ = placed(ch)
                 if c_ is not None and (c_ > 0.5).sum():
                     rats.append(tgt[ch] / float((c_ > 0.5).sum()))
@@ -146,7 +147,7 @@ def main():
         gid_of = {v["ch"]: k for k, v in G["glyphs"].items()}
         offs = {}
         for ch, (_, _, _, ri) in L.items():
-            if ch in gid_of and ch in tgt:
+            if ch in gid_of and ch in tgt and ch not in REPLACE.get(face, ""):
                 c_ = placed(ch); im = cv2.imread(f"{dst}/avg_{gid_of[ch]}.png", -1)
                 if c_ is None or im is None:
                     continue
@@ -155,8 +156,16 @@ def main():
                     offs.setdefault(ri, []).append(a_ - b_)
         DY = {ri: int(round(np.median(v))) for ri, v in offs.items() if len(v) >= 3 and ri not in PUNCT_ROWS}
         print(face, "row height corrections (up px):", {ri: (DY[ri], len(offs[ri])) for ri in DY}, "punctuation rows", sorted(PUNCT_ROWS))
+        rep = REPLACE.get(face, "")
+        for ch in rep:          # drop the broken sheet glyph (image, entry and its measured spacing)
+            for k in [k for k, v in G["glyphs"].items() if v["ch"] == ch]:
+                del G["glyphs"][k]
+                for pre in ("avg", "inst", "std"):
+                    if os.path.exists(f"{dst}/{pre}_{k}.png"):
+                        os.remove(f"{dst}/{pre}_{k}.png")
+            M["glyphs"].pop(ch, None)
         added = {}
-        for ch in chars:
+        for ch in chars + rep:
             if ch not in L:
                 print(face, ch, "not on the plate"); continue
             if any(v["ch"] == ch for v in G["glyphs"].values()):
@@ -177,7 +186,7 @@ def main():
             ink = can > 0.5
             cols = np.nonzero(ink.any(0))[0]
             inkw = (cols[-1] - cols[0] + 1) / up
-            sb = borrowed(ch, pitch, M["glyphs"])
+            sb = borrowed(ch, pitch, M["glyphs"], skip_own=ch in rep)
             if ch == "j" and "i" in M["glyphs"]:
                 mi = M["glyphs"]["i"]
                 sb = (mi["lsb"] - max(0.0, inkw - mi["inkw"]), mi["rsb"], "like this face's i, the hook kerning left")
@@ -202,7 +211,8 @@ def main():
             img = (can * 65535).astype(np.uint16)
             cv2.imwrite(f"{dst}/avg_{gid}.png", img); cv2.imwrite(f"{dst}/inst_{gid}.png", img)
             G["glyphs"][gid] = dict(ch=ch, n=1, target_area=float(ink.sum()), rejected=[], copies=[f"vervliet_{pid}"],
-                                    plate=f"Vervliet {pid[1:4].lstrip('0')}{pid[4]}", provisional=True)
+                                    plate=f"Vervliet {pid[1:4].lstrip('0')}{pid[4]}", provisional=True,
+                                    **({"replaces": "sheet glyph judged broken by eye"} if ch in rep else {}))
             M["glyphs"][ch] = dict(adv=float(lsb + inkw + rsb), lsb=float(lsb), rsb=float(rsb), inkw=float(inkw), pairs=0,
                                    source=f"Vervliet plate {pid}; sidebearings borrowed: {how}")
             added[ch] = how if isinstance(how, str) else str(how)
@@ -220,7 +230,7 @@ def main():
             if r.returncode:
                 print(r.stdout[-2000:], r.stderr[-3000:]); raise SystemExit(f"build failed: {face} {v}")
             outs.append(fn)
-        report[face] = dict(plate=pid, weight_ratio=round(R, 3), added=added, fonts=outs)
+        report[face] = dict(plate=pid, weight_ratio=round(R, 3), added=added, replaced=rep, fonts=outs)
         print(face, "added", "".join(added), "->", outs)
     old = jl("work/vervliet/plate_letters.json") if os.path.exists(P("work/vervliet/plate_letters.json")) else {}
     old.update(report)
