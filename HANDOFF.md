@@ -805,3 +805,6 @@ sheets; configs `sa_*.json`, `ga_*.json`.
     Next: vet the book harvests against each plate.
   - Eye-checked candidate letters are listed in VERVLIET.md. None feed the fonts: that needs the user's decision on the
     3-impression floor and the weight.
+
+### Nov 24, 19:58: second Munich supplement finished
+Cicero roman gains ? Y w (font vs impression IoU median 0.820); Cicero italic gains ? Z z (0.816); nothing lost. Proofs: proofs/v11/cic_roman.png, cic_italic.png. Candidates in fonts/_v6_candidate, awaiting the user's OK to swap into fonts/.
