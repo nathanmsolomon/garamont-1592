@@ -143,7 +143,7 @@ def main():
     pitch = float(np.median([g for g in gaps if g > 10])) if len(gaps) else 80.0
     # the lines are aligned in parallel (each is its own segment_align.py process, ~4 s, most of it start-up),
     # then read back in line order, so the output is the same as the old one-line-at-a-time loop
-    # (Nov 25 2026: 136 lines of a dense Munich page took 530 s one at a time). GARAMONT_ALIGN_JOBS, default 3.
+    # (Nov 25 2026: 136 lines of a dense Munich page took 530 s one at a time). GARAMONT_ALIGN_JOBS, default 4.
     jobs = []
     for li, L in enumerate(LL):
         if len(L["text"].split()) < 2:
@@ -169,8 +169,12 @@ def main():
                     str(crop.shape[1]), str(crop.shape[0]), os.path.join(d, "line.txt"), avg, d] + extra
         jobs.append((li, L, x0, y0, d, cmd))
     from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(max_workers=max(1, int(os.environ.get("GARAMONT_ALIGN_JOBS", "3")))) as ex:
-        runs = list(ex.map(lambda j: subprocess.run(j[5], capture_output=True, text=True, encoding="utf-8"), jobs))
+    # below-normal priority (user, Nov 25: the harvest is the one job that runs for weeks): it takes the idle
+    # cores without slowing anything interactive, so 4 per worker (8 on this 8-core machine) costs nothing
+    low = getattr(subprocess, "BELOW_NORMAL_PRIORITY_CLASS", 0)
+    with ThreadPoolExecutor(max_workers=max(1, int(os.environ.get("GARAMONT_ALIGN_JOBS", "4")))) as ex:
+        runs = list(ex.map(lambda j: subprocess.run(j[5], capture_output=True, text=True, encoding="utf-8",
+                                                    creationflags=low), jobs))
     for (li, L, x0, y0, d, _), r in zip(jobs, runs):
         ip = os.path.join(d, "instances.json")
         if r.returncode or not os.path.exists(ip):
