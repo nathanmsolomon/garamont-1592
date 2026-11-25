@@ -838,7 +838,7 @@ Cicero roman gains ? Y w (font vs impression IoU median 0.820); Cicero italic ga
   - Required gaps today: Cicero roman ’; Cicero italic K Y w ; : !; S. Augustin italic most capitals; Garamond roman
     ) - ’; the Garamond italic and the Parangon faces have large gaps.
 - **Nov 25 2026: plate punctuation.**
-  - Cicero roman ’ comes from plate 73.
+  - Cicero roman ’ from plate 73; Garamond roman ’ from plate 45 (the first, heavier of its two apostrophes; both are clean).
   - The Garamond roman ) is a TURNED ( from plate 45: the plate has ( and [ but no ). The user wants a genuine,
     unturned ) found: look for one in books at Long Primer size, or on another plate. Noted in configs/target_sets.json "todo".
   - Garamond hyphen not added: plate 45's dashes sit near the baseline (rules?).

@@ -33,7 +33,7 @@ TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`)
 | S. Augustin italic | 42 | AIMNQV | jkwz | – | , - . ? à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
 | Cicero roman | 83 | ABCDEFGHIKLMNOPQRSTVWXYZ | – | 0–9 | & ! ( ) , - . : ; ? ’ à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi |
 | Cicero italic | 62 | ABCDEFGHIJLMNOPQRSTUVXZ | jw | – | & , - . ? à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
-| Garamond roman | 70 | ABCDEFGHIKLMNOPQRSTVXYZ | w | 0–9 | & ! ( ) , . : ; ? æ ſ | ſt |
+| Garamond roman | 71 | ABCDEFGHIKLMNOPQRSTVXYZ | w | 0–9 | & ! ( ) , . : ; ? ’ æ ſ | ſt |
 | Garamond italic | 27 | OQ | fhjkwxyz | – | & , . ſ | ct ſt, & alternate |
 
 ### Realistic targets (Nov 25 2026)
@@ -62,7 +62,7 @@ are inferred, since Vervliet shows those faces only as text.
 | S. Augustin italic | 33 of 60 | B C D E F G H J K L O P R S T X Y Z k z ’ ; : ! ( ) & | – | – | cutting unresolved |
 | Cicero roman | 72 of 72 | – | E 0 1 3 4 5 6 8 9 : ! ( ’ | – | plate |
 | Cicero italic | 53 of 59 | K Y w ; : ! | – | – | cutting unresolved |
-| Garamond roman | 68 of 70 | - ’ | A B C D F G H I K L M N O P Q R S T V X Y Z j k l x y z 0 1 2 3 4 5 6 7 8 9 ; : ? ! ( ) | – | plate |
+| Garamond roman | 69 of 70 | - | A B C D F G H I K L M N O P Q R S T V X Y Z j k l x y z 0 1 2 3 4 5 6 7 8 9 ; : ? ! ( ) ’ | – | plate |
 | Garamond italic | 24 of 56 | A B C D E F G H I K L M N P R S T V X Y Z f h k x y z : ? ! ( - | – | – | plate |
 <!-- /targets -->
 

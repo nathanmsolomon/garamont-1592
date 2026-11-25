@@ -32,7 +32,7 @@ FACES = {
     "cic_roman": ("v073a_cic_roman", "work/cic_roman_result_v6.json", "configs/v6/cic_roman.json", "!(01345689:E’"),
     "sa_roman": ("v097b_sa_roman", "work/sa_roman_result_v6.json", "configs/v6/sa_roman.json", "!(01345689KYZk"),
     "ga_roman": ("v045a_ga_roman", "work/ga_roman_result.json", "configs/ga_roman.json",
-                 "!(0123456789:;?ABCDFGHKLMNOPQRSTVXYZjklyz)"),  # no -: plate 45's dashes sit on the baseline (rules?)
+                 "!(0123456789:;?ABCDFGHKLMNOPQRSTVXYZjklyz)’"),  # no -: plate 45's dashes sit on the baseline (rules?)
 }
 REPLACE = {"ga_roman": "Ix", "sa_roman": ":X"}   # Garamond I (broken fragment), x (a mis-cut "ɔu"); S. Augustin colon ("n" fragment), X (stands high, wrong design)
 REFS = [("work/cic_roman_avgS", "work/cic_roman_result_v6.json"), ("work/sa_roman_avgS", "work/sa_roman_result_v6.json"),
