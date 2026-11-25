@@ -36,8 +36,37 @@ TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`)
 | Garamond roman | 69 | ABCDEFGHIKLMNOPQRSTVXYZ | w | 0–9 | & ! ( , . : ; ? æ ſ | ſt |
 | Garamond italic | 27 | OQ | fhjkwxyz | – | & , . ſ | ct ſt, & alternate |
 
-J, U, W, K, k and w were barely used in Latin of the 1590s (I and V stood for J and U), so their absence is
-authentic. The italic capitals are few because the sheets show few, and most books set upright roman capitals in
+### Realistic targets (Nov 25 2026)
+Not every letter was cast for every fount. `configs/target_sets.json` gives each face the sorts it really had. These
+come from its Vervliet matrix plate, a complete alphabet struck from the surviving matrices, plus what our own sheets
+and books prove. The table below is made by `scripts/coverage_targets.py --readme`.
+- **required:** the fount certainly had the sort.
+- **optional:** another cutting, or a Frankfurt addition. Accepted if found, never counted as missing.
+- **excluded:** no evidence it was cast; not sought.
+
+What the plates settle:
+- **No capital J, U or W in the Garamont romans.** I and V stood for them. Frankfurt castings added W and w for the
+  German market; the Cicero roman's come from German books.
+- **K and k were cast:** they are on every plate.
+- **Italic figures only in some Granjon cuttings:** printers otherwise set roman figures with italic.
+
+Where an italic's cutting is unresolved, required = what all its complete candidate plates share. The Parangon targets
+are inferred, since Vervliet shows those faces only as text.
+
+<!-- targets -->
+| Face | Required present | Missing (required) | Provisional (one plate impression) | Optional present | Basis |
+|---|---|---|---|---|---|
+| Parangon roman | 31 of 69 | B C F G H K L M N P Q R T V X Y Z j k x y z 0 1 2 3 4 5 6 7 8 9 ; : ? ! ( ) | – | – | inferred |
+| Parangon italic | 28 of 56 | A B C D F G H I K L N O P R S T V X Y Z k x y z ; : ? ! | – | j J | inferred |
+| S. Augustin roman | 70 of 70 | – | K X Y Z k 0 1 3 4 5 6 8 9 : ! ( | – | plate |
+| S. Augustin italic | 33 of 60 | B C D E F G H J K L O P R S T X Y Z k z ’ ; : ! ( ) & | – | – | cutting unresolved |
+| Cicero roman | 71 of 72 | ’ | E 0 1 3 4 5 6 8 9 : ! ( | – | plate |
+| Cicero italic | 53 of 59 | K Y w ; : ! | – | – | cutting unresolved |
+| Garamond roman | 67 of 70 | ) - ’ | A B C D F G H I K L M N O P Q R S T V X Y Z j k l x y z 0 1 2 3 4 5 6 7 8 9 ; : ? ! ( | – | plate |
+| Garamond italic | 24 of 56 | A B C D E F G H I K L M N P R S T V X Y Z f h k x y z : ? ! ( - | – | – | plate |
+<!-- /targets -->
+
+The italic capitals are few because the sheets show few, and most books set upright roman capitals in
 italic text; the Cicero italic now has a nearly full set, from a Munich book that prints true italic capitals. Vervliet records that Granjon's early S. Augustin italic was issued with upright capitals, so those may
 be original; they are held back for now.
 

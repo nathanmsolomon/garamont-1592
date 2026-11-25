@@ -830,3 +830,10 @@ Cicero roman gains ? Y w (font vs impression IoU median 0.820); Cicero italic ga
     them in line order. Output is identical on a test page (2808 letters); 218 s instead of about 540.
   - Workers restarted Nov 24 21:26. Resume at logon is unchanged (Startup shortcut -> _tools/resume_all_fonts.ps1).
   - Note: iCloudDrive has used about 1 core continuously since Nov 21; told the user.
+- **Nov 25 2026: realistic target sets (user's request).** `configs/target_sets.json` holds each face's target set
+  (required / attested / optional / excluded), from the Vervliet plate inventories plus what the sheets and books prove.
+  `scripts/coverage_targets.py [--readme]` reports against them and writes the README table between the
+  `<!-- targets -->` markers.
+  - Parangon targets are inferred: plates 128 and 298 are text specimens, with no alphabet.
+  - Required gaps today: Cicero roman ’; Cicero italic K Y w ; : !; S. Augustin italic most capitals; Garamond roman
+    ) - ’; the Garamond italic and the Parangon faces have large gaps.

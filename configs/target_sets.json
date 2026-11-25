@@ -1,0 +1,61 @@
+{
+ "note": "Realistic character targets per face (Nov 25 2026). required = the fount certainly had the sort: shown on the face's Vervliet matrix plate (complete alphabets struck from the surviving matrices) or on our sheets. attested = not on the plate but proved by our sheet or books (Frankfurt castings added sorts for the German market). optional = may have existed (another cutting, or a Frankfurt addition): accepted if found 3+ times, never counted as missing. excluded = no evidence it was cast; not sought. Letters, figures and punctuation only; ligatures, accents and alternates are tracked separately. Where an italic's cutting is unresolved (VERVLIET.md), required = what all its complete candidate plates share, optional = what only some have.",
+ "faces": {
+  "cic_roman": {
+   "evidence": "Vervliet 73 (Pica Roman B, matrices MA 36a), confirmed: IoU 0.807 with the sheet",
+   "required": {"capitals": "ABCDEFGHIKLMNOPQRSTVXYZ", "lowercase": "abcdefghijklmnopqrstuvxyzſ", "figures": "0123456789", "punctuation": ",.;:?!()-&’"},
+   "attested": "Ww",
+   "optional": {"chars": "JU", "why": "not on the plate; accepted only if Frankfurt books show them"},
+   "excluded": {"chars": "", "why": ""}
+  },
+  "cic_italic": {
+   "evidence": "Granjon Pica Italic, cutting unresolved: A (270) and C (274) are the complete plates (B, 272, is cut off)",
+   "required": {"capitals": "ABCDEFGHIKLMNOPQRSTVXYZ", "lowercase": "abcdefghiklmnopqrstuvwxyzſ", "figures": "", "punctuation": ",.;:?!-&"},
+   "attested": "JU",
+   "optional": {"chars": "Wj0123456789()", "why": "W on neither plate (Frankfurt addition if found); j and the figures only on cutting C (274); ( on A, ) on C. Printers otherwise set roman figures with italic"},
+   "excluded": {"chars": "", "why": ""}
+  },
+  "sa_roman": {
+   "evidence": "Vervliet 97 (English-sized Roman B, matrices MA 25a), confirmed: IoU 0.789",
+   "required": {"capitals": "ABCDEFGHIKLMNOPQRSTVXYZ", "lowercase": "abcdefghijklmnopqrstuvxyzſ", "figures": "0123456789", "punctuation": ",.;:?!()-&"},
+   "attested": "U",
+   "optional": {"chars": "JWw’", "why": "not on the plate; W w and J only if Frankfurt books show them"},
+   "excluded": {"chars": "", "why": ""}
+  },
+  "sa_italic": {
+   "evidence": "Granjon English-sized Italic, cutting unresolved: A (278, sloped capitals) and C (282) are the complete plates (281 is assembled from one book)",
+   "required": {"capitals": "ABCDEFGHIJKLMNOPQRSTVXYZ", "lowercase": "abcdefghiklmnopqrstuvxyzſ", "figures": "", "punctuation": ",.’;:?!()-&"},
+   "attested": "",
+   "optional": {"chars": "Ww0123456789j", "why": "W and w only on A (278); figures only on C (282); j on neither, accepted only if books show it"},
+   "excluded": {"chars": "", "why": ""}
+  },
+  "ga_roman": {
+   "evidence": "Vervliet 45 (Long Primer Roman C, matrices MA 47): IoU 0.791 (43, Roman B: 0.754)",
+   "required": {"capitals": "ABCDEFGHIKLMNOPQRSTVXYZ", "lowercase": "abcdefghijklmnopqrstuvxyzſ", "figures": "0123456789", "punctuation": ",.;:?!()-&’"},
+   "attested": "",
+   "optional": {"chars": "JUWw", "why": "not on the plate; only if Frankfurt books show them"},
+   "excluded": {"chars": "", "why": ""}
+  },
+  "ga_italic": {
+   "evidence": "Vervliet 250 (Granjon 'Immortelle' Long Primer Italic E, matrices MA 147)",
+   "required": {"capitals": "ABCDEFGHIKLMNOPQRSTVXYZ", "lowercase": "abcdefghiklmnopqrstuvxyzſ", "figures": "", "punctuation": ",.:?!(-&"},
+   "attested": "",
+   "optional": {"chars": ";)jwJUW0123456789", "why": "not on the plate (its punctuation row is complete); figures: roman figures were set with italic"},
+   "excluded": {"chars": "", "why": ""}
+  },
+  "par_roman": {
+   "evidence": "INFERRED: Vervliet 128 (Garamont's Paragon Roman, 1557) is shown only as a text specimen, no alphabet; set taken from the other Garamont romans (73, 97, 45)",
+   "required": {"capitals": "ABCDEFGHIKLMNOPQRSTVXYZ", "lowercase": "abcdefghijklmnopqrstuvxyzſ", "figures": "0123456789", "punctuation": ",.;:?!()-&"},
+   "attested": "",
+   "optional": {"chars": "JUWw’", "why": "not shown for any Garamont roman; only if books show them"},
+   "excluded": {"chars": "", "why": ""}
+  },
+  "par_italic": {
+   "evidence": "INFERRED: Vervliet 298 (Granjon's Paragon Italic, 1554) is shown only as a text specimen, no alphabet; set taken from the complete Granjon italic plates (270, 274, 278, 282, 250)",
+   "required": {"capitals": "ABCDEFGHIKLMNOPQRSTVXYZ", "lowercase": "abcdefghiklmnopqrstuvxyzſ", "figures": "", "punctuation": ",.;:?!-&"},
+   "attested": "",
+   "optional": {"chars": "()jwJUW0123456789’", "why": "on some Granjon italics only"},
+   "excluded": {"chars": "", "why": ""}
+  }
+ }
+}
