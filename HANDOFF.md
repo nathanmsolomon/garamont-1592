@@ -809,3 +809,9 @@ sheets; configs `sa_*.json`, `ga_*.json`.
 ### Nov 24, 19:58: second Munich supplement finished
 Cicero roman gains ? Y w (font vs impression IoU median 0.820); Cicero italic gains ? Z z (0.816); nothing lost. Proofs: proofs/v11/cic_roman.png, cic_italic.png. Candidates in fonts/_v6_candidate, awaiting the user's OK to swap into fonts/.
 - **Nov 24 2026, ~20:10: SWAPPED IN (user's go-ahead).** The 4 Cicero fonts (second Munich supplement; proofs/v11) copied from fonts/_v6_candidate into fonts/ (verified identical), fonts/ttf regenerated (cmaps match; ? Y w and ? Z z present), README coverage updated (roman 70 glyphs, italic 62). Pre-swap fonts/ and ttf in work/_before_mdz2_swap_nov24/.
+- **Nov 24 2026, ~21:00: Vervliet plate letters added to the three romans (provisional; user's go-ahead "yes" for
+  single plate impressions, romans first).** Built into fonts/_v6_candidate by scripts/add_plate_letters.py; proofs
+  in proofs/v12/. See VERVLIET.md "Plate letters added to the romans". NOT swapped into fonts/: that awaits the user's
+  OK after the proofs.
+  - Glyph counts: Cicero roman 70 -> 82, S. Augustin roman 68 -> 82, Garamond roman 28 -> 69.
+  - Pre-existing flaws seen, not touched: Garamond roman I (broken) and x (mis-cut "ɔu"); S. Augustin roman colon and X.

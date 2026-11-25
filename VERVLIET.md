@@ -148,3 +148,26 @@ impression) and on the weight (k = 0 or 1 px fits best, so the castings are clos
 5. Write a sheet | plate image per letter (as `vet_mdz` does) and a SUMMARY.md.
 
 Then you eye-check, and with your OK the letters go into bk6 as a supplement, as `pipeline_mdz1` did.
+
+## Plate letters added to the romans (Nov 24 2026, provisional)
+User's go-ahead for single plate impressions, romans first. `scripts/add_plate_letters.py` re-segments the plate,
+turns each letter's grey levels into ink density and scales it onto the face's averaged canvas. It copies the
+averages to `work/<face>_avgV`, where the letters are flagged `provisional`, `plate`, n = 1. It builds into
+`fonts/_v6_candidate`; proofs are in `proofs/v12/`. The record is `work/vervliet/plate_letters.json`.
+- **Cicero roman** (73a): ! ( 0 1 3 4 5 6 8 9 : E
+- **S. Augustin roman** (97b): ! ( 0 1 3 4 5 6 8 9 K Y Z k
+- **Garamond roman** (45a): ! ( all figures : ; ? A B C D F G H K L M N O P Q R S T V X Y Z j k l y z
+- **Weight:** matrix proofs carry less ink than the 1592 impressions. Over the letters the plate and the face
+  share, the face/plate ink-area ratio is 1.275 (Cicero), 1.162 (S. Augustin) and 1.314 (Garamond). The added
+  letters are thickened by grey-level dilation to match.
+- **Height:** letter rows are moved by the median offset of their shared letters. A punctuation row's baseline is
+  the bottom of its . : ! ? (the plate's fitted baseline was off by up to a third of the body).
+- **Spacing is borrowed,** since one impression measures nothing:
+  - the same letter in another Garamont roman, scaled by line pitch;
+  - ( mirrors );
+  - ! is spaced like ;
+  - figures are centred on the 2's advance;
+  - j is spaced like the face's i, with its hook kerning left.
+- **Flaws seen in the current fonts, not touched:**
+  - Garamond roman: its I is a broken fragment, and its x is a mis-cut "ɔu". Plate 45a has a good I and x.
+  - S. Augustin roman: its colon is an "n" fragment, and its X stands high.
