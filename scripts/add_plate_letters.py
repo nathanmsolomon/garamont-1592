@@ -187,6 +187,10 @@ def main():
             cols = np.nonzero(ink.any(0))[0]
             inkw = (cols[-1] - cols[0] + 1) / up
             sb = borrowed(ch, pitch, M["glyphs"], skip_own=ch in rep)
+            if ch == "X":   # symmetric: spaced like V (the borrowed Cicero X's measured spacing is lopsided, 24 vs 9 px)
+                v_ = borrowed("V", pitch, M["glyphs"])
+                if v_:
+                    sb = (v_[0], v_[1], "like V (" + v_[2] + ")")
             if ch == "j" and "i" in M["glyphs"]:
                 mi = M["glyphs"]["i"]
                 sb = (mi["lsb"] - max(0.0, inkw - mi["inkw"]), mi["rsb"], "like this face's i, the hook kerning left")

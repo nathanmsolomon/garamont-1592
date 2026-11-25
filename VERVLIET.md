@@ -172,3 +172,4 @@ averages to `work/<face>_avgV`, where the letters are flagged `provisional`, `pl
   - Garamond roman: the I (a broken fragment) and the x (a mis-cut "ɔu").
   - S. Augustin roman: the colon (an "n" fragment) and the X (stood high; wrong design).
 - Swapped into fonts/ on Nov 24 with the user's OK.
+- The replacement X (S. Augustin, Garamond) is spaced like the face's V: the borrowed Cicero X spacing was lopsided (24 vs 9 px).
