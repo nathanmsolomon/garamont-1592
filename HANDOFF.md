@@ -844,3 +844,12 @@ Cicero roman gains ? Y w (font vs impression IoU median 0.820); Cicero italic ga
   - Garamond hyphen not added: plate 45's dashes sit near the baseline (rules?).
   - Plate ( ) are now spaced evenly. The sheet-measured Cicero ) is lopsided (-9 / 178 units), so the borrowed spacing was too.
   - glyphnames.py (Garamont and _typelib) gains ’ = quoteright U+2019.
+- **Dec 1 2026: eight new Munich books vetted** (log work/vet_mdz_dec01.log, work/vet_mdz/SUMMARY.md).
+  - Romans: all 8 pass (0.72-0.84).
+  - Italics: pass bsb00015612, bsb11437911, bsb11929625, bsb11935793 (0.78-0.84); fail bsb11396138, bsb11396151,
+    bsb11689851, bsb11742272 (0.62-0.65).
+  - Counts found in passing books: roman E up to 2194 per book (earlier books' "E" was the "Et" sign: eye-check needed),
+    U 41 (bsb11742272), J many (earlier junk "]"); italic K 11, w 2, j 583 (bsb11935793), J 7.
+  - Figures other than 2 and 7, and ! ( : ’, never appear: the v6 OCR model probably lacks them, so the books cannot
+    replace the plate letters until it learns them.
+  - NOT yet eye-checked; no supplement built.
