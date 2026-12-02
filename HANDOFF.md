@@ -853,3 +853,9 @@ Cicero roman gains ? Y w (font vs impression IoU median 0.820); Cicero italic ga
   - Figures other than 2 and 7, and ! ( : ’, never appear: the v6 OCR model probably lacks them, so the books cannot
     replace the plate letters until it learns them.
   - NOT yet eye-checked; no supplement built.
+- **Dec 2 2026: Cicero roman U swapped into fonts/ (user's OK).** Eye check of the Dec 1 candidates (contact sheets):
+  - Accepted: roman U from bsb11742272 (Mylius 1618), 41 clean impressions. Built by `scripts/pipeline_mdz3.py`
+    (whitelist pack work/bk6/m3_bsb11742272_cic_roman, rebuild, plate letters re-added); proof proofs/v13/cic_roman.png.
+    Cicero roman now 84 glyphs. Backup: work/_before_mdz3/.
+  - Rejected: Thucydides (bsb11935793) italic "K" = upright roman K and X set in italic text; roman E in every book
+    (real E, but each crop takes in the next letter, so the plate E stays until the E crop width is fixed).
