@@ -859,3 +859,34 @@ Cicero roman gains ? Y w (font vs impression IoU median 0.820); Cicero italic ga
     Cicero roman now 84 glyphs. Backup: work/_before_mdz3/.
   - Rejected: Thucydides (bsb11935793) italic "K" = upright roman K and X set in italic text; roman E in every book
     (real E, but each crop takes in the next letter, so the plate E stays until the E crop width is fixed).
+
+## Dec 3 2026: Glyph Review fixes (user's go-ahead "Yes, start"); candidates NOT swapped
+- The user graded every glyph in the Glyph Review app (N:\Claude Work\Glyph Review, reviews.json). The 46 Garamont glyphs marked
+  break / too poor / not recognizable were traced to their averages (`work/glyphfix_dec03/map_flags.py` -> flags.json).
+- Impression stacks re-dumped per face (`dump_stacks.py`, CASLON_DUMP_STACK; average.py's dump now also saves `ids`).
+  Contact sheets `work/glyphfix_dec03/sheets/<face>.png`, numbered impressions = the "keep" numbers in fixes.json.
+- **Main cause: wrong letters labelled into the stacks** (e.g. Garamond italic m held 'as', 'te', a; v held 'et', 'ar';
+  Parangon roman b = 1 real b of 3). Fixed by keeping only true impressions and combining with the shape average (SDF,
+  avg_methods_test.sdf_mean), as the user asked ("use their solution").
+- `fix_build.py`: copies the face's template dir, replaces only the fixed avg_/inst_ images, builds with build.py, then
+  transplants ONLY those glyphs into copies of fonts/ -> **fonts/_glyphfix_candidate/** (all other glyphs verified
+  byte-identical; a rebuild of untouched glyphs reproduces fonts/ exactly). Proof: work/glyphfix_dec03/proof_all.png.
+- 30 glyphs fixed. Not fixed, need the user's decision:
+  - par_roman|n.alt: one impression: an n with a long baseline tail that overlaps its neighbours; drop n.alt?
+  - par_roman|c_t: one impression only; nothing to average
+  - par_italic|f: 2 real f impressions found, but the f kerns past its metric box and the build crops it: needs its spacing re-measured
+  - par_italic|E: one impression, with specks; nothing to average
+  - par_italic|N.swsh: one impression, cut with a full stop and part of an e
+  - par_italic|h: its one impression has a closed bowl: it may be a b, not an h
+  - par_italic|j: one impression, cut with a colon
+  - par_italic|longs_t: its one impression is 'us', not ſt: drop the glyph?
+  - ga_italic|O: its one impression is a P or R, not an O: drop the glyph?
+  - ga_italic|ampersand.alt: one impression only (genuine)
+  - ga_roman|six: a single plate impression (Vervliet 45a); nothing to average
+  - ga_roman|nine: a single plate impression (Vervliet 45a); nothing to average
+  - sa_italic|M.swsh: 1 real swash M found (impression 4), but the old metrics crop it: needs its spacing re-measured
+  - sa_italic|Q: one impression only (genuine)
+  - sa_roman|q.alt: its one impression is an n, not a q: drop the glyph?
+  - cic_italic|ampersand.alt: one impression only (genuine)
+- Garamont's 89 old 'too much ink' marks await the user's sorting into over-inked (2) vs blotches (3).
+- **Dec 3 2026: SWAPPED IN (user: "Yes, swap them").** The 16 candidates from fonts/_glyphfix_candidate copied into fonts/ (cmp identical); fonts/ttf regenerated (glyph orders and cmaps match). Pre-swap fonts + ttf in work/_before_glyphfix_swap_dec03/. Glyph Review data rebuilt: the 30 fixed glyphs show as "Changed, re-check". Not committed yet.

@@ -488,6 +488,13 @@ def main():
         if all(it[2] in supp for it in items):
             target_area *= float(np.mean([weight_ratio[group(it[2])] for it in items]))
         info[gid] = dict(ch=ch, n=int(len(stack)), target_area=target_area, rejected=rejected, copies=sorted({os.path.basename(d) for _, _, d, _ in items}))
+        if os.environ.get("CASLON_DUMP_STACK"):
+            # experiments only (scripts/avg_methods_test.py): the registered impressions
+            # this glyph's mean was made from; off by default, changes nothing in a build
+            os.makedirs(os.environ["CASLON_DUMP_STACK"], exist_ok=True)
+            np.savez_compressed(os.path.join(os.environ["CASLON_DUMP_STACK"], f"{gid}.npz"),
+                                stack=stack.astype(np.float16), unwarped=unwarped if unwarped is not None else stack.astype(np.float16),
+                                tots=tots, isb=isb, ids=ids, target_area=target_area, base_row=base_row * UP, up=UP)
         if thin and pick is not None and pick in list(ids0):
             info[gid]["single"] = pick       # build.py leaves it out of the clean font
         print(ch, len(stack), "of", len(items), [r["score"] for r in rejected])
