@@ -1,5 +1,14 @@
 # Handoff (started Oct 28 2026; status block updated Nov 11 2026, 06:30)
 
+**Dec 4 2026: "diamond" gap fills removed from the clean fonts (user: "Do all six, and they can push immediately").**
+Hairline recovery (build.py recover_hairlines, in _typelib and Garamont's own build.py) filled the lens-shaped grey gap
+where two strokes nearly touch, capping a stroke with a small diamond or bridging two strokes. `_drop_gap_fills` now drops
+an added piece if it is small (<= 4.8 rm^2, <= 4.5 rm long; rm = median half-stroke), touches one part of the letter only,
+and more than 35% of its outline touches the letter. Env TYPELIB_HAIRLINE_GAPFILL=1 restores the old behaviour.
+Applied by transplanting only the changed glyphs (shipped advances kept) with N:/Claude Work/Glyph Review/gapfix/gapfix.py;
+old/new builds reproduced the shipped fonts 100%. Proof: Glyph Review/gapfix/proof_*.png. Backups: work/_before_gapfix_dec04/.
+Changed: Garamont1592Cicero-Roman: ampersand Q; Garamont1592Cicero-Italic: ampersand.alt M.swsh a c_t u longs_t longs_longs; Garamont1592S.Augustin-Italic: M.swsh V a u y agrave longs_i; Garamont1592S.Augustin-Roman: M f_f_i p ae; Garamont1592Parangon-Italic: N.swsh n r longs_longs; Garamont1592Garamond-Italic: ampersand.alt O a c_t d; Garamont1592Parangon-Roman: b m.alt ae; Garamont1592Garamond-Roman: nine Q X g n x.
+
 **Git (Nov 17 2026):** this folder is a git repo, pushed to the PRIVATE GitHub repo nathanmsolomon/garamont-1592
 (user's go-ahead). The whitelist `.gitignore` keeps scans, work files and proofs local. Commit and push after real changes.
 
