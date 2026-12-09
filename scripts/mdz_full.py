@@ -194,6 +194,7 @@ def main():
                 if low_space():
                     raise OSError(28, "disk low after harvest; book will be redone")
                 open(os.path.join(SRC, bid, "harvested"), "w").write("ok")
+                drop_ocr_copies(bid)
                 break
             except Exception as e:             # one bad book must not end the run
                 log(f"error {bid}: {type(e).__name__}: {e}")
@@ -205,6 +206,21 @@ def main():
 
 
 MIN_FREE_GB = 8
+
+
+def drop_ocr_copies(bid):
+    """Dec 8 2026 (user's OK): once a book is harvested, delete the page-scan copies Kraken read in the OCR
+    folder; the originals stay in source/books/mdz/<bid>, and the ALTO XML stays. To harvest the book again,
+    copy the .jpg files back from source first (ocr() does this for any page without its XML)."""
+    d = os.path.join(ov.OCR, f"mdz_{bid}")
+    if not os.path.isdir(d):
+        return
+    n = b = 0
+    for f in os.listdir(d):
+        src = os.path.join(SRC, bid, f)
+        if f.endswith(".jpg") and os.path.exists(src) and os.path.getsize(src) > 0:
+            p = os.path.join(d, f); b += os.path.getsize(p); os.remove(p); n += 1
+    log(f"  {bid}: deleted {n} OCR scan copies ({b / 2**30:.1f} GB); originals kept in source")
 
 
 def low_space():
