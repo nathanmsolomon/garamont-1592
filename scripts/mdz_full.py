@@ -59,7 +59,11 @@ def status(**kw):
 def pages(bid, cap):
     d = os.path.join(SRC, bid); os.makedirs(d, exist_ok=True)
     mp = os.path.join(d, "manifest.json")
-    raw = open(mp, "rb").read() if os.path.exists(mp) else hu.get(MANIFEST.format(bid))
+    raw = open(mp, "rb").read() if os.path.exists(mp) else b""
+    try:
+        json.loads(raw)
+    except ValueError:                                 # missing, or cut short (the Dec 6 full disk)
+        raw = hu.get(MANIFEST.format(bid))
     open(mp, "wb").write(raw)
     canv = json.loads(raw)["sequences"][0]["canvases"]
     n = len(canv)
@@ -167,24 +171,53 @@ def main():
     sel = book_list()
     log(f"start: {len(sel)} books, " + (f"up to {cap} pages each" if cap else "whole volumes")
         + (f"; worker {w} of {W} (list positions % {W} == {w})" if W > 1 else ""))
+    errors = 0
     for i, r in enumerate(sel):
         if i % W != w:
             continue
         bid = r["book"]
         if os.path.exists(os.path.join(SRC, bid, "harvested")):
             continue
-        try:
-            n, files = pages(bid, cap)
-            log(f"[{i + 1}/{len(sel)}] {bid} ({r['face']}, {r['year']}) {len(files)} of {n} pages: {r['title'][:60]}")
-            status(book=bid, n=i + 1, of=len(sel), step="ocr")
-            ocr(bid, files)
-            status(book=bid, n=i + 1, of=len(sel), step="harvest")
-            harvest(bid, r["face"])
-            open(os.path.join(SRC, bid, "harvested"), "w").write("ok")
-        except Exception as e:                 # one bad book must not end the run
-            log(f"error {bid}: {type(e).__name__}: {e}")
+        while True:
+            # Dec 8 2026: on Dec 6 the disk filled, and every remaining book failed in seconds and the worker
+            # reported DONE. Now a low disk pauses the worker and the same book is tried again; a book is marked
+            # harvested only if the disk still had room at the end (pages that failed have no instances.json
+            # and are redone on the retry).
+            wait_for_space()
+            try:
+                n, files = pages(bid, cap)
+                log(f"[{i + 1}/{len(sel)}] {bid} ({r['face']}, {r['year']}) {len(files)} of {n} pages: {r['title'][:60]}")
+                status(book=bid, n=i + 1, of=len(sel), step="ocr")
+                ocr(bid, files)
+                status(book=bid, n=i + 1, of=len(sel), step="harvest")
+                harvest(bid, r["face"])
+                if low_space():
+                    raise OSError(28, "disk low after harvest; book will be redone")
+                open(os.path.join(SRC, bid, "harvested"), "w").write("ok")
+                break
+            except Exception as e:             # one bad book must not end the run
+                log(f"error {bid}: {type(e).__name__}: {e}")
+                if not (isinstance(e, OSError) and (e.errno == 28 or getattr(e, "winerror", 0) == 112 or low_space())):
+                    errors += 1
+                    break
     status(step="finished")
-    log(f"WORKER {w} DONE" if W > 1 else "ALL BOOKS DONE")
+    log((f"WORKER {w} DONE" if W > 1 else "ALL BOOKS DONE") if not errors else f"worker {w} ended with {errors} failed books")
+
+
+MIN_FREE_GB = 8
+
+
+def low_space():
+    return shutil.disk_usage(ROOT).free < MIN_FREE_GB * 2**30
+
+
+def wait_for_space():
+    if not low_space():
+        return
+    log(f"disk below {MIN_FREE_GB} GB free: waiting")
+    while low_space():
+        time.sleep(600)
+    log("disk has room again: resuming")
 
 
 if __name__ == "__main__":
