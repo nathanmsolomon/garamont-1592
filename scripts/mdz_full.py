@@ -135,7 +135,26 @@ def harvest(bid, face):
     ov.ROMAN_FILL, ov.ITAL_FILL = r7.ROMAN_FILL, r7.ITAL_FILL
     rv.OUT = os.path.join(ROOT, "work", "book_harvest_mdz")
     rv.LOG = LOG; rv.status = lambda **kw: None
-    rv.phase2()
+    # Dec 9 2026: the disk filled for two minutes mid-book and 242 pages failed; phase2 logs a failed page
+    # and moves on. Pages that fail for lack of space are now counted, and phase2 runs again once there is
+    # room (it redoes only pages without instances.json), so the book is not marked harvested with gaps.
+    plain = getattr(rv, "_plain_log", rv.log); rv._plain_log = plain
+    full = [0]
+
+    def counting_log(*a):
+        s = " ".join(str(x) for x in a)
+        if "Errno 28" in s or "WinError 112" in s or "not enough space" in s:
+            full[0] += 1
+        plain(*a)
+    rv.log = counting_log
+    for attempt in range(5):
+        full[0] = 0
+        wait_for_space()
+        rv.phase2()
+        if not full[0]:
+            return
+        log(f"  {bid}: {full[0]} pages failed for lack of disk space; harvesting them again")
+    raise OSError(28, f"{bid}: pages still failing for lack of disk space")
 
 
 def book_list():
