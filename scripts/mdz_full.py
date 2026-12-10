@@ -23,7 +23,7 @@ Per book, in list order:
      (reharvest_v7.py's fill lists) -> work/book_harvest_mdz/mdz_<bsb id>_<face>/
 Log: work/mdz_full.log. Status: work/mdz_full_status.json.
 """
-import os, sys, json, time, shutil, subprocess, importlib.util
+import os, sys, json, time, shutil, subprocess, importlib.util, glob
 import numpy as np
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -150,6 +150,14 @@ def harvest(bid, face):
     for attempt in range(5):
         full[0] = 0
         wait_for_space()
+        # Dec 10 2026: a page whose instances.json was cut short by a full disk counts as done in phase2 and then
+        # breaks the book's counts (bsb11924639 p0030, Dec 9): such a page is redone
+        for fc in FACES[face]:
+            for ij in glob.glob(os.path.join(rv.OUT, f"mdz_{bid}_{fc[0]}", "p*", "instances.json")):
+                try:
+                    json.load(open(ij, encoding="utf-8"))
+                except ValueError:
+                    os.remove(ij); log(f"  {bid}: {os.path.relpath(ij, rv.OUT)} was cut short; page redone")
         rv.phase2()
         if not full[0]:
             return
