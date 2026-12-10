@@ -64,7 +64,7 @@ foreach ($w in 0, 1) {
   else { Launch "mdz_full_w$w" "`"$root\scripts\mdz_full.py`" --workers 2 --worker $w" }
 }
 # rich_test.py: Cicero roman built with the books also helping thinly attested letters (Dec 10 2026, a test;
-# writes only work/_rich_test, work/cic_romanR*, fonts/_rich_test, proofs/rich_test); finished when
+# same pipeline as the shipped fonts: letter checks + SDF; writes only work/_rich_test, proofs/rich_test); finished when
 # work\_rich_test\summary.json exists
 if (Running 'rich_test\.py') { 'rich_test running' }
 elseif (Test-Path "$root\work\_rich_test\summary.json") { 'rich_test finished' }
