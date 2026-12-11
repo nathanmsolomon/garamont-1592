@@ -34,7 +34,31 @@ FACES = {
     "ga_roman": ("v045a_ga_roman", "work/ga_roman_result.json", "configs/ga_roman.json",
                  "!(0123456789:;?ABCDFGHKLMNOPQRSTVXYZjklyz)’"),  # no -: plate 45's dashes sit on the baseline (rules?)
 }
-REPLACE = {"ga_roman": "Ix", "sa_roman": ":X"}   # Garamond I (broken fragment), x (a mis-cut "ɔu"); S. Augustin colon ("n" fragment), X (stands high, wrong design)
+# Dec 11 2026 (user: "Yes, add them"): the Parangon plates DO have matrix alphabets (128b, 298b; the Nov 25 note
+# was wrong), and the Garamond italic gets its plate 250a. Italic plate letters are sheared upright by the face's
+# slant first (the sheet averages are traced upright and build.py leans them), and borrow italic spacing.
+# The Parangon italic plate has no plain T: its swash T is used (user: "the swash T looks good"); ) is a turned ( as before.
+FACES.update({
+    "par_roman": ("v128b_par_roman", "work/par_roman_result.json", "configs/par_roman.json",
+                  "BCFGHKLMNPQRTVXYZjkxyz0123456789;:?!()’"),
+    "par_italic": ("v298b_par_italic", "work/par_italic_result.json", "configs/par_italic.json",
+                   "ABCDFGHIKLNOPRSTVXYZkwxyz0123456789;:?!()’"),
+    "ga_italic": ("v250a_ga_italic", "work/ga_italic_result.json", "configs/ga_italic.json",
+                  "ABCDEFGHIKLMNPRSTVXYZfhkxyz:!?()-"),
+})
+# Dec 11 2026: rescored with the plates deslanted, the italic cuttings separate: Cicero italic = Granjon Pica Italic
+# A (270a, 1548; ties with B 272a, both well above C 274a and the Garamont control 268a); S. Augustin italic = Granjon
+# English Italic C 'couché' (282a, 1563; wins 18-1 and 21-1 letter by letter). Figures for Cicero italic exist only
+# on 274a, the losing cutting, so they are not taken.
+FACES.update({
+    "cic_italic": ("v270a_cic_italic", "work/cic_italic_result_v6.json", "configs/v6/cic_italic.json", "!(:KY)"),   # w: its counters close up when thickened to the face weight (a blot); not taken
+    "sa_italic": ("v282a_sa_italic", "work/sa_italic_result_v6.json", "configs/v6/sa_italic.json",
+                  "BCDEFGHJKLOPRSTXYZkz0123456789()’"),   # its sloped : and ! split in two on the plate: not taken
+})
+REFS_IT = [("work/cic_italic_avgS", "work/cic_italic_result_v6.json"), ("work/sa_italic_avgS", "work/sa_italic_result_v6.json"),
+           ("work/ga_italic_avg3", "work/ga_italic_result.json"), ("work/par_italic_avg3", "work/par_italic_result.json")]
+OUT_DIR = os.environ.get("PLATE_OUT", "fonts/_v6_candidate")
+REPLACE = {"ga_roman": "Ix", "sa_roman": ":X", "ga_italic": "Ov"}   # Garamond italic O (a blotted P) and v (broken fragment), Dec 11; Garamond I (broken fragment), x (a mis-cut "ɔu"); S. Augustin colon ("n" fragment), X (stands high, wrong design)
 REFS = [("work/cic_roman_avgS", "work/cic_roman_result_v6.json"), ("work/sa_roman_avgS", "work/sa_roman_result_v6.json"),
         ("work/ga_roman_avg3", "work/ga_roman_result.json"), ("work/par_roman_avg3", "work/par_roman_result.json")]
 
@@ -50,7 +74,19 @@ def jl(p):
 PUNCT_ROWS = set()
 
 
-def plate_letters(pid):
+def upright(patch, base_local, slant):
+    """Undo an italic's slant about its baseline row: a point h px above the baseline moves left by h*tan(slant)."""
+    t = np.tan(np.radians(slant)); h, w = patch.shape
+    padl = int(np.ceil(t * max(base_local, 0))) + 2; padr = int(np.ceil(t * max(h - base_local, 0))) + 2
+    p = np.pad(patch, ((0, 0), (padl, padr)))
+    # dst(x, y) = src(x + t*(base - y), y)
+    M = np.float32([[1, -t, t * base_local], [0, 1, 0]])
+    q = cv2.warpAffine(p, M, (p.shape[1], h), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP)
+    cols = np.nonzero((q > 0.02).any(0))[0]
+    return q[:, cols[0]:cols[-1] + 1] if len(cols) else q
+
+
+def plate_letters(pid, slant=0.0):
     """{label: (density patch at plate resolution, y of its top, baseline y)} for one alphabet."""
     spec = {a["id"]: a for a in jl("configs/vervliet_plates.json")["alphabets"]}[pid]
     gray, mask = VP.load_region(spec["file"], spec["box"])
@@ -78,14 +114,17 @@ def plate_letters(pid):
             if "+" in t or t in out:
                 continue
             keep = cv2.dilate(g["mask"].astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
-            out[t] = (dens[g["y0"]:g["y1"], g["x0"]:g["x1"]] * keep, g["y0"], g["base"], ri)
+            patch = dens[g["y0"]:g["y1"], g["x0"]:g["x1"]] * keep
+            if slant:
+                patch = upright(patch, g["base"] - g["y0"], slant)
+            out[t] = (patch, g["y0"], g["base"], ri)
     return out
 
 
-def borrowed(ch, pitch, own, skip_own=False):
+def borrowed(ch, pitch, own, skip_own=False, refs=None):
     """(lsb, rsb) in this face's scan px, from the same letter in a reference face, scaled by body size."""
     def look(c):
-        for d, rj in ([] if skip_own and c == ch else [(None, None)]) + REFS:
+        for d, rj in ([] if skip_own and c == ch else [(None, None)]) + (refs or REFS):
             m = own if d is None else jl(f"{d}/metrics.json")["glyphs"]
             f = 1.0 if d is None else pitch / jl(rj)["pitch_px"]
             if c in m:
@@ -122,7 +161,8 @@ def main():
         G = json.load(open(f"{dst}/glyphs.json", encoding="utf-8")); M = json.load(open(f"{dst}/metrics.json", encoding="utf-8"))
         up, base_row, Hc, Wc = G["up"], G["base_row"], G["height"], G["width"]
         pr = jl(f"work/vervliet/{pid}.json"); scale = pr["scale"] * up
-        PUNCT_ROWS.clear(); L = plate_letters(pid)
+        slant = C.get("slant", 0); refs = REFS_IT + REFS if slant else REFS   # italic first; roman for letters no italic has (K Y w ; : ! ( ))
+        PUNCT_ROWS.clear(); L = plate_letters(pid, slant)
         if ")" in chars and ")" not in L and "(" in L:
             # the plates show ( but no ): the printer turned a ( sort upside down (Nov 25 2026)
             d_, y0_, b_, ri_ = L["("]
@@ -197,9 +237,9 @@ def main():
             ink = can > 0.5
             cols = np.nonzero(ink.any(0))[0]
             inkw = (cols[-1] - cols[0] + 1) / up
-            sb = borrowed(ch, pitch, M["glyphs"], skip_own=ch in rep)
+            sb = borrowed(ch, pitch, M["glyphs"], skip_own=ch in rep, refs=refs)
             if ch == "X":   # symmetric: spaced like V (the borrowed Cicero X's measured spacing is lopsided, 24 vs 9 px)
-                v_ = borrowed("V", pitch, M["glyphs"])
+                v_ = borrowed("V", pitch, M["glyphs"], refs=refs)
                 if v_:
                     sb = (v_[0], v_[1], "like V (" + v_[2] + ")")
             if ch == "j" and "i" in M["glyphs"]:
@@ -210,7 +250,7 @@ def main():
                 if two:
                     adv, how = two["adv"], "figure: ink centred on this face's '2' advance"
                 else:
-                    for d, rj_ in REFS:
+                    for d, rj_ in refs:
                         m2 = jl(f"{d}/metrics.json")["glyphs"]
                         if "2" in m2:
                             adv = m2["2"]["adv"] * pitch / jl(rj_)["pitch_px"]
@@ -219,6 +259,15 @@ def main():
                     else:
                         adv, how = 1.25 * inkw, "figure: 1.25 x ink width"
                 sb = ((adv - inkw) / 2, (adv - inkw) / 2, how)
+            # Dec 11 2026: some references measured garbage for rare letters (Cicero italic k/z: sidebearings of
+            # -25/-51 px on a 57 px letter; the Cicero roman w). A sidebearing below -15% of the ink width (outside
+            # letters that really kern: f j ſ Q ’) is not believed: the face's own similar letter is used instead.
+            ANALOG = {"k": "hbl", "w": "vu", "z": "ecx", "x": "vu", "y": "vu", "K": "HR", "Y": "VT"}
+            if sb is not None and ch in ANALOG and min(sb[0], sb[1]) < -0.15 * inkw:
+                for a_ in ANALOG[ch]:
+                    if a_ in M["glyphs"]:
+                        sb = (M["glyphs"][a_]["lsb"], M["glyphs"][a_]["rsb"], f"like this face's {a_} (borrowed value {sb[2]} implausible)")
+                        break
             if sb is None:
                 print(face, ch, "no spacing reference"); continue
             lsb, rsb, how = sb
@@ -239,7 +288,7 @@ def main():
                  ([f"--extra={C['extra']}"] if C.get("extra") and os.path.exists(P(f"{C['extra']}/metrics.json")) else [])
         outs = []
         for v, sfx in (("clean", ""), ("impression", "Impression")):
-            fn = f"fonts/_v6_candidate/{fam.replace(' ', '')}{sfx}-{style}.otf"
+            fn = f"{OUT_DIR}/{fam.replace(' ', '')}{sfx}-{style}.otf"
             r = subprocess.run(PY + [P("scripts/build.py"), f"work/{face}_avgV", v, str(pitch), fn] + common,
                                cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
             if r.returncode:

@@ -278,7 +278,7 @@
      "seq": "1234567890"
     },
     {
-     "seq": ", . ’ : ? ! ( -",
+     "seq": ", . ’ :a :b ? !a !b ( -",
      "prefix": true
     }
    ]
@@ -372,6 +372,75 @@
      "prefix": true
     },
     null
+   ]
+  },
+  {
+   "id": "v128b_par_roman",
+   "face": "par_roman",
+   "kind": "matrix MA 97",
+   "file": "paragon roman2.jpg",
+   "box": [
+    160,
+    735,
+    790,
+    1070
+   ],
+   "note": "128. Garamont's Paragon Roman [R 128], 1557, as cast from matrices MA 97 (added Dec 11 2026)",
+   "rows": [
+    {
+     "seq": "ABCDEFGHIKLMNOPQRSTVXYZ"
+    },
+    {
+     "seq": "abcdefghijklmnopqrſstuvxyz"
+    },
+    null,
+    null,
+    null,
+    {
+     "seq": "1234567890"
+    },
+    {
+     "seq": ", . ’ ‘2 ”a ”b ; : ! ? ( [ - *",
+     "prefix": true
+    },
+    null
+   ]
+  },
+  {
+   "id": "v298b_par_italic",
+   "face": "par_italic",
+   "kind": "matrix MA 15",
+   "file": "granjon paragon or petit-parangon2.jpg",
+   "box": [
+    150,
+    525,
+    870,
+    980
+   ],
+   "note": "298. Granjon's Paragon Italic [It 130], 1554, as cast from matrices MA 15 (added Dec 11 2026); no plain T: the swash T (4th of the last row) is used as T, user's choice Dec 11",
+   "rows": [
+    {
+     "seq": "A B C D E F G H I J K L M N O P Q R S V X Y Z"
+    },
+    {
+     "seq": "a b c d e f g h i j k l m n o p q r ſ s t u v w x y z"
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+     "seq": "1234567890"
+    },
+    {
+     "seq": ", . ’ ; : ! ? ( -",
+     "prefix": true
+    },
+    null,
+    {
+     "seq": "N.sw P.sw R.sw T",
+     "prefix": true
+    }
    ]
   }
  ]

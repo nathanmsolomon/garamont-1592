@@ -297,6 +297,25 @@ def place(g, base_in, scale, geo, k=0):
     return out
 
 
+# Dec 11 2026: the sheet templates of the italics are traced UPRIGHT (build.py leans them by the config slant), but the
+# plates show the letters as printed, sloped. Comparing the two unsheared gave every italic plate 0.42-0.65 and left
+# the italic cuttings "unsettled". Italic plate letters are now sheared upright about their baseline for the sheet
+# comparison (the font, rendered sloped, is still compared with the sloped letter).
+def _slant(face):
+    for p_ in (os.path.join(ROOT, "configs", "v6", face + ".json"), os.path.join(ROOT, "configs", face + ".json")):
+        if os.path.exists(p_):
+            return float(json.load(open(p_, encoding="utf-8")).get("slant", 0))
+    return 0.0
+
+
+def _upright(mask, base_local, slant):
+    t = np.tan(np.radians(slant)); h, w = mask.shape
+    padl = int(np.ceil(t * max(base_local, 0))) + 2; padr = int(np.ceil(t * max(h - base_local, 0))) + 2
+    p = np.pad(mask.astype(np.float32), ((0, 0), (padl, padr)))
+    M = np.float32([[1, -t, t * base_local], [0, 1, 0]])
+    return cv2.warpAffine(p, M, (p.shape[1], h), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP) >= 0.5
+
+
 # ---------- main ----------
 def run_alphabet(a, T, geo, F):
     gray, mask = load_region(a["file"], a["box"])
@@ -333,6 +352,13 @@ def run_alphabet(a, T, geo, F):
     cv2.imwrite(os.path.join(OUT, f"{a['id']}_seg.png"), seg)
     if not glyphs:
         return res, {}
+    sl = _slant(a["face"]) if os.environ.get("VERVLIET_DESLANT", "1") != "0" else 0.0
+    slanted = {}
+    if sl:
+        res["deslant_deg"] = sl
+        for t, g, b in glyphs:
+            slanted[id(g)] = dict(g)
+            g["mask"] = _upright(g["mask"], b - g["y0"], sl)
     # scale: template ink height / plate ink height over shared letters
     ratios = [ink_h(T[t]) / max(1, ink_h(g["mask"])) for t, g, b in glyphs if t in T and len(t) == 1 and t.isalpha()]
     if not ratios:   # no shared letter: fall back to the font
@@ -359,7 +385,8 @@ def run_alphabet(a, T, geo, F):
         if t in T:
             r["iou_sheet_raw"] = round(iou(raw, center(T[t])), 3); r["iou_sheet"] = round(iou(wt, center(T[t])), 3)
         if t in F:
-            r["iou_font"] = round(iou(wt, center(F[t])), 3)
+            gf = slanted.get(id(g), g)
+            r["iou_font"] = round(iou(center(place(gf, b, scale, geo, best_k)), center(F[t])), 3)
         res["letters"][lab] = r
         safe = "".join(f"{ord(c):04X}" for c in lab)
         cv2.imwrite(os.path.join(OUT, a["id"], f"{safe}.png"), (255 - wt.astype(np.uint8) * 255))

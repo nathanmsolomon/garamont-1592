@@ -365,7 +365,9 @@ def main():
                 above = [i for i in keepl if st[i, 1] + st[i, 3] <= st[mb, 1]]
                 dot = max(above, key=lambda i: st[i, 4]) if above else None
             keepl = [i for i in keepl if i == dot or a[lab == i].max() >= 0.55]
-        if (len(ch) == 1 and ch.isupper()) or ch.endswith(".sc"):
+        # plate letters (one matrix casting, segmented on its own) carry no neighbours' pieces: keep all their parts
+        # (Dec 11 2026: the Garamond italic plate K's stem does not touch its arm and was dropped as a "neighbour")
+        if ((len(ch) == 1 and ch.isupper()) or ch.endswith(".sc")) and not v.get("plate"):
             # capitals have no detached parts; small separate pieces are neighbours
             # repeated in every copy of the same forme (a descender from the line
             # above, the italic Q's tail running under R)

@@ -9,7 +9,7 @@
    "excluded": {"chars": "", "why": ""}
   },
   "cic_italic": {
-   "evidence": "Granjon Pica Italic, cutting unresolved: A (270) and C (274) are the complete plates (B, 272, is cut off)",
+   "evidence": "Granjon Pica Italic A (270, 1548): rescored Dec 11 with the plates deslanted, A ties B (272) and beats C (274) and Garamont's 268",
    "required": {"capitals": "ABCDEFGHIKLMNOPQRSTVXYZ", "lowercase": "abcdefghiklmnopqrstuvwxyzſ", "figures": "", "punctuation": ",.;:?!-&"},
    "attested": "JU",
    "optional": {"chars": "Wj0123456789()", "why": "W on neither plate (Frankfurt addition if found); j and the figures only on cutting C (274); ( on A, ) on C. Printers otherwise set roman figures with italic"},
@@ -23,7 +23,7 @@
    "excluded": {"chars": "", "why": ""}
   },
   "sa_italic": {
-   "evidence": "Granjon English-sized Italic, cutting unresolved: A (278, sloped capitals) and C (282) are the complete plates (281 is assembled from one book)",
+   "evidence": "Granjon English-sized Italic C 'couche' (282, 1563): rescored Dec 11 with the plates deslanted, C beats A (278) 18-1 and B (281) 21-1",
    "required": {"capitals": "ABCDEFGHIJKLMNOPQRSTVXYZ", "lowercase": "abcdefghiklmnopqrstuvxyzſ", "figures": "", "punctuation": ",.’;:?!()-&"},
    "attested": "",
    "optional": {"chars": "Ww0123456789j", "why": "W and w only on A (278); figures only on C (282); j on neither, accepted only if books show it"},

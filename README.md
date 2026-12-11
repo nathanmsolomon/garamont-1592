@@ -56,14 +56,14 @@ are inferred, since Vervliet shows those faces only as text.
 <!-- targets -->
 | Face | Required present | Missing (required) | Provisional (one plate impression) | Optional present | Basis |
 |---|---|---|---|---|---|
-| Parangon roman | 31 of 69 | B C F G H K L M N P Q R T V X Y Z j k x y z 0 1 2 3 4 5 6 7 8 9 ; : ? ! ( ) | – | – | inferred |
-| Parangon italic | 28 of 56 | A B C D F G H I K L N O P R S T V X Y Z k x y z ; : ? ! | – | j J | inferred |
-| S. Augustin roman | 70 of 70 | – | K X Y Z k 0 1 3 4 5 6 8 9 : ! ( | – | plate |
-| S. Augustin italic | 33 of 60 | B C D E F G H J K L O P R S T X Y Z k z ’ ; : ! ( ) & | – | – | cutting unresolved |
-| Cicero roman | 72 of 72 | – | E 0 1 3 4 5 6 8 9 : ! ( ’ | U | plate |
-| Cicero italic | 53 of 59 | K Y w ; : ! | – | – | cutting unresolved |
-| Garamond roman | 69 of 70 | - | A B C D F G H I K L M N O P Q R S T V X Y Z j k l x y z 0 1 2 3 4 5 6 7 8 9 ; : ? ! ( ) ’ | – | plate |
-| Garamond italic | 24 of 56 | A B C D E F G H I K L M N P R S T V X Y Z f h k x y z : ? ! ( - | – | – | plate |
+| Parangon roman | 69 of 69 | – | ’ B C F G H K L M N P Q R T V X Y Z j k x y z 0 1 2 3 4 5 6 7 8 9 ; : ? ! ( ) | J U W w ’ | inferred |
+| Parangon italic | 56 of 56 | – | 1 ( 8 9 3 ) 6 2 w 7 ’ 5 4 0 A B C D F G H I K L N O P R S T V X Y Z k x y z ; : ? ! | ( ) j w J U W 0 1 2 3 4 5 6 7 8 9 ’ | inferred |
+| S. Augustin roman | 70 of 70 | – | K X Y Z k 0 1 3 4 5 6 8 9 : ! ( | J W w ’ | plate |
+| S. Augustin italic | 60 of 60 | – | 1 8 9 3 6 2 7 5 4 0 B C D E F G H J K L O P R S T X Y Z k z ’ ( ) | W w 0 1 2 3 4 5 6 7 8 9 | plate |
+| Cicero roman | 72 of 72 | – | E 0 1 3 4 5 6 8 9 : ! ( ’ | J U | plate |
+| Cicero italic | 59 of 59 | – | ) ( K Y : ! | W 0 1 2 3 4 5 6 7 8 9 ( ) | plate |
+| Garamond roman | 70 of 70 | – | A B C D F G H I K L M N O P Q R S T V X Y Z j k l x y z 0 1 2 3 4 5 6 7 8 9 ; : ? ! ( ) ’ | J U W w | plate |
+| Garamond italic | 56 of 56 | – | ) A B C D E F G H I K L M N O P R S T V X Y Z f h k v x y z : ? ! ( - | ; ) w J U W 0 1 2 3 4 5 6 7 8 9 | plate |
 <!-- /targets -->
 
 The italic capitals are few because the sheets show few, and most books set upright roman capitals in

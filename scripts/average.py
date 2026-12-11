@@ -24,6 +24,30 @@ RAISED = {"'"}   # marks that float well above the baseline (book OCR also label
 ONLY = os.environ.get("CASLON_ONLY_CHARS")   # re-average just these characters (scripts/redo_chars.py)
 
 
+
+# Dec 4 2026 (user approved via the Garamont session: "Yes, hand it over"): shape averaging.
+# GARAMONT_COMBINE=sdf (or TYPELIB_COMBINE=sdf) combines the registered impressions of every letter
+# with 2+ copies by averaging their signed distance fields instead of their ink: each impression is
+# binarized at its own Otsu level (tots), the distances (negative inside) are averaged and turned back
+# into a soft density image. A lone smudge or a shoulder bite on one copy moves the edge a little
+# instead of leaving a grey blot. build.py's area-matched threshold (target_area) keeps the weight.
+COMBINE = os.environ.get("GARAMONT_COMBINE") or os.environ.get("TYPELIB_COMBINE") or "mean"
+# Dec 8 2026: env CASLON_DROP_IDS = a json file {character: [impression id, ...]} of impressions to leave out
+DROP_IDS = json.load(open(os.environ["CASLON_DROP_IDS"], encoding="utf-8")) if os.environ.get("CASLON_DROP_IDS") else {}
+
+
+def _sdf(mask):
+    m = mask.astype(np.uint8)
+    return cv2.distanceTransform(1 - m, cv2.DIST_L2, 5) - cv2.distanceTransform(m, cv2.DIST_L2, 5)
+
+
+def sdf_mean(stack, tots, soft=2.0):
+    """Shape average of a registered stack (scripts/avg_methods_test.py, Dec 3)."""
+    acc = np.zeros(stack.shape[1:], np.float32)
+    for s, t in zip(stack, tots):
+        acc += _sdf(s.astype(np.float32) > t)
+    return (1.0 / (1.0 + np.exp(np.clip(acc / len(stack) / soft, -50, 50)))).astype(np.float32)
+
 def dot_parts(s, base):
     """(stem top row, dot bottom row) of one registered impression, or None when it
     shows no detached dot above its main stroke (an OCR-misread long s or f)."""
@@ -249,6 +273,14 @@ def main():
             items = up_
             if not items:
                 continue
+        if DROP_IDS.get(ch):
+            # Dec 8 2026: impressions rejected by the letter-definition checks (Glyph Review/letterdefs:
+            # wrong structure or wrong shape), or by hand, named by id (book dir/file) - input, not a patch
+            n0_ = len(items)
+            items = [it for it in items if os.path.basename(os.path.normpath(it[2])) + "/" + it[0]["file"] not in DROP_IDS[ch]]
+            print(ch, "impressions dropped by the drop list:", n0_ - len(items), "of", n0_)
+            if not items:
+                continue
         # beyond a couple of hundred the mean no longer changes; also keep the
         # stack (float32 canvases) within about 2.5 GB of memory
         cap = int(min(MAX_PER_GLYPH, max(40, 2.5e9 / (H * UP * W * UP * 4 * 2))))
@@ -465,6 +497,8 @@ def main():
             # neighbours. Give it the smoothing its average lacks (none at ~20+).
             sig = 2.0 * UP * np.sqrt(1 - len(stack) / 20.0)
             mean = cv2.GaussianBlur(mean.astype(np.float32), (0, 0), sig)
+        if COMBINE == "sdf" and len(stack) >= 2:
+            mean = sdf_mean(stack, tots)     # replaces the mean, the 2-3 vote and the small-n smoothing
         gid = glyph_id(ch)
         cv2.imwrite(os.path.join(out, f"avg_{gid}.png"), (mean * 65535).astype(np.uint16))
         cv2.imwrite(os.path.join(out, f"std_{gid}.png"), (np.clip(std * 2, 0, 1) * 255).astype(np.uint8))

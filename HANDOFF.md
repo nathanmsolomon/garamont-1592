@@ -1,5 +1,48 @@
 # Handoff (started Oct 28 2026; status block updated Nov 11 2026, 06:30)
 
+**Dec 11 2026: Garamond roman J -> I and U -> V (user: "use an I for both I and J, and V for U and V").** cmap aliases
+only (U+004A -> glyph I, U+0055 -> glyph V) in Garamond roman clean + Impression, OTF + TTF; backup
+work/_before_sdf_dec09/before_JU_dec11/. Re-add after any rebuild of that face.
+**Dec 11 2026: the Parangon plates DO have full alphabets (the Nov 25 "text specimen, no alphabet" note was wrong).**
+French Renaissance Printing/paragon roman2.jpg = fig. 128b, matrix casting MA 97: A-Z (no J U W), a-z with j k x y z (no w),
+ligatures, 1234567890, , . ' ; : ! ? ( [ - *. "granjon paragon or petit-parangon2.jpg" = fig. 298b, MA 15: sloped
+capitals A-Z with J, a-z with k w x y z, 1234567890, , . ' ; : ! ? ( -, swash capitals. Figs 128 and 298 (the *.jpg
+without "2") are the 1567 Plantin Index characterum pages themselves. 600 dpi, cap height ~115 px. Next: add v128b /
+v298b alphabets to configs/vervliet_plates.json and run add_plate_letters.py for par_roman / par_italic (not done).
+Dec 11 later (user: "Yes, add them"; "the swash T looks good"): DONE as candidates, NOT installed. v128b/v298b added to
+vervliet_plates.json (roman IoU vs sheet 0.84; italic 0.44 only because italic templates are upright and plates were not
+deslanted). add_plate_letters.py: par_roman, par_italic, ga_italic; italics sheared upright by the face slant; italic
+spacing refs first then roman; implausible borrowed sidebearings (< -15% ink) -> own similar letter; PLATE_OUT env;
+ga_italic REPLACE "Ov" (O was a blotted P, v a fragment; plate v is Granjon's looped v). build.py: plate letters keep
+all their parts (ga italic K's stem was dropped). work/plates_dec11/plate_transplant.py puts the new letters into copies
+of the INSTALLED fonts (fonts/_plate_install; italic capital tails overhang), then baseline_pass.py -> fonts/_baseline_candidate
+(Parangon italic capitals floated 16-64 u). Proof work/plates_dec11/plate_proof.png. Par italic T = swash T.
+INSTALLED Dec 11 (user: "Yes, install"): the 6 fonts in fonts/ + fonts/ttf (checked <= 1.1 u); backup
+work/_before_sdf_dec09/before_plates_dec11/. Glyph counts: Parangon roman 79, Parangon italic 80, Garamond italic 62.
+Glyph Review data.json rebuilt. Seen, not touched: Garamond italic l reaches -136 below the baseline; Parangon roman E rsb 359.
+Dec 11, later: ITALIC CUTTINGS RESCORED with deslant (scripts/vervliet_plates.py now shears italic plate letters upright
+before the sheet comparison; VERVLIET_DESLANT=0 for the old way; old outputs in work/plates_dec11/vervliet_before_deslant/).
+Cicero italic = 270a Pica Italic A 1548 (0.67-0.70; ties 272a B, beats 274a C 0.63 and Garamont 268a 0.62).
+S. Augustin italic = 282a English Italic C couche 1563 (0.745; wins 18-1 / 21-1). Plate letters INSTALLED (user: "Yes, install"):
+Cicero italic + K Y ! ( : ) (70 glyphs); S. Augustin italic + B-Z capitals k z 0-9 ( ) ' (77 glyphs). Not taken: Cicero w
+(counters close when thickened: a blot), Cicero figures (only on losing cutting 274a), S. Augustin : and ! (split in two on
+the plate; 282a punctuation row now labelled ", . ' :a :b ? !a !b ( -"). Backup work/_before_sdf_dec09/before_plates_italics_dec11/.
+Book harvest: last usable new letters Nov 24 (mdz2). Munich harvest STOPPED Dec 11 (user: "Yes, stop it"): both mdz_full workers killed; resume_all.ps1's mdz_full block
+switched off (foreach over @(); old copy work/plates_dec11/resume_all_before.ps1). Restartable where it left off.
+Dec 11: J->I and U->V cmap aliases for every face where the letter is on neither the font nor its Vervliet plate
+(user: "use an I for both I and J, and V for U and V"): J in Cicero/S. Augustin/Parangon roman + Garamond italic; U in
+Parangon roman + S. Augustin/Garamond/Parangon italic (Garamond roman done earlier). All 16 TTFs rebuilt and checked.
+Backup work/_before_sdf_dec09/before_JU_all_dec11/. W/w then SET AS VV / vv (user: "Yes, use VV and vv"): work/plates_dec11/add_vv.py adds W (w) = two copies of the
+face's own V (v), advance 2x V, wherever W (w) is missing: all faces except Cicero roman (book W w) and Parangon italic w
+(plate). 16 TTFs rebuilt + checked; backup work/_before_sdf_dec09/before_VV_dec11/; proof work/plates_dec11/vv_proof.png.
+Dec 11: FIGURES + POINTS FROM THE SAME-BODY PARTNER (user: "swap in the characters that would have been used"):
+work/plates_dec11/copy_partner.py copies outline + advance unchanged (each font's 1000 u = its measured body; roman and
+italic bodies agree within 3 %). Cicero + Garamond italic got 0-9 ; ' from their romans; S. Augustin italic ; : ! & from
+its roman; S. Augustin roman ' from its italic (respaced like the roman comma: the italic one kerned 105 u over the next
+letter); Garamond roman - from its italic. Backup work/_before_sdf_dec09/before_partner_dec11/; proof partner_proof.png.
+FOUND: the Cicero/S. Augustin italic cuttings were scored against upright templates without deslanting the plates, so
+their 0.50-0.65 scores (why their plate letters were held) are not meaningful: rescore with deslant.
+
 **Dec 9 2026 evening: ALL EIGHT faces installed (user: rebuild TTFs + refresh Glyph Review).** fonts/ = fonts/_baseline_candidate:
 S. Augustin roman + Cicero roman now SDF rollout too (sa_roman holds E f_i longs_i longs_longs in holds.json; R g guarded),
 baseline pass on all 8 (work/filter_dec08/baseline_pass.py, report baseline_report.json, proof baseline_proof.png),

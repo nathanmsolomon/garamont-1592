@@ -58,7 +58,9 @@ if (Running 'pipeline_mdz2\.py') { 'pipeline_mdz2 running' }
 elseif (Test-Path "$root\work\pipeline_mdz2_summary.json") { 'pipeline_mdz2 finished' }
 else { Launch 'pipeline_mdz2' "`"$root\scripts\pipeline_mdz2.py`"" }
 # mdz_full.py runs as two workers since Nov 17 (batched Kraken); each is finished when the log holds "WORKER <k> DONE"
-foreach ($w in 0, 1) {
+# STOPPED Dec 11 2026 (user: "Yes, stop it"): the books gave no usable new letter after Nov 24; the plates fill the gaps.
+# Remove "@()" -> "0, 1" to resume; the harvest restarts where it left off.
+foreach ($w in @()) {
   if (Running "mdz_full\.py`"? --workers 2 --worker $w") { "mdz_full worker $w running" }
   elseif ((Test-Path "$root\work\mdz_full.log") -and (Select-String -Path "$root\work\mdz_full.log" -Pattern "WORKER $w DONE" -Quiet)) { "mdz_full worker $w finished" }
   else { Launch "mdz_full_w$w" "`"$root\scripts\mdz_full.py`" --workers 2 --worker $w" }
