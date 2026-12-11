@@ -40,6 +40,10 @@ work/plates_dec11/copy_partner.py copies outline + advance unchanged (each font'
 italic bodies agree within 3 %). Cicero + Garamond italic got 0-9 ; ' from their romans; S. Augustin italic ; : ! & from
 its roman; S. Augustin roman ' from its italic (respaced like the roman comma: the italic one kerned 105 u over the next
 letter); Garamond roman - from its italic. Backup work/_before_sdf_dec09/before_partner_dec11/; proof partner_proof.png.
+Dec 11: PUSHED (5f22d76, all 16 fonts + scripts + README coverage; work/plates_dec11 scripts force-added) and
+INSTALLED on this PC: scripts/install_fonts.ps1 copies fonts/ttf to the per-user Fonts folder on C:, registers them
+under HKCU and tells running programs. Run it in a normal PowerShell (the Claude app sees a private copy of that
+folder/registry) after every font change; close Word first if a font is in use.
 FOUND: the Cicero/S. Augustin italic cuttings were scored against upright templates without deslanting the plates, so
 their 0.50-0.65 scores (why their plate letters were held) are not meaningful: rescore with deslant.
 
