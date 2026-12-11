@@ -1,5 +1,44 @@
 # Handoff (started Oct 28 2026; status block updated Nov 11 2026, 06:30)
 
+**Dec 9 2026 evening: ALL EIGHT faces installed (user: rebuild TTFs + refresh Glyph Review).** fonts/ = fonts/_baseline_candidate:
+S. Augustin roman + Cicero roman now SDF rollout too (sa_roman holds E f_i longs_i longs_longs in holds.json; R g guarded),
+baseline pass on all 8 (work/filter_dec08/baseline_pass.py, report baseline_report.json, proof baseline_proof.png),
+Cicero roman w respaced like v (fixups.respace: advance 167 -> 618, ink had started at -192; outline unchanged).
+hmtx lsb set to ink xMin in all 16 OTFs. Backup of the fonts before: `work/_before_sdf_dec09/before_final/` (with ttf/).
+make_ttf.py (_typelib) FIXED: TrueType lsb must equal glyf xMin incl. off-curve points, else clean-font glyphs shifted right
+up to 30 u (old TTFs up to 9 u; Caslon/other revivals' TTFs made before Dec 9 likely have the same offset, NOT redone).
+TTFs checked: all 16 within 1 u of the OTFs. Glyph Review data.json rebuilt (Garamont: 323 "changed, re-check").
+Cicero roman w source survey (w_impressions.png, w_by_book.png): w is only in book harvests (bsb00089206 197, bsb11402011 62
+of the same design; bsb11725114 28 of a lighter design; the rest mislabels/capitals). Stack used 90 from bsb00089206 only.
+Dec 10: bsb11402011 vetted (core 0.758, added to vet_mdz/SUMMARY.md), packed to work/filter_dec08/w_src/, w re-averaged
+from both books (w_redo.py mean/drops/sdf/build -> fonts/_w_candidate). Result practically identical to the installed w
+(w_two_books_big.png): the ~50 px scans can't resolve the inner strokes, so NOT installed. No better w in the 28 Cicero books harvested so far; 25 Cicero books are still in the
+mdz_full.py queue (same ~300-340 ppi, so only a cleaner printing could help): redo the w survey (w_by_book.png) as they land.
+Known still open: Garamond italic v broken; Garamond italic "O" = blotted P.
+
+**Dec 9 2026: SDF averaging + automatic impression drops installed for 6 of 8 faces (user: "should replace the shipped").**
+Garamond R/I, Parangon R/I, S. Augustin I, Cicero I (clean + Impression, 12 fonts) are in fonts/, fonts/ttf regenerated.
+Backup of the fonts before: `work/_before_sdf_dec09/` (with ttf/). Work and scripts: `work/filter_dec08/` (rollout.py prep/swap,
+proof_rollout.py, holds.json). Drops come from the letter-definition structure check + shape check
+(N:/Claude Work/Glyph Review/letterdefs, imp_check.run_dir); a letter keeps at least max(3, half) of its impressions.
+Shape from SDF of the kept impressions, ink weight (target_area) kept as shipped. Only glyphs that changed were swapped
+(shipped advances kept). Kept as shipped: the Dec 3 hand fixes; any glyph whose new version fails its letter definition
+where the shipped one passes; holds.json (Garamond roman x and I, Parangon italic f, S. Augustin italic M.swsh: new averages wrong).
+average.py now has GARAMONT_COMBINE=sdf and CASLON_DROP_IDS (uncommitted). S. Augustin roman + Cicero roman still to do
+(their first run died on a full N: drive Dec 9 morning; redo running). Not yet committed/pushed.
+Dec 9 investigation of the four held glyphs: (1) Garamond roman x and I are Vervliet PLATE letters (glyphs.json "plate"),
+replacing sheet glyphs judged broken; rollout.py now never touches plate letters (S. Augustin roman ':' and 'X' would have
+been hit). (2) Parangon italic f: 4 of its 6 "f" impressions are mislabeled (ei, a blob, &g, a blob); the new average uses the
+2 real ones and is better than the shipped mush, BUT the f's advance width is 16 units in the shipped font (pre-existing): f
+overprints the next letter. (3) S. Augustin italic swash M: 3 of 4 impressions are junk; the shape check dropped the one real
+swash M (#4, 0078.png) as least typical. Typicality fails when most impressions are wrong, and variants have no definition.
+FIXED and installed Dec 9 (user: "fix both"): Parangon italic f = new average of the 2 real f's, advance 232 (the long s's,
+stem aligned with it: filter_dec08/fixups.py); S. Augustin italic M.swsh = impression #4 alone (filter_dec08/singles.json),
+advance from the plain M's right side bearing. Previous versions: work/_before_sdf_dec09/before_fixups/.
+Dec 9 (user: "yes"): S. Augustin italic I, M, a, agrave, c, u moved down onto the baseline (14-64 units; their sheet
+impressions were registered to a misjudged baseline): filter_dec08/fixups.py baseline(). Q checked: genuine (one sheet
+impression, the 2-shaped italic Q). V (+25) and x (+22) still sit a little high (book impressions show the same). Previous: work/_before_sdf_dec09/before_baseline/.
+
 **Dec 4 2026: "diamond" gap fills removed from the clean fonts (user: "Do all six, and they can push immediately").**
 Hairline recovery (build.py recover_hairlines, in _typelib and Garamont's own build.py) filled the lens-shaped grey gap
 where two strokes nearly touch, capping a stroke with a small diamond or bridging two strokes. `_drop_gap_fills` now drops
@@ -899,3 +938,10 @@ Cicero roman gains ? Y w (font vs impression IoU median 0.820); Cicero italic ga
   - cic_italic|ampersand.alt: one impression only (genuine)
 - Garamont's 89 old 'too much ink' marks await the user's sorting into over-inked (2) vs blotches (3).
 - **Dec 3 2026: SWAPPED IN (user: "Yes, swap them").** The 16 candidates from fonts/_glyphfix_candidate copied into fonts/ (cmp identical); fonts/ttf regenerated (glyph orders and cmaps match). Pre-swap fonts + ttf in work/_before_glyphfix_swap_dec03/. Glyph Review data rebuilt: the 30 fixed glyphs show as "Changed, re-check". Not committed yet.
+- **Dec 11 2026: test — should the books also help thinly attested letters? NO (result, scripts/rich_test.py).**
+  The Cicero roman rebuilt through the Dec 9 pipeline (letter checks + SDF), book threshold 3 (control) vs 10 vs 20.
+  Letters the books then help (N h v & æ f; at 20 also l p b d s ſ) come out blunter, heavier in the serifs and joins,
+  and further from the sheet impressions: IoU vs the sheet fell 0.03-0.21 (e.g. h 0.877 -> 0.737, l 0.836 -> 0.627).
+  The 1613 Bringer impressions (the bulk of the book letters) are heavier-inked and rounder than Berner's sheets.
+  Keep RARE = 3: books fill gaps only. Proofs: proofs/rich_test/ (cic_roman_letters.png side by side with the sheet).
+  Work in work/_rich_test/ (can be deleted). fonts/ untouched.
