@@ -1,0 +1,1437 @@
+[
+ {
+  "book": "bsb00015059",
+  "year": 1581,
+  "roman": 0.6555,
+  "mm20_at300": 96.6,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 72.4,
+  "size_at400": "Philosophie",
+  "title": "Congeries Paracelsicae Chemiae De Transmutati",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10974381",
+  "year": 1613,
+  "roman": 0.655,
+  "mm20_at300": 94.7,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 71.0,
+  "size_at400": "Philosophie",
+  "title": "Solis E Puteo Emergentis: Sive Dissertationis",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11407876",
+  "year": 1590,
+  "roman": 0.644,
+  "mm20_at300": 84.5,
+  "size_at300": "CICERO",
+  "mm20_at400": 63.4,
+  "size_at400": "Garamond",
+  "title": "Ivsti Lipsi[i] Epistolarvm Selectarvm Centuri",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11725114",
+  "year": 1610,
+  "roman": 0.6305000000000001,
+  "mm20_at300": 84.5,
+  "size_at300": "CICERO",
+  "mm20_at400": 63.4,
+  "size_at400": "Garamond",
+  "title": "Philippi Scherbii Politices Sapientiae in nob",
+  "face": "cic"
+ },
+ {
+  "book": "bsb00047165",
+  "year": 1568,
+  "roman": 0.6295,
+  "mm20_at300": 83.7,
+  "size_at300": "CICERO",
+  "mm20_at400": 62.8,
+  "size_at400": "-",
+  "title": "Fevdalivm Conclvsionvm Decades Qvatvor, Qvibv",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11764429",
+  "year": 1610,
+  "roman": 0.629,
+  "mm20_at300": 82.9,
+  "size_at300": "CICERO",
+  "mm20_at400": 62.2,
+  "size_at400": "-",
+  "title": "V. Illustris Bilibaldi Pirckheimeri, Consilia",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11926719",
+  "year": 1578,
+  "roman": 0.6285000000000001,
+  "mm20_at300": 82.9,
+  "size_at300": "CICERO",
+  "mm20_at400": 62.2,
+  "size_at400": "-",
+  "title": "Avlica vita et opposita huic vita privata : a",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11936258",
+  "year": 1574,
+  "roman": 0.6285000000000001,
+  "mm20_at300": 82.9,
+  "size_at300": "CICERO",
+  "mm20_at400": 62.2,
+  "size_at400": "-",
+  "title": "D. Andreae Tiraqvelli Regii In Cvria Parisien",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11703240",
+  "year": 1574,
+  "roman": 0.6255,
+  "mm20_at300": 82.9,
+  "size_at300": "CICERO",
+  "mm20_at400": 62.2,
+  "size_at400": "-",
+  "title": "Tractatvs, Mors Omnia Solvit Sebastiani Medic",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11922697",
+  "year": 1593,
+  "roman": 0.6234999999999999,
+  "mm20_at300": 82.9,
+  "size_at300": "CICERO",
+  "mm20_at400": 62.2,
+  "size_at400": "-",
+  "title": "Epistolae Consolatoriae Regvm, Principvm, Com",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11925236",
+  "year": 1593,
+  "roman": 0.6234999999999999,
+  "mm20_at300": 82.9,
+  "size_at300": "CICERO",
+  "mm20_at400": 62.2,
+  "size_at400": "-",
+  "title": "Medicinalivm Consiliorvm Ioannis Fernelii Amb",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11689851",
+  "year": 1609,
+  "roman": 0.6225,
+  "mm20_at300": 82.9,
+  "size_at300": "CICERO",
+  "mm20_at400": 62.2,
+  "size_at400": "-",
+  "title": "Iac. Avg. Thvani Historiarvm Svi Temporis Ope",
+  "face": "cic"
+ },
+ {
+  "book": "bsb00089206",
+  "year": 1568,
+  "roman": 0.622,
+  "mm20_at300": 83.7,
+  "size_at300": "CICERO",
+  "mm20_at400": 62.8,
+  "size_at400": "-",
+  "title": "Responsorvm Ivris, Sive Consiliorvm, Partim A",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11396151",
+  "year": 1578,
+  "roman": 0.621,
+  "mm20_at300": 82.9,
+  "size_at300": "CICERO",
+  "mm20_at400": 62.2,
+  "size_at400": "-",
+  "title": "Variarum resolutionum iuridicarum ex iure pon",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11935793",
+  "year": 1594,
+  "roman": 0.6205,
+  "mm20_at300": 82.9,
+  "title": "Thukydidu tu Oloru peri tu Peloponnēsiaku pol",
+  "face": "cic"
+ },
+ {
+  "book": "bsb00028036",
+  "year": 1584,
+  "roman": 0.6194999999999999,
+  "mm20_at300": 82.9,
+  "title": "De Pverorvm Morbis Tractatvs Locvpletissimi :",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11437911",
+  "year": 1592,
+  "roman": 0.6194999999999999,
+  "mm20_at300": 82.9,
+  "title": "Villae Io. Baptistae Portae, Neapolitani, Lib",
+  "face": "cic"
+ },
+ {
+  "book": "bsb00089862",
+  "year": 1578,
+  "roman": 0.619,
+  "mm20_at300": 81.3,
+  "title": "Cyni Pistoriensis in Codicem, et aliquot titu",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11396138",
+  "year": 1577,
+  "roman": 0.619,
+  "mm20_at300": 82.9,
+  "title": "Quaestionum practicarum, earumque resolutionu",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11407622",
+  "year": 1610,
+  "roman": 0.619,
+  "mm20_at300": 83.7,
+  "title": "Decisiones Novae Tholosanae, siue, Notabiles ",
+  "face": "cic"
+ },
+ {
+  "book": "bsb00015612",
+  "year": 1585,
+  "roman": 0.6174999999999999,
+  "mm20_at300": 82.9,
+  "title": "De Cervisia, Eivsqve Conficiendi Ratione, Nat",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11438022",
+  "year": 1599,
+  "roman": 0.6174999999999999,
+  "mm20_at300": 82.9,
+  "title": "Rerum Chymicarum Epistolica Forma Ad Philosop",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11742272",
+  "year": 1618,
+  "roman": 0.617,
+  "mm20_at300": 83.7,
+  "title": "Johannis Danielis Mylii Vetterani Hassi M. C.",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11921532",
+  "year": 1607,
+  "roman": 0.616,
+  "mm20_at300": 82.9,
+  "title": "Christophori Pezelii praecepta genethliaca, s",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11929625",
+  "year": 1591,
+  "roman": 0.6154999999999999,
+  "mm20_at300": 81.3,
+  "title": "Ioannis Baptistae Donatii De Maturitate Mater",
+  "face": "cic"
+ },
+ {
+  "book": "bsb00015808",
+  "year": 1588,
+  "roman": 0.615,
+  "mm20_at300": 82.9,
+  "title": "Nosomantica Hippocratea, Sive Hippocratis Pro",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11935802",
+  "year": 1601,
+  "roman": 0.614,
+  "mm20_at300": 82.9,
+  "title": "Jo. Gorraei Parisiensis, Definitionum Medicar",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11450707",
+  "year": 1573,
+  "roman": 0.612,
+  "mm20_at300": 82.9,
+  "title": "Hyldesia Saxoniae : Vere Et Proprie A Prima O",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11704266",
+  "year": 1576,
+  "roman": 0.612,
+  "mm20_at300": 82.9,
+  "title": "Commvnes Doctorvm Ivris vtriusque Criminales ",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11704337",
+  "year": 1575,
+  "roman": 0.6114999999999999,
+  "mm20_at300": 82.9,
+  "title": "Consilium criminale",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11289872",
+  "year": 1590,
+  "roman": 0.611,
+  "mm20_at300": 82.9,
+  "title": "Responsio Ad Examen Ignoti Patroni Veritatis ",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11922198",
+  "year": 1601,
+  "roman": 0.611,
+  "mm20_at300": 82.9,
+  "title": "Prosperi Alpini Marosticensis ... De Praesagi",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11438023",
+  "year": 1599,
+  "roman": 0.6105,
+  "mm20_at300": 82.9,
+  "title": "Novus De Medicina Veterum Tam Hippocratica, Q",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11764543",
+  "year": 1622,
+  "roman": 0.61,
+  "mm20_at300": 82.9,
+  "title": "Monita regia",
+  "face": "cic"
+ },
+ {
+  "book": "bsb10174604",
+  "year": 1596,
+  "roman": 0.6085,
+  "mm20_at300": 82.9,
+  "title": "Synodvs Parisiensis De Imaginibvs : Anno Chri",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11447488",
+  "year": 1591,
+  "roman": 0.6085,
+  "mm20_at300": 82.9,
+  "title": "Epistolarum centuriae duae : quarum prior inn",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11402011",
+  "year": 1570,
+  "roman": 0.608,
+  "mm20_at300": 82.9,
+  "title": "Psalmorvm Davidis Enarratio : Ervdita Et Pia,",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11831893",
+  "year": 1620,
+  "roman": 0.608,
+  "mm20_at300": 82.9,
+  "title": "Prodromos Theatri Botanici Caspari Bauhini Ba",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11924639",
+  "year": 1621,
+  "roman": 0.608,
+  "mm20_at300": 82.9,
+  "title": "Petri Svavis Polani Historiae Concilii Triden",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11921615",
+  "year": 1590,
+  "roman": 0.6074999999999999,
+  "mm20_at300": 82.9,
+  "title": "Britannia; Sive Florentissimorum Regnorum, An",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11913916",
+  "year": 1624,
+  "roman": 0.607,
+  "mm20_at300": 82.9,
+  "title": "De Processv Dispvtandi Liber",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11411738",
+  "year": 1597,
+  "roman": 0.6065,
+  "mm20_at300": 82.9,
+  "title": "COMMVNES CONCLVSIONES ANTONII GABRIELII ROMAN",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11400488",
+  "year": 1593,
+  "roman": 0.606,
+  "mm20_at300": 82.9,
+  "title": "Historia Iesvitici Ordinis, In Qva De Societa",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11735591",
+  "year": 1597,
+  "roman": 0.606,
+  "mm20_at300": 82.9,
+  "title": "Tractatvs De Seqvestris",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11929719",
+  "year": 1598,
+  "roman": 0.6054999999999999,
+  "mm20_at300": 82.9,
+  "title": "Epistolarum Turcicarum variorum et diversorum",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11825124",
+  "year": 1592,
+  "roman": 0.605,
+  "mm20_at300": 81.3,
+  "title": "De Arthritidis Praeservatione Et Cvratione, C",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11281033",
+  "year": 1576,
+  "roman": 0.6045,
+  "mm20_at300": 81.3,
+  "title": "Grammatica : Aliquot in locis aucta & emendat",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11412008",
+  "year": 1624,
+  "roman": 0.6045,
+  "mm20_at300": 82.9,
+  "title": "Guilielmi Whitakeri Angli, S. Theologiae Olim",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11281034",
+  "year": 1576,
+  "roman": 0.603,
+  "mm20_at300": 81.3,
+  "title": "Rudimenta grammaticae Latinae : Aliquot in lo",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11913938",
+  "year": 1597,
+  "roman": 0.603,
+  "mm20_at300": 82.1,
+  "title": "Assertio De Mvrrhinis, Sive De Iis Qvae Mvrrh",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11922209",
+  "year": 1594,
+  "roman": 0.603,
+  "mm20_at300": 82.9,
+  "title": "Acroaseis De Virvlentia Gallica, siue Lve Ven",
+  "face": "cic"
+ },
+ {
+  "book": "bsb10191795",
+  "year": 1577,
+  "roman": 0.602,
+  "mm20_at300": 82.9,
+  "title": "Aulica vita, et opposita huic vita privata",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11268349",
+  "year": 1591,
+  "roman": 0.6014999999999999,
+  "mm20_at300": 82.9,
+  "title": "Rei medicae studio stipendia sex Joannis Bapt",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11269215",
+  "year": 1591,
+  "roman": 0.6014999999999999,
+  "mm20_at300": 82.9,
+  "title": "Hieronymi Mercurialis De compositione medicam",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11072688",
+  "year": 1608,
+  "roman": 0.6,
+  "mm20_at300": 83.7,
+  "title": "Phytognomonica Io. Baptistae Portae Neapol. O",
+  "face": "cic"
+ },
+ {
+  "book": "bsb11439858",
+  "year": 1583,
+  "roman": 0.646,
+  "mm20_at300": 96.6,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 72.4,
+  "size_at400": "Philosophie",
+  "title": "Illvstrivm Vetervm Scriptorvm, Qvi Rervm A Ge",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11727343",
+  "year": 1596,
+  "roman": 0.645,
+  "mm20_at300": 96.6,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 72.4,
+  "size_at400": "Philosophie",
+  "title": "ARTIS MVSICAE, METHODICE LEGIBVS LOGICIS INFO",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11735526",
+  "year": 1593,
+  "roman": 0.6445000000000001,
+  "mm20_at300": 94.7,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 71.0,
+  "size_at400": "Philosophie",
+  "title": "Quaestio, an sicut frater ab uno latere, ita ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11920821",
+  "year": 1596,
+  "roman": 0.642,
+  "mm20_at300": 98.2,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 73.6,
+  "size_at400": "Philosophie",
+  "title": "Andreae Lavrentii Regis Medici, Et In Academi",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11921817",
+  "year": 1596,
+  "roman": 0.6415,
+  "mm20_at300": 96.6,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 72.4,
+  "size_at400": "Philosophie",
+  "title": "Rodolphi Goclenii Philosophici Professoris In",
+  "face": "sa"
+ },
+ {
+  "book": "bsb00078706",
+  "year": 1591,
+  "roman": 0.639,
+  "mm20_at300": 96.6,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 72.4,
+  "size_at400": "Philosophie",
+  "title": "Historiae Mvsvlmanae Tvrcorvm, de monvmentis ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11130150",
+  "year": 1603,
+  "roman": 0.6385000000000001,
+  "mm20_at300": 96.6,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 72.4,
+  "size_at400": "Philosophie",
+  "title": "Discursus Medicinalis, De Febre Pestilentiali",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11929554",
+  "year": 1594,
+  "roman": 0.6385000000000001,
+  "mm20_at300": 96.6,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 72.4,
+  "size_at400": "Philosophie",
+  "title": "Herodoti Halicarnassei Historiae libri IX et ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11118780",
+  "year": 1577,
+  "roman": 0.636,
+  "mm20_at300": 89.6,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 67.2,
+  "size_at400": "Garamond",
+  "title": "Confessio Erhardi Schnepffii, De Evcharistia ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10181704",
+  "year": 1594,
+  "roman": 0.6355,
+  "mm20_at300": 96.6,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 72.4,
+  "size_at400": "Philosophie",
+  "title": "Oratio Henr. Stephani ad Avgvstiss. Caes. Rod",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11104162",
+  "year": 1583,
+  "roman": 0.634,
+  "mm20_at300": 96.6,
+  "size_at300": "S.AUGUSTIN",
+  "mm20_at400": 72.4,
+  "size_at400": "Philosophie",
+  "title": "Dauidis Chytraei Oratio, Continens Descripion",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11703230",
+  "year": 1596,
+  "roman": 0.6325000000000001,
+  "mm20_at300": 98.2,
+  "title": "Materiae vltimarvm Volvntatvm : discvtiendae ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11922429",
+  "year": 1592,
+  "roman": 0.6325000000000001,
+  "mm20_at300": 96.6,
+  "title": "Universa medicina",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10187392",
+  "year": 1576,
+  "roman": 0.632,
+  "mm20_at300": 96.6,
+  "title": "Tractatus de iure magistratuum in subditos et",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11922210",
+  "year": 1576,
+  "roman": 0.63,
+  "mm20_at300": 96.6,
+  "title": "Thomae Iordani Medici Pestis Phaenomena : Sev",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10180890",
+  "year": 1591,
+  "roman": 0.6295,
+  "mm20_at300": 94.7,
+  "title": "Gregorii XIIII. Papae Litterae Monitoriales a",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11924856",
+  "year": 1575,
+  "roman": 0.6295,
+  "mm20_at300": 93.1,
+  "title": "Privilegia Vniversitatvm, Collegiorvm, Schola",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11927087",
+  "year": 1609,
+  "roman": 0.6295,
+  "mm20_at300": 94.7,
+  "title": "Monita Politica, ad Sacri Romani Imperii Prin",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11935766",
+  "year": 1606,
+  "roman": 0.629,
+  "mm20_at300": 98.2,
+  "title": "Ars medica Godefridi Steeghii ... : tota cons",
+  "face": "sa"
+ },
+ {
+  "book": "bsb00015618",
+  "year": 1614,
+  "roman": 0.628,
+  "mm20_at300": 94.7,
+  "title": "Urocriterium chymiatricum : sive ratio chymia",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11912851",
+  "year": 1601,
+  "roman": 0.6275,
+  "mm20_at300": 96.6,
+  "title": "Rervm persicarvm Historia : Initia Gentis, Mo",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11775736",
+  "year": 1577,
+  "roman": 0.627,
+  "mm20_at300": 89.6,
+  "title": "Sexcenti errores pleni blasphemiis in Deum, q",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11921787",
+  "year": 1588,
+  "roman": 0.627,
+  "mm20_at300": 94.7,
+  "title": "Hortvs Medicvs Et Philosophicvs : In Quo Plur",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11730539",
+  "year": 1577,
+  "roman": 0.6265000000000001,
+  "mm20_at300": 96.6,
+  "title": "Oratio Funebris De Divo Maxaemiliano II. Impe",
+  "face": "sa"
+ },
+ {
+  "book": "bsb00032946",
+  "year": 1593,
+  "roman": 0.626,
+  "mm20_at300": 96.6,
+  "title": "Consiliorum et epistolarum medicinalium liber",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11109483",
+  "year": 1595,
+  "roman": 0.6255,
+  "mm20_at300": 98.2,
+  "title": "Jacobi Typotii De Fama : libri duo ; Opus nov",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10148014",
+  "year": 1582,
+  "roman": 0.625,
+  "mm20_at300": 96.6,
+  "title": "Controuersiarum Medicarvm Et Philosophicarvm ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11922071",
+  "year": 1585,
+  "roman": 0.624,
+  "mm20_at300": 96.6,
+  "title": "Germaniae Historicorum Illustrium, Quorum ple",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11438043",
+  "year": 1594,
+  "roman": 0.6234999999999999,
+  "mm20_at300": 94.7,
+  "title": "Tractatus Varii, De Vera Praeparatione Et Usu",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11439844",
+  "year": 1606,
+  "roman": 0.6234999999999999,
+  "mm20_at300": 94.7,
+  "title": "Allamannicarvm Rervm Scriptores Alqivot Vetvs",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11925026",
+  "year": 1580,
+  "roman": 0.623,
+  "mm20_at300": 96.6,
+  "title": "Historia de vita et rebvs gestis Viperti, Mar",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11210625",
+  "year": 1614,
+  "roman": 0.6225,
+  "mm20_at300": 94.7,
+  "title": "Ioannis Keppleri Mathematici, Ad Epistolam Se",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11922666",
+  "year": 1596,
+  "roman": 0.6225,
+  "mm20_at300": 96.6,
+  "title": "Consiliorum medicinalium Reineri Solenandri s",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11109258",
+  "year": 1595,
+  "roman": 0.622,
+  "mm20_at300": 96.6,
+  "title": "Jacobi Typotii, De iusto, qui est fons omnis ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11196607",
+  "year": 1574,
+  "roman": 0.622,
+  "mm20_at300": 96.6,
+  "title": "Mart. Bellaii Langaei, Equitis Torquati, comm",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11196975",
+  "year": 1575,
+  "roman": 0.6214999999999999,
+  "mm20_at300": 96.6,
+  "title": "Regnorum aquilonarium, Daniae, Sueciae, Norva",
+  "face": "sa"
+ },
+ {
+  "book": "bsb00142894",
+  "year": 1604,
+  "roman": 0.621,
+  "mm20_at300": 93.1,
+  "title": "Ad Vitellionem Paralipomena, Quibus Astronomi",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10474201",
+  "year": 1606,
+  "roman": 0.621,
+  "mm20_at300": 96.6,
+  "title": "Observationvm Castrensivm Et Vngaricarvm Deca",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11097364",
+  "year": 1619,
+  "roman": 0.621,
+  "mm20_at300": 94.7,
+  "title": "Vervm Inventvm, Hoc est, Mvnera Germaniae : A",
+  "face": "sa"
+ },
+ {
+  "book": "bsb00090626",
+  "year": 1575,
+  "roman": 0.6205,
+  "mm20_at300": 94.7,
+  "title": "Bibliotheca sancta",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11691044",
+  "year": 1601,
+  "roman": 0.6205,
+  "mm20_at300": 96.6,
+  "title": "Ioannis Cuspiniani Viri Clarissimi, Divi Quon",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11925703",
+  "year": 1604,
+  "roman": 0.6205,
+  "mm20_at300": 94.7,
+  "title": "Pentateuchos Cheirurgicum Hieronymi Fabricii ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10191284",
+  "year": 1596,
+  "roman": 0.62,
+  "mm20_at300": 96.6,
+  "title": "Andreae Laurentii De crisibus : libri III ; a",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11109817",
+  "year": 1595,
+  "roman": 0.62,
+  "mm20_at300": 96.6,
+  "title": "De salute Reipublicae : libri duo ; quibus ve",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11109819",
+  "year": 1595,
+  "roman": 0.62,
+  "mm20_at300": 96.6,
+  "title": "De Fortuna : libri duo ; paradoxa, et non tam",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11741135",
+  "year": 1601,
+  "roman": 0.62,
+  "mm20_at300": 96.6,
+  "title": "Johannis Trithemii Spanheimensis Primo, Deind",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11732042",
+  "year": 1594,
+  "roman": 0.6194999999999999,
+  "mm20_at300": 98.2,
+  "title": "Chronographiae sacrae utriusque testamenti hi",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11761429",
+  "year": 1623,
+  "roman": 0.6194999999999999,
+  "mm20_at300": 95.6,
+  "title": "F. Thomae Campanellae Calabri O.P. Realis Phi",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11218091",
+  "year": 1614,
+  "roman": 0.619,
+  "mm20_at300": 94.7,
+  "title": "Specula Mathematica",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10205848",
+  "year": 1584,
+  "roman": 0.6185,
+  "mm20_at300": 95.6,
+  "title": "Iustitia Britannica : per quam liquet perspic",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10143164",
+  "year": 1574,
+  "roman": 0.6174999999999999,
+  "mm20_at300": 96.6,
+  "title": "Commentarii de rebus Gallicis : libri decem",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11202219",
+  "year": 1607,
+  "roman": 0.6174999999999999,
+  "mm20_at300": 96.6,
+  "title": "Rervm Germanicarvm Veteres Iam Primvm Pvblica",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11925048",
+  "year": 1575,
+  "roman": 0.616,
+  "mm20_at300": 94.7,
+  "title": "Consiliorvm Sev Responsorvm Ivris Dn. Hierony",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11935984",
+  "year": 1600,
+  "roman": 0.616,
+  "mm20_at300": 96.6,
+  "title": "Gabrielis Falloppii ... Opera omnia : in unum",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10191283",
+  "year": 1596,
+  "roman": 0.6154999999999999,
+  "mm20_at300": 96.6,
+  "title": "De purgationibus libri III",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11925027",
+  "year": 1580,
+  "roman": 0.6154999999999999,
+  "mm20_at300": 96.6,
+  "title": "Oratio de historia, eivsqve dignitate, partib",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11290606",
+  "year": 1583,
+  "roman": 0.6145,
+  "mm20_at300": 96.6,
+  "title": "Oratio, continens descriptionem regionis Grei",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11402061",
+  "year": 1596,
+  "roman": 0.6145,
+  "mm20_at300": 95.6,
+  "title": "Hugonis Donelli ... commentariorum de iure ci",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11702743",
+  "year": 1589,
+  "roman": 0.6145,
+  "mm20_at300": 96.6,
+  "title": "Hvgonis Donelli Ivrisconsvlti Commentariorum ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11221097",
+  "year": 1597,
+  "roman": 0.614,
+  "mm20_at300": 94.7,
+  "title": "De Opere Dei Creationis Sev De Mvndo Hypothes",
+  "face": "sa"
+ },
+ {
+  "book": "bsb12101110",
+  "year": 1576,
+  "roman": 0.614,
+  "mm20_at300": 96.6,
+  "title": "Danica Historia : Libris XVI ; Annis Ab Hinc ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11936315",
+  "year": 1571,
+  "roman": 0.6134999999999999,
+  "mm20_at300": 94.7,
+  "title": "Receptarvm Sententiarvm, Sive, Vt Nvnc Loqvvn",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11067607",
+  "year": 1574,
+  "roman": 0.613,
+  "mm20_at300": 93.1,
+  "title": "Elenchvs omnivm avctorvm sive scriptorvm, qvi",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11348211",
+  "year": 1583,
+  "roman": 0.6125,
+  "mm20_at300": 96.6,
+  "title": "Alberti Krantzii Regnorum Aquilonarium Daniae",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11724713",
+  "year": 1583,
+  "roman": 0.6125,
+  "mm20_at300": 96.6,
+  "title": "Pausaniae De veteris Graeciae regionibus comm",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11100054",
+  "year": 1599,
+  "roman": 0.612,
+  "mm20_at300": 96.6,
+  "title": "Tractatus Alexandri Carerii I.C. Patavini ...",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11691046",
+  "year": 1601,
+  "roman": 0.612,
+  "mm20_at300": 96.6,
+  "title": "Avstria Ioannis Cvspiniani cvm omnibvs eivsde",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11935765",
+  "year": 1590,
+  "roman": 0.612,
+  "mm20_at300": 96.6,
+  "title": "Varia opuscula medica Th. Erasti ... : quae c",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10184337",
+  "year": 1575,
+  "roman": 0.6114999999999999,
+  "mm20_at300": 96.6,
+  "title": "Audomari Talaei Rhetorica : E P. Rami Regii P",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11201342",
+  "year": 1577,
+  "roman": 0.6105,
+  "mm20_at300": 94.7,
+  "title": "Consilia D. Iacobi Mandelli, Albensis ...",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11348210",
+  "year": 1576,
+  "roman": 0.6105,
+  "mm20_at300": 96.6,
+  "title": "Metropolis : De primis Christianae religionis",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11440302",
+  "year": 1604,
+  "roman": 0.6105,
+  "mm20_at300": 94.7,
+  "title": "Caesarvm, Regvm Et Principvm, Vnivs Et Eivsde",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10209652",
+  "year": 1625,
+  "roman": 0.61,
+  "mm20_at300": 96.6,
+  "title": "Casp. Hofmani Commentarii in Galeni De Usu Pa",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11055109",
+  "year": 1591,
+  "roman": 0.61,
+  "mm20_at300": 96.6,
+  "title": "Caroli Sigonii historiarum de regno Italiae l",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10176361",
+  "year": 1594,
+  "roman": 0.6094999999999999,
+  "mm20_at300": 96.6,
+  "title": "Henr. Stephani orationes II",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11411443",
+  "year": 1616,
+  "roman": 0.6094999999999999,
+  "mm20_at300": 93.1,
+  "title": "Commentarius Dn. Ernesti Cothmanni, Iuriscons",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11764475",
+  "year": 1608,
+  "roman": 0.6094999999999999,
+  "mm20_at300": 96.6,
+  "title": "De regni, regis, ac principum institutione, l",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11399751",
+  "year": 1618,
+  "roman": 0.609,
+  "mm20_at300": 91.5,
+  "title": "Nemesis Karulina : Divi Karuli V. Imp. Caes. ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11407510",
+  "year": 1590,
+  "roman": 0.609,
+  "mm20_at300": 94.7,
+  "title": "Consiliorvm Dn. Ioannis Fichardi, IC. Clariss",
+  "face": "sa"
+ },
+ {
+  "book": "bsb00013380",
+  "year": 1580,
+  "roman": 0.608,
+  "mm20_at300": 96.6,
+  "title": "Chronici Ditmari Episcopi Mersepurgii libri V",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10138021",
+  "year": 1603,
+  "roman": 0.6074999999999999,
+  "mm20_at300": 96.6,
+  "title": "Qvaestionvm Medicarvm Et Ivcvndarvm Et Lectu ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10143745",
+  "year": 1575,
+  "roman": 0.6074999999999999,
+  "mm20_at300": 96.6,
+  "title": "Alberti Krantzii, Rervm Germanicarum historic",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10252974",
+  "year": 1607,
+  "roman": 0.6074999999999999,
+  "mm20_at300": 96.6,
+  "title": "Progymnasmata Alchemiae, Sive Problemata Chym",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11056148",
+  "year": 1581,
+  "roman": 0.6074999999999999,
+  "mm20_at300": 96.6,
+  "title": "Rerum Hispanicarvm Scriptores Aliqvot : quoru",
+  "face": "sa"
+ },
+ {
+  "book": "bsb00034174",
+  "year": 1604,
+  "roman": 0.607,
+  "mm20_at300": 96.6,
+  "title": "Epitome Historiae Gallicae, Hoc est, Regvm Et",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11085168",
+  "year": 1595,
+  "roman": 0.6065,
+  "mm20_at300": 96.6,
+  "title": "Trias Fvnebrivm Orationvm, In Exequiis Trivm ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11220690",
+  "year": 1597,
+  "roman": 0.6065,
+  "mm20_at300": 93.1,
+  "title": "XII. primorum caesarum et LXIII. ipsarum uxor",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11400858",
+  "year": 1615,
+  "roman": 0.6065,
+  "mm20_at300": 94.7,
+  "title": "Avlicvs politicvs : diversis regulis vel, ut ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10180945",
+  "year": 1576,
+  "roman": 0.606,
+  "mm20_at300": 96.6,
+  "title": "Arrestvm Sive Placitvm Parlamenti Tholosani :",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11211304",
+  "year": 1575,
+  "roman": 0.606,
+  "mm20_at300": 93.1,
+  "title": "Privilegia universitatum, collegiorum, schola",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11201009",
+  "year": 1577,
+  "roman": 0.6054999999999999,
+  "mm20_at300": 94.7,
+  "title": "Matthaei Gribaldi Mophaecheriani ivris consvl",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11208700",
+  "year": 1622,
+  "roman": 0.605,
+  "mm20_at300": 98.2,
+  "title": "Effigies Regum Francorum Omnium : A Pharamund",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11208701",
+  "year": 1620,
+  "roman": 0.605,
+  "mm20_at300": 96.6,
+  "title": "Icones et vitae principum ac regum Poloniae :",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11438325",
+  "year": 1594,
+  "roman": 0.605,
+  "mm20_at300": 94.7,
+  "title": "Opera chirurgica Ambrosii Paraei : quibus con",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11683396",
+  "year": 1601,
+  "roman": 0.605,
+  "mm20_at300": 96.6,
+  "title": "Flores historiarum : praecipue de rebus Brita",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11702778",
+  "year": 1572,
+  "roman": 0.605,
+  "mm20_at300": 88.0,
+  "title": "Antonii Gomezii Commentariorum variarumque re",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10143511",
+  "year": 1575,
+  "roman": 0.6045,
+  "mm20_at300": 96.6,
+  "title": "A. Krantzii ... Wandalia : De Wanadalorum ver",
+  "face": "sa"
+ },
+ {
+  "book": "bsb00074416",
+  "year": 1598,
+  "roman": 0.604,
+  "mm20_at300": 94.7,
+  "title": "Regnvm Congo : hoc est Vera Descriptio Regni ",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10143482",
+  "year": 1576,
+  "roman": 0.604,
+  "mm20_at300": 96.6,
+  "title": "Ecclesiastica Historia, Sive Metropolis",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10191200",
+  "year": 1594,
+  "roman": 0.604,
+  "mm20_at300": 94.7,
+  "title": "Methodica et Svccincta Informatio Medici, Pra",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11741947",
+  "year": 1600,
+  "roman": 0.604,
+  "mm20_at300": 96.6,
+  "title": "Apologia Bernardi G. Penoti, a portu S. Maria",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11925684",
+  "year": 1572,
+  "roman": 0.604,
+  "mm20_at300": 94.7,
+  "title": "Ivlii Clari Patritii Alexandrini, Ivrisconsvl",
+  "face": "sa"
+ },
+ {
+  "book": "bsb00080032",
+  "year": 1584,
+  "roman": 0.6034999999999999,
+  "mm20_at300": 97.4,
+  "title": "Thaddaei Hagecii ab Hagek Doctoris Medici Aph",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11017564",
+  "year": 1585,
+  "roman": 0.6034999999999999,
+  "mm20_at300": 96.6,
+  "title": "Hieronymi Mercvrialis Censura & dispositio op",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11423345",
+  "year": 1597,
+  "roman": 0.6034999999999999,
+  "mm20_at300": 96.6,
+  "title": "Onuphrii Panvinii Veronensis, fratris eremita",
+  "face": "sa"
+ },
+ {
+  "book": "bsb00038619",
+  "year": 1589,
+  "roman": 0.603,
+  "mm20_at300": 98.2,
+  "title": "De Dvplici Methodo libri Dvo : Vnicam P. Rami",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10149591",
+  "year": 1598,
+  "roman": 0.603,
+  "mm20_at300": 95.6,
+  "title": "Consiliorvm Medicinalivm, Conscriptorvm à Pra",
+  "face": "sa"
+ },
+ {
+  "book": "bsb10193035",
+  "year": 1594,
+  "roman": 0.603,
+  "mm20_at300": 94.7,
+  "title": "Tyrannis Antichristi Dn. Petri Asili iurecons",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11219332",
+  "year": 1603,
+  "roman": 0.603,
+  "mm20_at300": 94.7,
+  "title": "Nobiblis, Clarissimi Ac probatissimi Philosop",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11055092",
+  "year": 1575,
+  "roman": 0.602,
+  "mm20_at300": 96.6,
+  "title": "A. Krantzii, Viri In Theologia Et Ivre Pontif",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11411754",
+  "year": 1603,
+  "roman": 0.602,
+  "mm20_at300": 94.7,
+  "title": "Decisionvm Sive Rervm in Camera Imperiali Ivd",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11196638",
+  "year": 1581,
+  "roman": 0.6,
+  "mm20_at300": 96.6,
+  "title": "Rerum Ungaricarum decades quatuor cum dimidia",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11689832",
+  "year": 1600,
+  "roman": 0.6,
+  "mm20_at300": 96.6,
+  "title": "De Gentivm Aliqvot Migrationibvs, Sedibvs Fix",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11706213",
+  "year": 1571,
+  "roman": 0.6,
+  "mm20_at300": 94.7,
+  "title": "Remissiones vel ut alii commodius dici arbitr",
+  "face": "sa"
+ },
+ {
+  "book": "bsb11935981",
+  "year": 1603,
+  "roman": 0.6,
+  "mm20_at300": 98.2,
+  "title": "Panthevm Medicinae Selectvm, Sive Medicinae P",
+  "face": "sa"
+ }
+]

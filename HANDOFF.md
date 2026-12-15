@@ -110,7 +110,7 @@ Applied by transplanting only the changed glyphs (shipped advances kept) with N:
 old/new builds reproduced the shipped fonts 100%. Proof: Glyph Review/gapfix/proof_*.png. Backups: work/_before_gapfix_dec04/.
 Changed: Garamont1592Cicero-Roman: ampersand Q; Garamont1592Cicero-Italic: ampersand.alt M.swsh a c_t u longs_t longs_longs; Garamont1592S.Augustin-Italic: M.swsh V a u y agrave longs_i; Garamont1592S.Augustin-Roman: M f_f_i p ae; Garamont1592Parangon-Italic: N.swsh n r longs_longs; Garamont1592Garamond-Italic: ampersand.alt O a c_t d; Garamont1592Parangon-Roman: b m.alt ae; Garamont1592Garamond-Roman: nine Q X g n x.
 
-**Git (Nov 17 2026):** this folder is a git repo, pushed to the PRIVATE GitHub repo nathanmsolomon/garamont-1592
+**Git (Nov 17 2026):** this folder is a git repo, pushed to the GitHub repo nathanmsolomon/garamont-1592 (PUBLIC since Dec 15 2026, user: option "code, fonts, specimens"; SOURCES.md lists what stays local)
 (user's go-ahead). The whitelist `.gitignore` keeps scans, work files and proofs local. Commit and push after real changes.
 
 ## Nov 17 2026: MDZ job sped up; Munich letters now vetted (user's go-ahead for both)

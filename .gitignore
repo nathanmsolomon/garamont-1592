@@ -1,5 +1,6 @@
-# Private backup of the Garamont revival: code, configs, transcriptions, fonts and notes only.
-# Scans (source/, Additional Source Materials/, UB_Frankfurt*), work files and proofs stay local.
+# Garamont revival, public repository: code, configs, transcriptions, fonts, notes and the two Berner specimens.
+# Large scans (source/books, UB_Frankfurt*), copyrighted literature (Additional Source Materials/), work files and
+# proofs stay local; SOURCES.md says where to get them.
 /*
 !/.gitignore
 !/*.md
@@ -7,10 +8,18 @@
 !/configs/
 !/transcriptions/
 !/fonts/
+/fonts/_*/
+!/fonts/_v6_candidate/
+!/source/
+/source/*
+!/source/specimens/
 !/work/
 /work/*
 !/work/bk6/
 /work/bk6/*
 !/work/bk6/reject_*.json
+!/work/mdz_full_list.json
+!/work/ufm_candidates.json
+!/work/erara_candidates.json
 __pycache__/
 *.pyc
