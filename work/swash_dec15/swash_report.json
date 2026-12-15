@@ -1,0 +1,67 @@
+{
+ "par_italic": {
+  "plate": "v298b_par_italic",
+  "weight_ratio": 1.214,
+  "added": {
+   "A": "work/cic_italic_avgS",
+   "B": "work/cic_italic_avgS",
+   "C": "work/cic_italic_avgS",
+   "D": "work/cic_italic_avgS",
+   "F": "work/cic_italic_avgS",
+   "G": "work/cic_italic_avgS",
+   "H": "work/cic_italic_avgS",
+   "I": "work/cic_italic_avgS",
+   "K": "work/cic_roman_avgS",
+   "L": "work/cic_italic_avgS",
+   "N": "work/cic_italic_avgS",
+   "O": "work/cic_italic_avgS",
+   "P": "work/cic_italic_avgS",
+   "R": "work/cic_italic_avgS",
+   "S": "work/cic_italic_avgS",
+   "T": "work/cic_italic_avgS",
+   "V": "work/cic_italic_avgS",
+   "X": "like V (own)",
+   "Y": "work/cic_roman_avgS",
+   "Z": "work/cic_italic_avgS",
+   "k": "like this face's h (borrowed value work/cic_italic_avgS implausible)",
+   "w": "like this face's v (borrowed value work/cic_roman_avgS implausible)",
+   "x": "work/cic_italic_avgS",
+   "y": "work/cic_italic_avgS",
+   "z": "like this face's e (borrowed value work/cic_italic_avgS implausible)",
+   "0": "figure: ink centred on the '2' advance of work/cic_roman_avgS, scaled",
+   "1": "figure: ink centred on the '2' advance of work/cic_roman_avgS, scaled",
+   "2": "work/cic_roman_avgS",
+   "3": "figure: ink centred on this face's '2' advance",
+   "4": "figure: ink centred on this face's '2' advance",
+   "5": "figure: ink centred on this face's '2' advance",
+   "6": "figure: ink centred on this face's '2' advance",
+   "7": "work/cic_roman_avgS",
+   "8": "figure: ink centred on this face's '2' advance",
+   "9": "figure: ink centred on this face's '2' advance",
+   ";": "work/cic_roman_avgS",
+   ":": "work/sa_roman_avgS",
+   "?": "work/cic_italic_avgS",
+   "!": "like ; (own)",
+   "(": "even, mean of the reference's sidebearings (work/cic_roman_avgS)",
+   ")": "even, mean of the reference's sidebearings (work/cic_roman_avgS)",
+   "’": "like , (own)"
+  },
+  "replaced": "",
+  "fonts": [
+   "fonts/_plate_candidate/Garamont1592Parangon-Italic.otf",
+   "fonts/_plate_candidate/Garamont1592ParangonImpression-Italic.otf"
+  ]
+ },
+ "cic_italic": {
+  "plate": "v270a_cic_italic",
+  "weight_ratio": 1.359,
+  "added": {
+   "A.sw": "median of this face's sheet-measured swashes"
+  },
+  "replaced": [],
+  "fonts": [
+   "work/swash_dec15/build/Garamont1592Cicero-Italic.otf",
+   "work/swash_dec15/build/Garamont1592CiceroImpression-Italic.otf"
+  ]
+ }
+}

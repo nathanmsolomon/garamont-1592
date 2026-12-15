@@ -28,13 +28,26 @@ TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`)
 | Face | Glyphs | Capitals | Lowercase missing | Figures | Other | Ligatures, alternates |
 |---|---|---|---|---|---|---|
 | Parangon roman | 38 | ADEIOS | jkwxyz | – | & , - . æ ſ | ct ſt ſſ, m/n/t alternates |
-| Parangon italic | 36 | EJMQ | kwxyz | – | & , - . ſ | ct ſt ſſ, swash A M N |
+| Parangon italic | 36 | EJMQ | kwxyz | – | & , - . ſ | ct ſt ſſ, swash A B C D E G H J M N P R V Z, swash-tailed e m |
 | S. Augustin roman | 82 | ABCDEFGHIKLMNOPQRSTUVXYZ | w | 0–9 | & ! ( ) , - . : ; ? à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi, q alternate |
 | S. Augustin italic | 42 | AIMNQV | jkwz | – | , - . ? à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
 | Cicero roman | 84 | ABCDEFGHIKLMNOPQRSTUVWXYZ | – | 0–9 | & ! ( ) , - . : ; ? ’ à æ œ ſ | ct ff ffi fi ſi ſt ſſ ſſi |
-| Cicero italic | 62 | ABCDEFGHIJLMNOPQRSTUVXZ | jw | – | & , - . ? à ſ | ct ff ſi ſt ſſ ſſi, swash M, & alternate |
+| Cicero italic | 62 | ABCDEFGHIJLMNOPQRSTUVXZ | jw | – | & , - . ? à ſ | ct ff ſi ſt ſſ ſſi, swash A M, & alternate |
 | Garamond roman | 71 | ABCDEFGHIKLMNOPQRSTVXYZ | w | 0–9 | & ! ( ) , . : ; ? ’ æ ſ | ſt |
 | Garamond italic | 27 | OQ | fhjkwxyz | – | & , . ſ | ct ſt, & alternate |
+
+### Swashes (Dec 15 2026)
+Every swash sort the sources show is in the italics, and all of them can now be typed: the italics carry the OpenType
+features **swsh** (Swash), **salt** (Stylistic Alternates) and **ss01** (Stylistic Set 1; in Word: Font > Advanced >
+Stylistic sets > 1). Each turns a capital into its swash form; the swash-tailed e and m of the Parangon italic are
+word-final sorts, so they replace e and m only at the end of a word.
+- **Parangon italic:** swash A M (sheet) and B C D E G H J N P R V Z, e m (Vervliet 298b, Granjon's Paragon Italic
+  as cast from matrices MA 15; one impression each, weight matched to the face). The plate N replaces the sheet's
+  broken one. The plate has no plain T, so the font's T is already the swash T.
+- **Cicero italic:** swash M (book) and A (Vervliet 270a, Granjon Pica Italic A).
+- **S. Augustin italic:** swash M (sheet). Its matrix plate (282a, the 'couché' cutting) has no swashes.
+- **Garamond italic:** none on its sheet or plate (250a). **The romans:** Garamont never cut swash romans.
+Scripts: `work/swash_dec15/` (add_swash.py, swash_transplant.py, proof_swash.py; proof swash_proof.png).
 
 ### Realistic targets (Nov 25 2026)
 Not every letter was cast for every fount. `configs/target_sets.json` gives each face the sorts it really had. These

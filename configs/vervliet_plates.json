@@ -417,7 +417,7 @@
     870,
     980
    ],
-   "note": "298. Granjon's Paragon Italic [It 130], 1554, as cast from matrices MA 15 (added Dec 11 2026); no plain T: the swash T (4th of the last row) is used as T, user's choice Dec 11",
+   "note": "298. Granjon's Paragon Italic [It 130], 1554, as cast from matrices MA 15 (added Dec 11 2026); no plain T: the swash T (4th of the last row) is used as T, user's choice Dec 11; the two swash rows labelled Dec 15 2026 (swash A B C D E G H J M N P R V Z, swash-tailed e m)",
    "rows": [
     {
      "seq": "A B C D E F G H I J K L M N O P Q R S V X Y Z"
@@ -436,10 +436,11 @@
      "seq": ", . ’ ; : ! ? ( -",
      "prefix": true
     },
-    null,
     {
-     "seq": "N.sw P.sw R.sw T",
-     "prefix": true
+     "seq": "A.sw B.sw C.sw D.sw E.sw G.sw H.sw J.sw M.sw"
+    },
+    {
+     "seq": "N.sw P.sw R.sw T V.sw e.sw m.sw Z.sw"
     }
    ]
   }

@@ -1,5 +1,17 @@
 # Handoff (started Oct 28 2026; status block updated Nov 11 2026, 06:30)
 
+**Dec 15 2026: SWASHES (user: "add the swash letters to all fonts"). INSTALLED in fonts/ + fonts/ttf.**
+Plate 298b's two swash rows labelled in configs/vervliet_plates.json (A B C D E G H J M / N P R T V e m Z) and
+re-segmented. work/swash_dec15/add_swash.py (add_plate_letters machinery; spacing = median of the face's sheet swashes,
+e/m like plain e/m) -> work/swash_dec15/build; swash_transplant.py grafts them into copies of the installed fonts
+(tail advances trimmed as plate_transplant; S. Augustin M.swsh moved right 226/203 u: it started 182 u left of its origin)
+and appends GSUB swsh/salt/ss01 (capitals always; e.swsh m.swsh word-final via a contextual lookup). Old features shape
+identically (checked with HarfBuzz). Added: Parangon italic B C D E G H J P R V Z e m + N replaced (94 glyphs); Cicero
+italic A (85). S. Augustin italic: only the feature (M.swsh). Garamond italic and romans: no swash on any matched source
+(278a/281a swash A is another S. Augustin cutting: not taken). Proof work/swash_dec15/swash_proof.png. Backup
+work/_before_sdf_dec09/before_swash_dec15/. Run scripts/install_fonts.ps1 in a normal PowerShell to update Windows.
+Glyph Review data.json NOT rebuilt. plate_letters.json kept as Dec 11 (swash report: work/swash_dec15/swash_report.json).
+
 **Dec 11 2026: Garamond roman J -> I and U -> V (user: "use an I for both I and J, and V for U and V").** cmap aliases
 only (U+004A -> glyph I, U+0055 -> glyph V) in Garamond roman clean + Impression, OTF + TTF; backup
 work/_before_sdf_dec09/before_JU_dec11/. Re-add after any rebuild of that face.
@@ -44,6 +56,9 @@ Dec 11: PUSHED (5f22d76, all 16 fonts + scripts + README coverage; work/plates_d
 INSTALLED on this PC: scripts/install_fonts.ps1 copies fonts/ttf to the per-user Fonts folder on C:, registers them
 under HKCU and tells running programs. Run it in a normal PowerShell (the Claude app sees a private copy of that
 folder/registry) after every font change; close Word first if a font is in use.
+Dec 11: BOOK E REJECTED (Cicero roman). e_cut/e_src/e_redo built an E from 83 book impressions (fonts/_e_candidate),
+but the user noticed its middle-arm serif only goes down; the plate (73a, zoom work/plates_dec11/E_plate_zoom.png) shows it
+going both up and down, as on the F. At ~50 px the books lose the upward spur. The installed plate E stays.
 FOUND: the Cicero/S. Augustin italic cuttings were scored against upright templates without deslanting the plates, so
 their 0.50-0.65 scores (why their plate letters were held) are not meaningful: rescore with deslant.
 
