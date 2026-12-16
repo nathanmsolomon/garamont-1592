@@ -1,5 +1,10 @@
 # Handoff (started Oct 28 2026; status block updated Nov 11 2026, 06:30)
 
+**Dec 15 2026: BOOK PAGE SCANS DELETED (user: "Yes, delete both").** source/books/ (MDZ 43 GB, UFM 20 GB, e-rara
+8.6 GB) and Additional Source Materials/books/ (9 BnF PDFs, 0.9 GB) are gone. The harvested letters in work/ stay, and
+rebuilds read those, not the pages. To re-harvest, download again (ids in SOURCES.md; harvest_ufm.py / mdz_full.py).
+Kept: UB_Frankfurt TIFFs, source/specimens, scholarship PDFs.
+
 **Dec 15 2026: SWASHES (user: "add the swash letters to all fonts"). INSTALLED in fonts/ + fonts/ttf.**
 Plate 298b's two swash rows labelled in configs/vervliet_plates.json (A B C D E G H J M / N P R T V e m Z) and
 re-segmented. work/swash_dec15/add_swash.py (add_plate_letters machinery; spacing = median of the face's sheet swashes,
