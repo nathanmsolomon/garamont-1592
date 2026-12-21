@@ -1,0 +1,28 @@
+Garamont 1592: installing the fonts
+===================================
+
+This zip holds one set of the sixteen Garamont 1592 fonts. There are two sets, with the
+same font names; install ONE of them, not both:
+
+  TrueType (.ttf)   for Microsoft Word and Office
+  OpenType (.otf)   for InDesign, Affinity, LibreOffice, macOS apps and the web
+                    (the reference versions)
+
+Windows   Select the font files, right-click, choose Install (or "Install for all
+          users"). Restart any program that was open.
+macOS     Double-click a font file and click Install in Font Book, or drag the files
+          into Font Book.
+Linux     Copy the files into ~/.local/share/fonts and run: fc-cache -f
+
+Four sizes, each a roman (Garamont) and an italic (Granjon): Parangon, S. Augustin,
+Cicero and Garamond, from largest to smallest. Each comes clean and as "Impression",
+which keeps more of the printed look. Some programs shorten "Impression" to "Imp".
+
+Long s: type the character, or turn on Historical Forms. Swash capitals in the Parangon,
+S. Augustin and Cicero italics: Swash, Stylistic Alternates or Stylistic Set 1.
+
+Version 0.100 is a preview. Some characters are stand-ins (J set as I, W as VV, and
+others): COVERAGE.md lists them. Spacing is still uneven in places.
+
+Licence: SIL Open Font License 1.1 (OFL.txt), Reserved Font Name "Garamont 1592".
+Source: https://github.com/nathanmsolomon/garamont-1592

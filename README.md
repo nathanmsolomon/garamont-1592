@@ -3,6 +3,11 @@
 The same method as `N:\Claude Work\Caslon 1734`: fonts measured from printed impressions,
 never drawn. See `SURVEY.md` for the sources and the reasons for the pilot.
 
+## Download (version 0.100, a preview)
+The [Releases page](https://github.com/nathanmsolomon/garamont-1592/releases) has the 16 fonts as two zips: TrueType
+(for Word) and OpenType (everything else). Install one, not both. [fonts/COVERAGE.md](fonts/COVERAGE.md) lists every
+character and says which are stand-ins or rest on a single impression. The rest of this page is the working notes.
+
 ## Sources (ground truth)
 - `source/specimens/berner1592_UBFfm_7499396.jpg`: Conrad Berner's 1592 specimen,
   UB Frankfurt (urn:nbn:de:hebis:30:2-246255), 400 ppi colour (confirmed by the library; archival TIFFs in UB_Frankfurt_7499387+10875802).
@@ -12,6 +17,8 @@ never drawn. See `SURVEY.md` for the sources and the reasons for the pilot.
   transcription.
 
 ## Fonts and coverage (Nov 24 2026)
+The table below is from that date; `fonts/COVERAGE.md` has what the released fonts hold now.
+
 `fonts/` holds each face in two versions: clean and `Impression` (the averaged printed impression).
 TrueType copies for Word are in `fonts/ttf/` (`Caslon 1734/scripts/make_ttf.py`). The fonts are not installed.
 - **Parangon and Garamond:** from the 1592/1622 Berner sheets only. The italics are TIFF builds.

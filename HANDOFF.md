@@ -1,5 +1,9 @@
 # Handoff (started Oct 28 2026; status block updated Nov 11 2026, 06:30)
 
+**Dec 21 2026: RELEASE v0.100 (preview).** scripts/release_garamont.py stamps names/licence/version (outlines, spacing and
+features unchanged, checked), writes fonts/COVERAGE.md and the zips (../garamont-1592-dist). After a font rebuild: stamp,
+check, copy into fonts/, coverage, zip. Run scripts/install_fonts.ps1 to update the copies installed in Windows.
+
 **Dec 15 2026: BOOK PAGE SCANS DELETED (user: "Yes, delete both").** source/books/ (MDZ 43 GB, UFM 20 GB, e-rara
 8.6 GB) and Additional Source Materials/books/ (9 BnF PDFs, 0.9 GB) are gone. The harvested letters in work/ stay, and
 rebuilds read those, not the pages. To re-harvest, download again (ids in SOURCES.md; harvest_ufm.py / mdz_full.py).
