@@ -136,3 +136,9 @@ Excluded on purpose:
 - `glyphnames.py`: à, and `.sw` swash names.
 - `build.py`: the font description names these sources.
 - Configs use `no_alpha_merge`, because the Berner sheet has no alphabet lines.
+
+## Licence
+
+Fonts: [SIL Open Font License 1.1](OFL.txt), Reserved Font Name "Garamont 1592".
+Code and documentation: [MIT](LICENSE). The two specimen scans in `source/specimens/` belong to
+UB Frankfurt's collections and are not covered; see [SOURCES.md](SOURCES.md).

@@ -4,6 +4,8 @@
 /*
 !/.gitignore
 !/*.md
+!/LICENSE
+!/OFL.txt
 !/scripts/
 !/configs/
 !/transcriptions/
