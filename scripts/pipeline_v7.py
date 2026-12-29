@@ -9,8 +9,7 @@ to proofs, so the only manual step left is reviewing them.
   4. proofs/v7/<face>.png (fonts/ vs the new candidate) and proofs/v7/fixed_letters.png
      (book impressions of each fixed letter, for checking by eye)
 Writes work/pipeline_v7_summary.json at the end. Log: work/pipeline_v7.log.
-Usage: python -I -X utf8 scripts/pipeline_v7.py   (detached: start_pipeline_v7.ps1)
-"""
+Usage: python -I -X utf8 scripts/pipeline_v7.py     """
 import os, sys, json, time, shutil, subprocess, glob, random
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))

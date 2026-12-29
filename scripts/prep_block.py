@@ -14,7 +14,7 @@ spec.json: {name: {"src": sheet jpg, "box": [x0,y0,x1,y1] (sheet px),
 'ppi' is a per-copy working scale (410 for the 1592 sheet, 420 for 1622), chosen so
 that both copies end at the same body in px (see configs). The true scan resolution
 is 400 ppi (UB Frankfurt, Nov 4 2026), so the output is really 585 ppi in the 1592
-sheet's frame; absolute sizes in pt must use that (HANDOFF.md).
+sheet's frame; absolute sizes in pt must use that (DOCUMENTATION.md).
 Prints the slant used and the output size.
 """
 import sys, json

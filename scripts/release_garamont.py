@@ -12,7 +12,7 @@ from fontTools.ttLib import TTFont
 from fontTools.pens.recordingPen import RecordingPen
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSION = "0.100"
+VERSION = "1.000"
 URL = "https://github.com/nathanmsolomon/garamont-1592"
 COPYRIGHT = f'Copyright (c) 2026, Nathan Solomon ({URL}), with Reserved Font Name "Garamont 1592".'
 LICENSE = ("This Font Software is licensed under the SIL Open Font License, Version 1.1. "

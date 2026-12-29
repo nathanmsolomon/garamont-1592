@@ -12,7 +12,7 @@ Steps: wait for work/floor3_cic_roman.log to end "finished" (checks every 10 min
 rejects; back up bk6 and the candidates; repack fl_sa_roman and br_cic_roman; rebuild
 sa_roman and cic_roman (run_size --reuse) and re-space cic_italic (--reuse --respace);
 proofs/v8/<face>.png against fonts/. Writes work/pipeline_g_summary.json.
-Log: work/pipeline_g.log.   Usage: python -I -X utf8 scripts/pipeline_g.py (via resume_all.ps1)
+Log: work/pipeline_g.log.   Usage: python -I -X utf8 scripts/pipeline_g.py
 """
 import os, sys, json, time, shutil, subprocess
 

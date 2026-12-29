@@ -3,7 +3,7 @@ r"""Re-harvest the three UB Frankfurt books from their existing OCR with the dee
 lower loop, and the averaged g came out broken or short. Same clean templates and fill lists
 as reharvest_v7.py; all four faces, so every descender gets the full band.
 
-Usage: python -I -X utf8 scripts/reharvest_v8.py <book: fl | eg | br>   (via resume_all.ps1)
+Usage: python -I -X utf8 scripts/reharvest_v8.py <book: fl | eg | br>  
 Out: work/book_harvest_v8/<ufm id>_<face>/. Log: work/reharvest_v8_<book>.log (ends "finished").
 """
 import os, sys, importlib.util

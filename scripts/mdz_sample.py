@@ -3,9 +3,7 @@ screen_books.py to pick out the books printed in the Berner sheet's founts (Nov 
 Only the books that pass the screen get downloaded in full later.
 
 Usage: python -I mdz_sample.py [--pages 6] [--min-free-gb 60] [--limit N]
-(detached: start_mdz_sample.ps1)
-
-Per book -> source/books/mdz/<bsb id>/:
+  Per book -> source/books/mdz/<bsb id>/:
   manifest.json, meta.json (the candidate entry + manifest label/metadata)
   p<NNNN>.jpg   --pages pages at full size, spread evenly over 15-90% of the volume
                 (front matter, plates and indexes sit at the ends); NNNN = canvas index

@@ -330,9 +330,9 @@ def main():
     res = dict(name=nm, pitch_px=round(pitch, 1), pitch_in=round(pitch / 600, 4), spacing=sp, fidelity=fid, fonts=outs, templates=tpl)
     try:
         # is each glyph the letter its label says? class, cross-source and agreement checks
-        # (N:\Claude Work\_typelib\check_glyphs.py, Nov 11 2026; report in <averages>/checks/). Never stops a build.
-        _refs = json.load(open(r"N:\Claude Work\_typelib\profiles\garamont.json", encoding="utf-8"))["check_refs"].get(style, [])
-        _g = subprocess.run(PY + [r"N:\Claude Work\_typelib\check_glyphs.py", tpl, "--ref=" + ",".join(_refs)] + (["--italic"] if slant else []),
+        # (check_glyphs.py; report in <averages>/checks/). Never stops a build.
+        _refs = json.load(open(f"{S}/../configs/check_refs.json", encoding="utf-8")).get(style, [])
+        _g = subprocess.run(PY + [f"{S}/check_glyphs.py", tpl, "--ref=" + ",".join(_refs)] + (["--italic"] if slant else []),
                             capture_output=True, text=True, encoding="utf-8")
         res["glyph_checks"] = (_g.stdout.strip().splitlines() or [_g.stderr.strip()[-200:]])[-1]
     except Exception as _e:

@@ -1,18 +1,27 @@
-# Garamont revival, public repository: code, configs, transcriptions, fonts, notes and the two Berner specimens.
+# Garamont 1592, public repository: code, configs, transcriptions, fonts, documentation, specimen and the two Berner sheets.
+# Working notes and job starters stay local.
 # Large scans (source/books, UB_Frankfurt*), copyrighted literature (Additional Source Materials/), work files and
 # proofs stay local; SOURCES.md says where to get them.
 /*
 !/.gitignore
-!/*.md
+!/README.md
+!/DOCUMENTATION.md
+!/EXTENDING.md
+!/SOURCES.md
 !/LICENSE
 !/OFL.txt
 !/scripts/
+/scripts/*.ps1
+!/scripts/install_fonts.ps1
+/scripts/gen_catalogue.py
+/scripts/gen_specimen.py
+/scripts/word_test.vbs
+!/specimen/
 !/release/
 !/configs/
 !/transcriptions/
 !/fonts/
 /fonts/_*/
-!/fonts/_v6_candidate/
 !/source/
 /source/*
 !/source/specimens/

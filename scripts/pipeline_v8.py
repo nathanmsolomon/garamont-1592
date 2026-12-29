@@ -5,7 +5,7 @@ r"""Unattended rebuild after the deeper-band re-harvest (Nov 13 2026).
   3. back up work/bk6 and fonts/_v6_candidate; pack book_harvest_v8 into bk6 (same reject lists)
   4. rebuild sa_roman, sa_italic, cic_roman and cic_italic (run_size.py --reuse)
   5. proofs/v9/<face>.png against fonts/, and proofs/v9/g.png (the four g's beside p)
-Writes work/pipeline_v8_summary.json. Log: work/pipeline_v8.log.  (via resume_all.ps1)
+Writes work/pipeline_v8_summary.json. Log: work/pipeline_v8.log. 
 """
 import os, sys, json, time, shutil, subprocess
 

@@ -1,0 +1,135 @@
+#set page(paper: "a4", margin: (x: 18mm, y: 16mm), footer: context align(center, text(font: "Libertinus Serif", size: 8pt, fill: luma(110), counter(page).display())))
+#set par(justify: false, spacing: 0pt)
+#let lab(t) = text(font: "Libertinus Serif", style: "normal", size: 8pt, fill: rgb("#8a2b1d"), t)
+#align(center)[#text(font: "Garamont 1592 Parangon", size: 32pt)[Garamont 1592] #v(2mm) #text(font: "Garamont 1592 Cicero", style: "italic", size: 13pt)[Romans of Claude Garamont, italics of Robert Granjon]]
+#v(3mm)
+#text(font: "Libertinus Serif", size: 8.5pt)[Each font sets the text of its own block on Conrad Berner’s sheet of 1592, with its line breaks (from Isaiah 53 to 55, as the founder set it); torn passages, and lines with a letter the font lacks, are left out. First at the measured body, the size it printed at, then enlarged, with the Impression version below. Nothing is set in a fallback font.]
+#v(6mm)
+#lab[Parangon roman · Garamont · body 17.7 pt] #v(1.5mm)
+#block(breakable: false)[#set text(font: "Garamont 1592 Parangon", style: "normal", size: 17.7pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"Ipſe aute"#"m"#" vulneratus & propter preuaricationes no"#"ſt"#"ras" #linebreak()
+#"Attritus e"#"ſt" #linebreak()
+#"propter iniquitates no"#"ſt"#"ras,ca"#"ſt"#"igatio pacis no"#"ſt"#"ræ ſuper eum" #linebreak()
+#"Et liuor eius ſanitas fuit nobis. Omnes nos ſicu"#"t"#" oues erraui-" #linebreak()
+#"mus, vnuſquiſque ad viam ſua"#"m"#" Declinauit,& Iehouah con" #linebreak()
+#"iecit i"#"n"#" illum iniquitates omnium no"#"ſt"#"rum. Oppre"#"ſſ"#"us fui"#"t"#"," #linebreak()
+#"& ipſe affli"#"ct"#"us,& non Aperuit os ſuu"#"m"#". Sicut agnus ad" #linebreak()
+#"tus e"#"ſt"#",et velut ouis coram tondente ſe obm."]
+#v(3mm)
+#block(breakable: false)[#lab[23.9 pt] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Parangon", style: "normal", size: 23.9pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"Attritus e"#"ſt"#" propter iniquitates no"#"ſt"#"ras,ca"#"ſt"#"igatio pacis no"#"ſt"#"ræ ſuper eum Et liuor"]
+#v(1.5mm) #lab[Impression] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Parangon Imp", style: "normal", size: 23.9pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"Attritus e"#"ſt"#" propter iniquitates no"#"ſt"#"ras,ca"#"ſt"#"igatio pacis no"#"ſt"#"ræ ſuper eum Et liuor"]]
+#v(7mm)
+#lab[Parangon italic · Granjon · body 17.7 pt] #v(1.5mm)
+#block(breakable: false)[#set text(font: "Garamont 1592 Parangon", style: "italic", size: 17.7pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#text(features: ("swsh",))[#"N"]#"ec aperuit os ſuum. A carcere & iudicio ſublatus e"#"ſt"#":& Gene" #linebreak()
+#"uaricationem populi "#text(features: ("swsh",))[#"M"]#"ei plaga fuit ei.Et dedit cum impijs ſepul" #linebreak()
+#"turam eius, & cum diuite in Morte ſua:Quamuis iniquitatem" #linebreak()
+#"non fecerit,Nec dolus fuerit in ore eius. Jehouah "#text(features: ("swsh",))[#"A"]#"utem voluit" #linebreak()
+#"crificium pro deli"#"ct"#"o "#text(features: ("swsh",))[#"A"]#"nima eius."]
+#v(3mm)
+#block(breakable: false)[#lab[23.9 pt] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Parangon", style: "italic", size: 23.9pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"uaricationem populi "#text(features: ("swsh",))[#"M"]#"ei plaga fuit ei.Et dedit cum impijs ſepul turam eius, & cum"]
+#v(1.5mm) #lab[Impression] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Parangon Imp", style: "italic", size: 23.9pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"uaricationem populi "#text(features: ("swsh",))[#"M"]#"ei plaga fuit ei.Et dedit cum impijs ſepul turam eius, & cum"]]
+#v(7mm)
+#lab[S. Augustin roman · Garamont · body 13.3 pt] #v(1.5mm)
+#block(breakable: false)[#set text(font: "Garamont 1592 S. Augustin", style: "normal", size: 13.3pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"Ad dexteram enim & "#"ſi"#"ni"#"ſt"#"ram dilataberis, ſemen quo"#"q"#"; tuum Gentes hæredi" #linebreak()
+#"tate accipiet,& ciuitates" #linebreak()
+#"deſolatas inhabitabit. Ne timeas,quia non a"#"ffi"#"cieris pudore, nec erubeſces,Quia" #linebreak()
+#"non a"#"ffi"#"cieris ignominia: pudoris enim adoleſcentiæ tuæ obliuiſceris." #linebreak()
+#"tuus,e"#"ſt"#" fa"#"ct"#"or tuus, Jehouah exercitum nomen eius:Et redemptor tuus," #linebreak()
+#"San"#"ct"#"us Iſraelis,Deus vniuerſæ terræ vocatur."]
+#v(3mm)
+#block(breakable: false)[#lab[20 pt] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 S. Augustin", style: "normal", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"tate accipiet,& ciuitates deſolatas inhabitabit. Ne timeas,quia non a"#"ffi"#"cieris pudore, nec erubeſces,Quia"]
+#v(1.5mm) #lab[Impression] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 S. Augustin Imp", style: "normal", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"tate accipiet,& ciuitates deſolatas inhabitabit. Ne timeas,quia non a"#"ffi"#"cieris pudore, nec erubeſces,Quia"]]
+#v(7mm)
+#lab[S. Augustin italic · Granjon · body 13.3 pt] #v(1.5mm)
+#block(breakable: false)[#set text(font: "Garamont 1592 S. Augustin", style: "italic", size: 13.3pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"Quum rependata fueris,dixit Deus tuus. "#text(features: ("swsh",))[#"M"]#"omento paruo dereliqui te, at in Miſeratio-" #linebreak()
+#"In miſericordia ſempiterna "#text(features: ("swsh",))[#"M"]#"iſertus ſum tui, dixit Redemptor tuus Iehouah."]
+#v(3mm)
+#block(breakable: false)[#lab[20 pt] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 S. Augustin", style: "italic", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"In miſericordia ſempiterna "#text(features: ("swsh",))[#"M"]#"iſertus ſum tui, dixit Redemptor tuus Iehouah. Quum rependata fueris,dixit"]
+#v(1.5mm) #lab[Impression] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 S. Augustin Imp", style: "italic", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"In miſericordia ſempiterna "#text(features: ("swsh",))[#"M"]#"iſertus ſum tui, dixit Redemptor tuus Iehouah. Quum rependata fueris,dixit"]]
+#v(7mm)
+#lab[Cicero roman · Garamont · body 11.3 pt] #v(1.5mm)
+#block(breakable: false)[#set text(font: "Garamont 1592 Cicero", style: "normal", size: 11.3pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"Nam vt aquæ Noha hoc michi,cui iuraui quod non tran"#"ſi"#"rent aquæ Noha vltra ſuper ter" #linebreak()
+#"ram, "#"ſi"#"c iuraui quod non iraſcar contra te," #linebreak()
+#"nec in crepabo te Montes enim mouebunt ſeſe,& colles metabunt miſericordia autem mea" #linebreak()
+#"à te non recedet, & fœdus pacis meæ non nutabit dixit miſerator tuus Pauper" #linebreak()
+#"cula in turbine verſans Non accepit conſolationem,en ego iacere faciam in Carbunculis la" #linebreak()
+#"pides tuos, & fundabo te in ſapphiris,"]
+#v(3mm)
+#block(breakable: false)[#lab[20 pt] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Cicero", style: "normal", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"ram, "#"ſi"#"c iuraui quod non iraſcar contra te, nec in crepabo te Montes enim mouebunt ſeſe,& colles metabunt"]
+#v(1.5mm) #lab[Impression] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Cicero Impression", style: "normal", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"ram, "#"ſi"#"c iuraui quod non iraſcar contra te, nec in crepabo te Montes enim mouebunt ſeſe,& colles metabunt"]]
+#v(7mm)
+#lab[Cicero italic · Granjon · body 11.3 pt] #v(1.5mm)
+#block(breakable: false)[#set text(font: "Garamont 1592 Cicero", style: "italic", size: 11.3pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"Et ponam ex "#text(features: ("swsh",))[#"M"]#"argaricis fene"#"ſt"#". tuas,& portas tuas ex lapidibus carbunculi, Atque omnem ter" #linebreak()
+#"minum tuum lapidibus de"#"ſi"#"derabilibus.Vni" #linebreak()
+#"fundaberis,longe aberis ab oppre"#"ſſi"#"one,quia "#text(features: ("swsh",))[#"N"]#"on timebis eam.& à contritione quia non appropin" #linebreak()
+#"quabit tibi. En congregando congregabit ſe populus contra te abſque Me. quiſquis congregaue" #linebreak()
+#"rit ſe tecum contra te cadet."]
+#v(3mm)
+#block(breakable: false)[#lab[20 pt] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Cicero", style: "italic", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"minum tuum lapidibus de"#"ſi"#"derabilibus.Vni fundaberis,longe aberis ab oppre"#"ſſi"#"one,quia "#text(features: ("swsh",))[#"N"]#"on timebis"]
+#v(1.5mm) #lab[Impression] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Cicero Impression", style: "italic", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"minum tuum lapidibus de"#"ſi"#"derabilibus.Vni fundaberis,longe aberis ab oppre"#"ſſi"#"one,quia "#text(features: ("swsh",))[#"N"]#"on timebis"]]
+#v(7mm)
+#lab[Garamond roman · Garamont · body 9.4 pt] #v(1.5mm)
+#block(breakable: false)[#set text(font: "Garamont 1592 Garamond", style: "normal", size: 9.4pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"Ecce ego creaui fabrum ferrarium in igne primas, & proferentem in"#"ſt"#"rumentum in opus ſuum," #linebreak()
+#"& ego inquam creaui va"#"ſt"#"atorem ad rdendum. Omne in"#"ſt"#"ru" #linebreak()
+#"mentum quod formabitur contra te,in proſperabitur,& linguam quæ ſurget contra tein iudicium" #linebreak()
+#"condemnabis, hæc e"#"ſt"#" hæreditas ſeruorum Iehouah, & in "#"ſt"#"itia vorum a me e"#"ſt"#", dixit Iehouah."]
+#v(3mm)
+#block(breakable: false)[#lab[20 pt] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Garamond", style: "normal", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"& ego inquam creaui va"#"ſt"#"atorem ad rdendum. Omne in"#"ſt"#"ru mentum quod formabitur contra te,in proſperabitur,&"]
+#v(1.5mm) #lab[Impression] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Garamond Imp", style: "normal", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"& ego inquam creaui va"#"ſt"#"atorem ad rdendum. Omne in"#"ſt"#"ru mentum quod formabitur contra te,in proſperabitur,&"]]
+#v(7mm)
+#lab[Garamond italic · Granjon · body 9.4 pt] #v(1.5mm)
+#block(breakable: false)[#set text(font: "Garamont 1592 Garamond", style: "italic", size: 9.4pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"ſitientes venite ad aquas etiam vos quibus non e"#"ſt"#" argentum, venite inquam, venite abſque argento &" #linebreak()
+#"llo pretio vinum & lac. Quare appenditis argentum in" #linebreak()
+#"panem & laborem ve"#"ſt"#"rum in id quod ſaturare non pote"#"ſt"#", audite audende me,& comedite bonum,dele"#"ct"#"abi" #linebreak()
+#"urque in pinguedine anima ve"#"ſt"#"ra. Inclinate aurem ve"#"ſt"#"ram, & venite ad me, audite, & viuet anima ve"#"ſt"#"ra,"]
+#v(3mm)
+#block(breakable: false)[#lab[20 pt] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Garamond", style: "italic", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"llo pretio vinum & lac. Quare appenditis argentum in panem & laborem ve"#"ſt"#"rum in id quod ſaturare non"]
+#v(1.5mm) #lab[Impression] #v(1mm) #block(breakable: false)[#set text(font: "Garamont 1592 Garamond Imp", style: "italic", size: 20pt, hyphenate: false, features: ("liga", "hlig", "dlig"), top-edge: "ascender", bottom-edge: "descender")
+#set par(leading: 0pt)
+#"llo pretio vinum & lac. Quare appenditis argentum in panem & laborem ve"#"ſt"#"rum in id quod ſaturare non"]]
+#v(7mm)

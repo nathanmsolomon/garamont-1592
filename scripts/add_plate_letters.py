@@ -1,7 +1,7 @@
-r"""Provisional letters from Vervliet's Conspectus plates, added to the romans (Nov 24 2026, user's go-ahead:
+r"""Provisional letters from Vervliet's Conspectus plates, added to the romans (Nov 24 2026
 "yes" to single plate impressions, romans first, marked provisional).
 
-Each letter a face lacks is taken from ONE impression on a plate that matched the face (VERVLIET.md):
+Each letter a face lacks is taken from ONE impression on a plate that matched the face (DOCUMENTATION.md):
   cic_roman  <- 73a (Pica Roman B, matrix proof; IoU with the sheet 0.807)
   sa_roman   <- 97b (English-sized Roman B, matrix proof; 0.789)
   ga_roman   <- 45a (Long Primer Roman C, matrix proof; 0.791)
@@ -34,10 +34,10 @@ FACES = {
     "ga_roman": ("v045a_ga_roman", "work/ga_roman_result.json", "configs/ga_roman.json",
                  "!(0123456789:;?ABCDFGHKLMNOPQRSTVXYZjklyz)’"),  # no -: plate 45's dashes sit on the baseline (rules?)
 }
-# Dec 11 2026 (user: "Yes, add them"): the Parangon plates DO have matrix alphabets (128b, 298b; the Nov 25 note
+# Dec 11 2026: the Parangon plates DO have matrix alphabets (128b, 298b; the Nov 25 note
 # was wrong), and the Garamond italic gets its plate 250a. Italic plate letters are sheared upright by the face's
 # slant first (the sheet averages are traced upright and build.py leans them), and borrow italic spacing.
-# The Parangon italic plate has no plain T: its swash T is used (user: "the swash T looks good"); ) is a turned ( as before.
+# The Parangon italic plate has no plain T: its swash T is used; ) is a turned ( as before.
 FACES.update({
     "par_roman": ("v128b_par_roman", "work/par_roman_result.json", "configs/par_roman.json",
                   "BCFGHKLMNPQRTVXYZjkxyz0123456789;:?!()’"),

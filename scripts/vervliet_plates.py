@@ -1,6 +1,6 @@
-r"""Letters from Vervliet's Conspectus plates, scored against our faces (Nov 24 2026, user's go-ahead).
+r"""Letters from Vervliet's Conspectus plates, scored against our faces (Nov 24 2026).
 
-Source: the 600 dpi scans in N:\Claude Work\French Renaissance Printing (plates reproduced at actual size).
+Source: the 600 dpi scans of H. D. L. Vervliet, French Renaissance Printing Types: A Conspectus, 2010 (plates reproduced at actual size).
 Specs: configs/vervliet_plates.json (one entry per alphabet; boxes in the coordinates of a 1100-px-wide copy).
 
 For each alphabet:
@@ -25,7 +25,7 @@ import cv2
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-SRC = r"N:\Claude Work\French Renaissance Printing"
+SRC = os.environ.get("VERVLIET_SCANS", os.path.join(ROOT, "..", "French Renaissance Printing"))   # own scans of the plates; not in the repository
 OUT = os.path.join(ROOT, "work", "vervliet")
 SPEC = os.path.join(ROOT, "configs", "vervliet_plates.json")
 TPL = {"cic_roman": "cic_roman_avg3", "cic_italic": "cic_italic_avg3c", "sa_roman": "sa_roman_avg3c",

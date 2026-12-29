@@ -121,12 +121,12 @@ def recover_hairlines(a, mask, thr):
 
 
 def _drop_gap_fills(mask, full, max_contact=0.35):
-    """Dec 4 2026 (the user's "diamonds"): where two strokes nearly touch, the grey gap between
+    """Dec 4 2026 (the ink "diamonds"): where two strokes nearly touch, the grey gap between
     them is lens-shaped, so hairline recovery filled it with a diamond of ink, bridging the
     strokes or capping one with a point. Keep an added piece only if it meets the letter at its
     ends (a real faint stroke: a broken C top, a faint serif or tail), not along its sides (a
     wedge in a crotch): at most max_contact of the piece's outline may touch the letter.
-    Same code as _typelib/build.py."""
+    Same code as in the other revivals."""
     add = full & ~mask
     if not add.any():
         return full
@@ -434,7 +434,7 @@ def main():
                            typographicFamily=fam, typographicSubfamily=style,
                            uniqueFontIdentifier=fam + " 0.1",
                            fullName=f"{fam} {style}", psName=fam.replace(" ", "") + "-" + style.replace(" ", ""),
-                           version="Version 0.100",
+                           version="Version 1.000",
                            description=("Reconstructed from the Egenolff-Berner specimens of 1592 and "
                                         "1622 (UB Frankfurt am Main, 400 ppi). "
                                         "Romans by Claude Garamont, italics by Robert Granjon, as the "

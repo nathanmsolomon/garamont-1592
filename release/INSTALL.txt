@@ -21,8 +21,10 @@ which keeps more of the printed look. Some programs shorten "Impression" to "Imp
 Long s: type the character, or turn on Historical Forms. Swash capitals in the Parangon,
 S. Augustin and Cicero italics: Swash, Stylistic Alternates or Stylistic Set 1.
 
-Version 0.100 is a preview. Some characters are stand-ins (J set as I, W as VV, and
-others): COVERAGE.md lists them. Spacing is still uneven in places.
+The second form of & in the S. Augustin, Cicero and Garamond italics, and of m, n and t in the
+Parangon roman: Stylistic Set 2.
+
+Some characters are stand-ins (J set as I, W as VV, and others): COVERAGE.md lists them.
 
 Licence: SIL Open Font License 1.1 (OFL.txt), Reserved Font Name "Garamont 1592".
 Source: https://github.com/nathanmsolomon/garamont-1592

@@ -169,7 +169,7 @@ def main():
                     str(crop.shape[1]), str(crop.shape[0]), os.path.join(d, "line.txt"), avg, d] + extra
         jobs.append((li, L, x0, y0, d, cmd))
     from concurrent.futures import ThreadPoolExecutor
-    # below-normal priority (user, Nov 25: the harvest is the one job that runs for weeks): it takes the idle
+    # below-normal priority (the harvest is the one job that runs for weeks): it takes the idle
     # cores without slowing anything interactive, so 4 per worker (8 on this 8-core machine) costs nothing
     low = getattr(subprocess, "BELOW_NORMAL_PRIORITY_CLASS", 0)
     with ThreadPoolExecutor(max_workers=max(1, int(os.environ.get("GARAMONT_ALIGN_JOBS", "4")))) as ex:

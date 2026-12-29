@@ -1,24 +1,24 @@
 r"""Download, read and harvest the MDZ books picked by the screening (Nov 11 2026).
 
 The list (work/mdz_full_list.json, rebuilt here when missing books are added) is: the 25
-editions the user chose first (13 S. Augustin, 12 Cicero), then every other unique edition
+editions chosen first (13 S. Augustin, 12 Cicero), then every other unique edition
 with a roman screen score >= 0.60 whose line pitch at BSB's usual 300 ppi falls in the
 S. Augustin (88-99.5 mm / 20 lines) or Cicero (78-85.5) class, best score first: 170 books.
 Harvesting only gathers evidence; which books feed the fonts is decided separately.
 
 Usage: python -I -X utf8 scripts/mdz_full.py [--max-pages 0] [--workers 2 --worker 0|1]
-(0 pages = whole volume, the default; detached: scripts/resume_all.ps1)   Restartable: every step
+(0 pages = whole volume, the default)   Restartable: every step
 skips work already done.
-Nov 17 2026 (user's go-ahead): OCR goes through _typelib/kraken_batch.py (8 pages per Kraken
+Nov 17 2026: OCR goes through kraken_batch.py (8 pages per Kraken
 launch; benchmarked Nov 11 at ~3.5x faster with identical output), and the list is split between
 --workers processes: worker k takes the books whose list position % workers == k. Each worker
 has its own status file (work/mdz_full_status_w<k>.json) and ends its part with
-"WORKER <k> DONE" in the shared log; resume_all.ps1 restarts each worker separately.
+"WORKER <k> DONE" in the shared log; each worker restarts separately.
 
 Per book, in list order:
   1. pages: every canvas (or --max-pages spread over 5-95% of the volume) -> source/books/mdz/<bsb id>/p<NNNN>.jpg (NNNN = canvas index, as the samples)
   2. OCR as overnight.py phase 1, with ligocr_v6 directly: Kraken segmentation + McCATMuS
-     -> <page>_mc.xml, then ligocr_v6 -> <page>_v6.xml, in N:\SimTools\_tmp\ocr\mdz_<bsb id>\
+     -> <page>_mc.xml, then ligocr_v6 -> <page>_v6.xml, in the OCR work folder id>\
   3. harvest (rerun_v6.phase2) against the cleaned sheet templates of the book's size
      (reharvest_v7.py's fill lists) -> work/book_harvest_mdz/mdz_<bsb id>_<face>/
 Log: work/mdz_full.log. Status: work/mdz_full_status.json.
@@ -33,7 +33,7 @@ def load(name, path):
 r7 = load("reharvest_v7", os.path.join(ROOT, "scripts", "reharvest_v7.py"))
 hu = load("harvest_ufm", os.path.join(ROOT, "scripts", "harvest_ufm.py"))
 rv, ov = r7.rv, r7.ov
-sys.path.insert(0, r"N:\Claude Work\_typelib")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kraken_batch  # noqa: E402
 
 SRC = os.path.join(ROOT, "source", "books", "mdz")
@@ -122,7 +122,7 @@ def ocr(bid, files):
                 status(book=bid, step="ocr", page=n0 + k, of=len(files))
             except ValueError:
                 pass
-    # Nov 24 2026 (user's go-ahead): GPU, and segmentation without the McCATMuS reading the harvest never uses;
+    # Nov 24 2026: GPU, and segmentation without the McCATMuS reading the harvest never uses;
     # ~36 s/page instead of ~110, same lines and text (see kraken_batch.read_pages)
     kraken_batch.read_pages(todo, rv.V6, suffix="_v6", batch=8, device="cuda:0", log=blog, mc_read=False)
     for img in todo:                                   # keep the old fail marker the rest of the job knows
@@ -166,7 +166,7 @@ def harvest(bid, face):
 
 
 def book_list():
-    """The user's 25 first, then every other screened edition of either size, best first."""
+    """The chosen 25 first, then every other screened edition of either size, best first."""
     import re
     lp = os.path.join(ROOT, "work", "mdz_full_list.json")
     sel = json.load(open(lp, encoding="utf-8"))
@@ -236,7 +236,7 @@ MIN_FREE_GB = 8
 
 
 def drop_ocr_copies(bid):
-    """Dec 8 2026 (user's OK): once a book is harvested, delete the page-scan copies Kraken read in the OCR
+    """Dec 8 2026: once a book is harvested, delete the page-scan copies Kraken read in the OCR
     folder; the originals stay in source/books/mdz/<bid>, and the ALTO XML stays. To harvest the book again,
     copy the .jpg files back from source first (ocr() does this for any page without its XML)."""
     d = os.path.join(ov.OCR, f"mdz_{bid}")

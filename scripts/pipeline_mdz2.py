@@ -1,4 +1,4 @@
-r"""Second Munich (MDZ) supplement for the Cicero fonts (user's go-ahead, Nov 24 2026).
+r"""Second Munich (MDZ) supplement for the Cicero fonts.
 
 Only the letters eye-checked on work/vet_mdz/*.png (Nov 21 and Nov 24) go in. Each book has a whitelist,
 and every other label in its harvest is rejected:
@@ -11,8 +11,8 @@ Steps:
   3. add them to "supp" in configs/v6/cic_{roman,italic}.json
   4. rebuild both faces (run_size.py --reuse) into fonts/_v6_candidate
   5. proofs/v11/<face>.png: the current fonts (= candidates before this run) against the new ones
-Writes work/pipeline_mdz2_summary.json. Log: work/pipeline_mdz2.log. Rerun-safe (in resume_all.ps1).
-fonts/ is not touched: swap only with the user's OK after a look at proofs/v11.
+Writes work/pipeline_mdz2_summary.json. Log: work/pipeline_mdz2.log. Rerun-safe.
+fonts/ is not touched: swap only after a look at proofs/v11.
 """
 import os, sys, json, time, shutil, subprocess
 

@@ -1,4 +1,4 @@
-r"""Test (Dec 10 2026, user's go-ahead): can the books make thinly attested letters BETTER, not just fill gaps?
+r"""Test (Dec 10 2026): can the books make thinly attested letters BETTER, not just fill gaps?
 
 Today a letter takes book impressions only if the 1592/1622 sheets show it 3 times or fewer (average.py RARE = 3).
 This rebuilds the Cicero roman with the books also helping letters the sheets show up to 10 times (f & v æ N q h)

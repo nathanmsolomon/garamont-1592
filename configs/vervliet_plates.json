@@ -1,5 +1,5 @@
 {
- "note": "Vervliet Conspectus plates (N:/Claude Work/French Renaissance Printing). box = [x0,y0,x1,y1] on a 1100-px-wide copy. rows = every text row in the box, top to bottom; null = not used (small capitals, ligatures, accents). seq: letters in printed order (space-separated tokens when a label has more than one character). prefix: label only the first len(seq) letters.",
+ "note": "Vervliet Conspectus plates (600 dpi scans, not in the repository). box = [x0,y0,x1,y1] on a 1100-px-wide copy. rows = every text row in the box, top to bottom; null = not used (small capitals, ligatures, accents). seq: letters in printed order (space-separated tokens when a label has more than one character). prefix: label only the first len(seq) letters.",
  "alphabets": [
   {
    "id": "v073a_cic_roman",
@@ -417,7 +417,7 @@
     870,
     980
    ],
-   "note": "298. Granjon's Paragon Italic [It 130], 1554, as cast from matrices MA 15 (added Dec 11 2026); no plain T: the swash T (4th of the last row) is used as T, user's choice Dec 11; the two swash rows labelled Dec 15 2026 (swash A B C D E G H J M N P R V Z, swash-tailed e m)",
+   "note": "298. Granjon's Paragon Italic [It 130], 1554, as cast from matrices MA 15 (added Dec 11 2026); no plain T: the swash T (4th of the last row) is used as T; the two swash rows labelled Dec 15 2026 (swash A B C D E G H J M N P R V Z, swash-tailed e m)",
    "rows": [
     {
      "seq": "A B C D E F G H I J K L M N O P Q R S V X Y Z"

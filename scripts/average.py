@@ -25,7 +25,7 @@ ONLY = os.environ.get("CASLON_ONLY_CHARS")   # re-average just these characters 
 
 
 
-# Dec 4 2026 (user approved via the Garamont session: "Yes, hand it over"): shape averaging.
+# Dec 4 2026: shape averaging.
 # GARAMONT_COMBINE=sdf (or TYPELIB_COMBINE=sdf) combines the registered impressions of every letter
 # with 2+ copies by averaging their signed distance fields instead of their ink: each impression is
 # binarized at its own Otsu level (tots), the distances (negative inside) are averaged and turned back
@@ -144,7 +144,7 @@ def main():
     primary_chars = set()
     primary_n = {}
     # letters the sheet shows only this often or less are strengthened with book
-    # impressions from confirmed same-cut sources (user's decision, Oct 21 2026)
+    # impressions from confirmed same-cut sources
     RARE = 3
     # fewest agreeing impressions for a letter that only the books supply (was 5 until Nov 11)
     MIN_BOOK = int(os.environ.get("GARAMONT_MIN_BOOK", "3"))
@@ -421,7 +421,7 @@ def main():
                 rejected = []
                 print(ch, "single impression verified by eye:", pick)
             elif len(stack) < MIN_BOOK:
-                # Nov 11 (user's decision, Garamont only): the floor is 3 agreeing impressions, not 5.
+                # Nov 11 (Garamont only): the floor is 3 agreeing impressions, not 5.
                 # A glyph on 3 or 4 still has to clear the agreement bar below.
                 print(ch, "book-only glyph dropped: n", len(stack), "agreement", round(agree, 3))
                 if thin:

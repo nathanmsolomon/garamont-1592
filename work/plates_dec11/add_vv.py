@@ -1,4 +1,4 @@
-"""W and w set as VV and vv (Dec 11 2026, user: "Yes, use VV and vv").
+"""W and w set as VV and vv.
 
 Garamont's founts had no W or w; printers set two V's (or v's) side by side. In every installed Garamont font that has
 no W (or w), a glyph is added that is exactly two copies of the face's own V (v): the second one starts at the first's

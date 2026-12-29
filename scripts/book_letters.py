@@ -10,7 +10,7 @@ their median size and averaged. The result is written like an average.py folder
 
 The labels come from the templates' shapes, so the averages lean towards them; the
 skeleton test still separates cuts, because each label's average keeps its own cut's
-drawing (checked with controls; see HANDOFF.md).
+drawing (checked with controls; see DOCUMENTATION.md).
 """
 import sys, os, json
 import numpy as np

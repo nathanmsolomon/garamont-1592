@@ -10,7 +10,7 @@ copyrighted literature are not in the repository; the lists below say how to get
 - `source/specimens/berner1622_UBFfm_10865369.jpg`: Johann Berner's 1622 specimen, same library, VD17 30:760659A.
   400 ppi.
 - The fonts (`fonts/`, `fonts/ttf/`), the scripts that measured them (`scripts/`, `work/*/`), the block configs
-  and transcriptions, and the working notes (`README.md`, `HANDOFF.md`, `VERVLIET.md`, `SURVEY.md`).
+  and transcriptions, and `DOCUMENTATION.md`.
 
 ## Not in the repository
 - **Archival TIFFs of both specimens** (lossless, the same pixels as the JPEGs; 908 MB): from UB Frankfurt on request,
@@ -20,7 +20,7 @@ copyrighted literature are not in the repository; the lists below say how to get
     feed the fonts are Fludd, *Utriusque Cosmi* 1617 (11104000), an Egenolff print of 1571 (10800759) and Bringer 1613,
     *De Judaeis* (260596).
   - Münchener DigitalisierungsZentrum (BSB): the books in `work/mdz_full_list.json` (bsb ids); the ones accepted
-    are named in `README.md` and `HANDOFF.md`.
+    are named in `DOCUMENTATION.md`, section 2.2.
   - e-rara: the Paris imprints in `work/erara_candidates.json`.
   - Gallica (BnF): Estienne, Wechel and Plantin printings, by their ark ids (Bible 1578 bd6t542815134, Budé
     btv1b550053658, Estienne 1540 btv1b86246398, 1544 btv1b8624628g, *Libri in officina* btv1b86158056, Eusebius
@@ -29,7 +29,7 @@ copyrighted literature are not in the repository; the lists below say how to get
   - H. D. L. Vervliet, *The Palaeotypography of the French Renaissance* (Brill, 2008): "The Young Garamont" and the
     body-size tables of "Early Paris Italics" and "The Italics of Robert Granjon".
   - H. D. L. Vervliet, *French Renaissance Printing Types: A Conspectus* (2010). Its matrix plates (nos. 43, 45, 73, 97,
-    128, 250, 268–282, 298) supplied the single-impression "plate letters" and the swashes; see `VERVLIET.md` and
-    `configs/vervliet_plates.json` for which letter came from which plate.
+    128, 250, 268–282, 298) supplied the single-impression "plate letters" and the swashes; see
+    `configs/provenance.json` for which letter came from which plate.
   - Paul Beaujon (Beatrice Warde), "The Garamond Types", *The Fleuron* V (1926).
   - James Mosley, "Garamond or Garamont", Typefoundry blog (2011).

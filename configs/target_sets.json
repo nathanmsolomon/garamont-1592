@@ -1,5 +1,5 @@
 {
- "note": "Realistic character targets per face (Nov 25 2026). required = the fount certainly had the sort: shown on the face's Vervliet matrix plate (complete alphabets struck from the surviving matrices) or on our sheets. attested = not on the plate but proved by our sheet or books (Frankfurt castings added sorts for the German market). optional = may have existed (another cutting, or a Frankfurt addition): accepted if found 3+ times, never counted as missing. excluded = no evidence it was cast; not sought. Letters, figures and punctuation only; ligatures, accents and alternates are tracked separately. Where an italic's cutting is unresolved (VERVLIET.md), required = what all its complete candidate plates share, optional = what only some have.",
+ "note": "Realistic character targets per face (Nov 25 2026). required = the fount certainly had the sort: shown on the face's Vervliet matrix plate (complete alphabets struck from the surviving matrices) or on our sheets. attested = not on the plate but proved by our sheet or books (Frankfurt castings added sorts for the German market). optional = may have existed (another cutting, or a Frankfurt addition): accepted if found 3+ times, never counted as missing. excluded = no evidence it was cast; not sought. Letters, figures and punctuation only; ligatures, accents and alternates are tracked separately. Where an italic's cutting is unresolved (DOCUMENTATION.md), required = what all its complete candidate plates share, optional = what only some have.",
  "faces": {
   "cic_roman": {
    "evidence": "Vervliet 73 (Pica Roman B, matrices MA 36a), confirmed: IoU 0.807 with the sheet",
@@ -31,7 +31,7 @@
   },
   "ga_roman": {
    "evidence": "Vervliet 45 (Long Primer Roman C, matrices MA 47): IoU 0.791 (43, Roman B: 0.754)",
-   "todo": "The ) is a turned ( from plate 45, which shows ( and [ but no ). Replace it with a genuine ) from books (or another plate) when found (user, Nov 25 2026). The hyphen is still missing: plate 45's three dashes sit near the baseline, so they may be rules rather than hyphens.",
+   "todo": "The ) is a turned ( from plate 45, which shows ( and [ but no ). Replace it with a genuine ) from books (or another plate) when found. The hyphen is still missing: plate 45's three dashes sit near the baseline, so they may be rules rather than hyphens.",
    "required": {"capitals": "ABCDEFGHIKLMNOPQRSTVXYZ", "lowercase": "abcdefghijklmnopqrstuvxyzſ", "figures": "0123456789", "punctuation": ",.;:?!()-&’"},
    "attested": "",
    "optional": {"chars": "JUWw", "why": "not on the plate; only if Frankfurt books show them"},

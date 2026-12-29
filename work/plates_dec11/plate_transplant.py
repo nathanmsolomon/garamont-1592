@@ -9,7 +9,7 @@ from fontTools.ttLib import TTFont
 from fontTools.pens.t2CharStringPen import T2CharStringPen
 from fontTools.pens.boundsPen import BoundsPen
 
-ROOT = r"N:/Claude Work/Garamont"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 NAME = {"par_roman": "Parangon{}-Roman", "par_italic": "Parangon{}-Italic", "ga_italic": "Garamond{}-Italic",
         "cic_italic": "Cicero{}-Italic", "sa_italic": "S.Augustin{}-Italic"}
 

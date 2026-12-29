@@ -2,11 +2,9 @@ r"""Read and harvest the Bringer 1613 pages (260596, Cicero) that overnight.py s
 it took only every 3rd page (Nov 5 2026).
 Safe to restart at any time: every step skips work already done.
 
-    python -I -X utf8 scripts/bringer_rest.py      (detached: start_bringer_rest.ps1)
-
-Step 1  per page, as overnight.py phase 1 but with ligocr_v6 directly (no v5 pass):
+    python -I -X utf8 scripts/bringer_rest.py        Step 1  per page, as overnight.py phase 1 but with ligocr_v6 directly (no v5 pass):
         Kraken segmentation + McCATMuS -> <page>_mc.xml, then ligocr_v6 -> <page>_v6.xml,
-        in N:\SimTools\_tmp\ocr\ufm_260596\.
+        in the OCR work folder.
 Step 2  rerun_v6.py phase 2, restricted to Bringer: harvest into
         work\book_harvest_v6\ufm_260596_cic_{roman,italic}\ (finished pages are skipped),
         then the contact sheets and counts.
@@ -15,7 +13,7 @@ Afterwards: repack work\bk6\br_cic_* (pack_book_v6.py) and rebuild both Cicero f
 """
 import os, sys, glob, json, shutil, subprocess, time, importlib.util
 
-LIG = r"N:\Claude Work\Ligature OCR"
+LIG = os.environ.get("LIGATURE_OCR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "Ligature OCR"))   # the ligature OCR model and its harvest scripts
 spec = importlib.util.spec_from_file_location("rerun_v6", os.path.join(LIG, "rerun_v6.py"))
 rv = importlib.util.module_from_spec(spec); spec.loader.exec_module(rv)
 ov = rv.ov

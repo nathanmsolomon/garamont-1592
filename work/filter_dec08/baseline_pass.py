@@ -1,4 +1,4 @@
-"""Dec 9 2026: put floating letters back on the baseline, in every Garamont font (user: "yes").
+"""Dec 9 2026: put floating letters back on the baseline, in every Garamont font.
 
 Many glyphs sit 13-110 units above the baseline because the impressions they were averaged from were
 registered to a misjudged line. Every letter here is one that stands on the line by design (no descender), so:
@@ -22,7 +22,7 @@ from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.recordingPen import DecomposingRecordingPen
 from PIL import Image, ImageDraw
 
-ROOT = r"N:/Claude Work/Garamont"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 OUT = os.path.join(ROOT, "fonts", "_baseline_candidate")
 SKIP = {"hyphen", "quoteright", "quoteleft", "asterisk", "colon", "semicolon", "period", "comma", "exclam",
         "quotesingle", "quotedbl", "parenleft", "parenright", "question", "bracketleft", "bracketright", "slash",

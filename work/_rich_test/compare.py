@@ -5,7 +5,7 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 from fontTools.ttLib import TTFont
 
-ROOT = r"N:/Claude Work/Garamont"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "work", "glyphfix_dec03"))
 from proof import draw_run  # noqa: E402
 

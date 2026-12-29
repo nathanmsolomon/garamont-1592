@@ -14,7 +14,7 @@ from the listing text):
   3. measure each page: dominant line pitch (px) by autocorrelation of the ink profile,
      and page size in px -> source/books/ufm/<id>/survey.json
 Logs to work/harvest_ufm.log, progress to work/harvest_ufm_status.json.
-Stops cleanly when the downloaded total passes --cap-gb or N: has < --min-free-gb free.
+Stops cleanly when the downloaded total passes --cap-gb or the drive has < --min-free-gb free.
 One request at a time with a pause between requests, to be polite to the library.
 """
 import sys, os, json, re, time, shutil, urllib.request, io

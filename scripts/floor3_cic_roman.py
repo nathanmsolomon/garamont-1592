@@ -1,4 +1,4 @@
-r"""Cicero roman rebuilt with the 3-impression floor (Nov 11 2026, user's decision: Garamont's
+r"""Cicero roman rebuilt with the 3-impression floor (Nov 11 2026Garamont's
 book-only letters need 3 agreeing impressions, not 5; average.py MIN_BOOK). pipeline_v7.py
 rebuilds sa_roman, sa_italic and cic_italic, which pick the new floor up by themselves; this
 does the fourth face, cic_roman (expected gain: J, 3 impressions), AFTER pipeline_v7 has finished,
@@ -9,9 +9,8 @@ so the two never write fonts/_v6_candidate at the same time.
   3. run_size.py configs/v6/cic_roman.json --reuse
   4. proofs/v7/cic_roman.png (fonts/ vs the new candidate)
 Writes work/floor3_cic_roman_summary.json; log work/floor3_cic_roman.log ("finished" on its last
-line when done). Nothing is swapped into fonts/: that needs the user's OK, as for v7.
-Usage: python -I -X utf8 scripts/floor3_cic_roman.py   (detached: scripts/resume_all.ps1 starts it)
-"""
+line when done). Nothing is swapped into fonts/: that is a separate step, as for v7.
+Usage: python -I -X utf8 scripts/floor3_cic_roman.py     """
 import os, sys, json, time, shutil, subprocess
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))

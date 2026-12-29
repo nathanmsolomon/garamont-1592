@@ -1,4 +1,4 @@
-r"""First Munich (MDZ) letters into the Cicero fonts (user's go-ahead, Nov 18 2026).
+r"""First Munich (MDZ) letters into the Cicero fonts.
 
 Only the letters eye-checked on work/vet_mdz/mdz_bsb11764429_*.png go in (a whitelist; every other
 label in that harvest is rejected, so nothing unchecked reaches the fonts):
@@ -10,7 +10,7 @@ Steps:
   3. add them to "supp" in configs/v6/cic_{roman,italic}.json
   4. rebuild cic_roman and cic_italic (run_size.py --reuse) into fonts/_v6_candidate
   5. proofs/v10/<face>.png: the previous candidate (v9, not yet swapped) against the new one
-Writes work/pipeline_mdz1_summary.json. Log: work/pipeline_mdz1.log. Rerun-safe (in resume_all.ps1).
+Writes work/pipeline_mdz1_summary.json. Log: work/pipeline_mdz1.log. Rerun-safe.
 """
 import os, sys, json, time, shutil, subprocess
 

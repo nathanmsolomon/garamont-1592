@@ -8,13 +8,13 @@ the <face>_avg3c copies without those glyphs, so ocr_harvest.py --fill locates t
 another size's template (scaled), and every fill list uses the cleaned copies too.
 
 Usage: python -I -X utf8 scripts/reharvest_v7.py <book: fl | eg | br>
-(detached: start_reharvest_v7.ps1)   Restartable: finished pages are skipped.
+  Restartable: finished pages are skipped.
 Out: work/book_harvest_v7/<ufm id>_<face>/ with contact sheets and counts, as rerun_v6.py.
 Log: work/reharvest_v7_<book>.log
 """
 import os, sys, time, importlib.util
 
-LIG = r"N:\Claude Work\Ligature OCR"
+LIG = os.environ.get("LIGATURE_OCR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "Ligature OCR"))   # the ligature OCR model and its harvest scripts
 spec = importlib.util.spec_from_file_location("rerun_v6", os.path.join(LIG, "rerun_v6.py"))
 rv = importlib.util.module_from_spec(spec); spec.loader.exec_module(rv)
 ov = rv.ov

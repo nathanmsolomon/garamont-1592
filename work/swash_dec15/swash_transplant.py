@@ -6,7 +6,7 @@ Existing GSUB features (liga, hist, hlig, smcp, c2sc) are kept: the new lookups 
 Usage: python -I -X utf8 swash_transplant.py [--dy=Parangon:units]  -> fonts/_swash_candidate/
 """
 import os, sys, copy
-sys.path.insert(0, r"N:/Claude Work/Garamont/work/plates_dec11")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "plates_dec11"))
 from plate_transplant import xmax_above
 from fontTools.ttLib import TTFont
 from fontTools.pens.t2CharStringPen import T2CharStringPen
@@ -15,7 +15,7 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 from fontTools.ttLib.tables import otTables as ot
 
-ROOT = r"N:/Claude Work/Garamont"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 OUT = os.path.join(ROOT, "fonts/_swash_candidate")
 NEW = {"Parangon": ["A.swsh" if False else None, "B.swsh", "C.swsh", "D.swsh", "E.swsh", "G.swsh", "H.swsh", "J.swsh",
                     "N.swsh", "P.swsh", "R.swsh", "V.swsh", "Z.swsh", "e.swsh", "m.swsh"],

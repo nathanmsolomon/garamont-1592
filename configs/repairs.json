@@ -1,0 +1,364 @@
+{
+ "cic_roman": {
+  "E": {
+   "from": "plate",
+   "figure": "73a",
+   "row": 0,
+   "index": 4
+  },
+  "m": {
+   "from": "copies"
+  },
+  "p": {
+   "from": "copies"
+  },
+  "w": {
+   "from": "copies"
+  },
+  "agrave": {
+   "from": "plate",
+   "figure": "73a",
+   "row": 4,
+   "index": 1
+  },
+  "quoteright": {
+   "from": "plate",
+   "figure": "73a",
+   "row": 7,
+   "index": 2
+  },
+  "I": {
+   "from": "plate",
+   "figure": "73a",
+   "row": 0,
+   "index": 8
+  },
+  "Y": {
+   "from": "plate",
+   "figure": "73a",
+   "row": 0,
+   "index": 21
+  }
+ },
+ "cic_italic": {
+  "ampersand.alt": {
+   "from": "copies"
+  },
+  "E": {
+   "from": "copies",
+   "note": "speck erased"
+  },
+  "M.swsh": {
+   "from": "copies",
+   "note": "specks erased"
+  },
+  "e": {
+   "from": "copies"
+  },
+  "f": {
+   "from": "plate",
+   "figure": "270a",
+   "row": 1,
+   "index": 5
+  },
+  "longs_t": {
+   "from": "plate",
+   "figure": "270a",
+   "row": 2,
+   "index": 20
+  },
+  "K": {
+   "from": "plate",
+   "figure": "270a",
+   "row": 0,
+   "index": 9
+  },
+  "k": {
+   "from": "copies"
+  },
+  "Y": {
+   "from": "plate",
+   "figure": "270a",
+   "row": 0,
+   "index": 20
+  },
+  "longs_longs_i": {
+   "from": "copies",
+   "note": "the t that followed it was erased"
+  }
+ },
+ "sa_roman": {
+  "I": {
+   "from": "plate",
+   "figure": "97b",
+   "row": 0,
+   "index": 7
+  },
+  "P": {
+   "from": "plate",
+   "figure": "97b",
+   "row": 0,
+   "index": 13
+  },
+  "p": {
+   "from": "plate",
+   "figure": "97b",
+   "row": 2,
+   "index": 13
+  },
+  "longs_i": {
+   "from": "plate",
+   "figure": "97b",
+   "row": 3,
+   "index": 15
+  },
+  "longs_longs": {
+   "from": "plate",
+   "figure": "97b",
+   "row": 3,
+   "index": 20
+  },
+  "C": {
+   "from": "copies"
+  },
+  "L": {
+   "from": "plate",
+   "figure": "97b",
+   "row": 0,
+   "index": 9
+  },
+  "seven": {
+   "from": "plate",
+   "figure": "97b",
+   "row": 6,
+   "index": 6
+  },
+  "agrave": {
+   "from": "plate",
+   "figure": "97b",
+   "row": 4,
+   "index": 1
+  }
+ },
+ "sa_italic": {
+  "ampersand.alt": {
+   "from": "plate",
+   "figure": "282a",
+   "row": 2,
+   "index": 4
+  },
+  "f": {
+   "from": "plate",
+   "figure": "282a",
+   "row": 1,
+   "index": 5
+  },
+  "h": {
+   "from": "plate",
+   "figure": "282a",
+   "row": 1,
+   "index": 7
+  },
+  "g": {
+   "from": "plate",
+   "figure": "282a",
+   "row": 1,
+   "index": 6
+  },
+  "s": {
+   "from": "plate",
+   "figure": "282a",
+   "row": 1,
+   "index": 17
+  },
+  "z": {
+   "from": "plate",
+   "figure": "282a",
+   "row": 1,
+   "index": 24
+  },
+  "k": {
+   "from": "plate",
+   "figure": "282a",
+   "row": 1,
+   "index": 9
+  },
+  "longs_longs_i": {
+   "from": "copies",
+   "copies": 10,
+   "note": "the letter that followed it was erased"
+  },
+  "N": {
+   "from": "plate",
+   "figure": "282a",
+   "row": 0,
+   "index": 13
+  },
+  "V": {
+   "from": "plate",
+   "figure": "282a",
+   "row": 0,
+   "index": 20
+  }
+ },
+ "ga_roman": {
+  "two": {
+   "from": "plate",
+   "figure": "45a",
+   "row": 6,
+   "index": 1
+  },
+  "v": {
+   "from": "plate",
+   "figure": "45a",
+   "row": 2,
+   "index": 16
+  },
+  "x": {
+   "from": "plate",
+   "figure": "45a",
+   "row": 2,
+   "index": 17
+  },
+  "ae": {
+   "from": "plate",
+   "figure": "45a",
+   "row": 3,
+   "index": 2
+  },
+  "six": {
+   "from": "plate",
+   "figure": "45a",
+   "row": 6,
+   "index": 5
+  },
+  "nine": {
+   "from": "plate",
+   "figure": "45a",
+   "row": 6,
+   "index": 8
+  },
+  "g": {
+   "from": "plate",
+   "figure": "45a",
+   "row": 2,
+   "index": 5
+  },
+  "E": {
+   "from": "plate",
+   "figure": "45a",
+   "row": 0,
+   "index": 4
+  },
+  "q": {
+   "from": "plate",
+   "figure": "45a",
+   "row": 5,
+   "index": 7,
+   "note": "body of the plate's q with tilde, tilde left out: the plate has no plain q and the sheets' q tails are clipped"
+  }
+ },
+ "ga_italic": {
+  "ampersand.alt": {
+   "from": "copies"
+  },
+  "longs_t": {
+   "from": "plate",
+   "figure": "250a",
+   "row": 2,
+   "index": 18
+  },
+  "X": {
+   "from": "plate",
+   "figure": "250a",
+   "row": 0,
+   "index": 20
+  },
+  "f": {
+   "from": "plate",
+   "figure": "250a",
+   "row": 1,
+   "index": 5
+  },
+  "k": {
+   "from": "plate",
+   "figure": "250a",
+   "row": 1,
+   "index": 9
+  },
+  "s": {
+   "from": "plate",
+   "figure": "250a",
+   "row": 1,
+   "index": 17
+  },
+  "l": {
+   "from": "plate",
+   "figure": "250a",
+   "row": 1,
+   "index": 10
+  }
+ },
+ "par_roman": {
+  "x": {
+   "from": "plate",
+   "figure": "128b",
+   "row": 1,
+   "index": 23
+  },
+  "n.alt": {
+   "from": "plate",
+   "figure": "128b",
+   "row": 7,
+   "index": 3
+  },
+  "f": {
+   "from": "copies",
+   "copies": 3
+  }
+ },
+ "par_italic": {
+  "E": {
+   "from": "plate",
+   "figure": "298b",
+   "row": 0,
+   "index": 4
+  },
+  "g": {
+   "from": "plate",
+   "figure": "298b",
+   "row": 1,
+   "index": 6
+  },
+  "j": {
+   "from": "plate",
+   "figure": "298b",
+   "row": 1,
+   "index": 9
+  },
+  "longs_t": {
+   "from": "plate",
+   "figure": "298b",
+   "row": 3,
+   "index": 15
+  },
+  "h": {
+   "from": "plate",
+   "figure": "298b",
+   "row": 1,
+   "index": 7
+  },
+  "E.swsh": {
+   "from": "plate",
+   "figure": "298b",
+   "row": 8,
+   "index": 4
+  },
+  "N.swsh": {
+   "from": "plate",
+   "figure": "298b",
+   "row": 9,
+   "index": 0
+  }
+ }
+}

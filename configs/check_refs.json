@@ -1,0 +1,14 @@
+{
+ "Roman": [
+  "../Caslon 1734/work/pica_roman_avg4",
+  "work/cic_roman_avgS",
+  "work/par_roman_avg3",
+  "work/ga_roman_avg3"
+ ],
+ "Italic": [
+  "../Caslon 1734/work/pica_italic_avg11",
+  "work/cic_italic_avgS",
+  "work/par_italic_avg3",
+  "work/sa_italic_avgS"
+ ]
+}

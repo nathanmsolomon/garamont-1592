@@ -1,7 +1,6 @@
 """Figures and punctuation from the same-body partner face (Dec 11 2026).
 
-User: "for characters, like commas, etc ... swap in the characters that would have been used respectively, in the
-fonts where none exist". A printer setting italic used the roman figures and points cast on the same body (and the
+A printer setting italic used the roman figures and points cast on the same body (and the
 other way round for a point only one of the pair has). Each font's 1000 units are its measured metal body, and the
 roman and italic of each size were measured on the same body (within 3 %), so the partner's outline and advance are
 copied unchanged: clean from clean, Impression from Impression. Only characters the font lacks are added.

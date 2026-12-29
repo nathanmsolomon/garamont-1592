@@ -1,4 +1,4 @@
-r"""Dec 15 2026 (user: "add the swash letters to all fonts"): swash sorts from the Vervliet matrix plates of the
+r"""Dec 15 2026: swash sorts from the Vervliet matrix plates of the
 cuttings that match our italics, built with add_plate_letters.py's machinery (weight matched to the face, italic
 sheared upright by the face slant).
 
@@ -17,7 +17,7 @@ Builds into work/swash_dec15/build (PLATE_OUT); swash_transplant.py then grafts 
 """
 import os, sys, json
 import numpy as np
-ROOT = r"N:/Claude Work/Garamont"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 os.environ["PLATE_OUT"] = "work/swash_dec15/build"
 os.makedirs(os.path.join(ROOT, "work/swash_dec15/build"), exist_ok=True)

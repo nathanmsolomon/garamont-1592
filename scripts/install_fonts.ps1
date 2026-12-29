@@ -1,7 +1,5 @@
-# Install (or update) the 16 Garamont TrueType fonts for the current Windows user.
-# TrueType, not the .otf: Word shows CFF fonts as Calibri. Per-user folder on C: (registrations of fonts on N: do not
-# load at sign-in). Run in a normal PowerShell, not from inside the Claude app (it sees a private copy of the
-# folder and registry). A font a program has open cannot be replaced: close Word etc. and run again.
+# Install (or update) the 16 Garamont 1592 TrueType fonts for the current Windows user (TrueType, not .otf: Word shows
+# CFF fonts as Calibri). Run in PowerShell. A font that a program has open cannot be replaced: close Word and run again.
 $ErrorActionPreference = 'Stop'
 $src = Join-Path $PSScriptRoot '..\fonts\ttf'
 $dst = Join-Path $env:LOCALAPPDATA 'Microsoft\Windows\Fonts'
