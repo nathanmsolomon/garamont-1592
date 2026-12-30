@@ -64,6 +64,9 @@ has each as a zip.
 
 ## Changes
 
+- **1.0.1** (December 2026): no letter changes its look. The W or w of three Impression fonts, two V's or v's set close, had
+  overlapping outlines, which could leave small gaps in cutting or engraving software; each is now one outline.
+  The box shown for a missing character is an open box again, not a black one.
 - **1.0** (December 2026): first full release. 63 badly formed glyphs rebuilt, from better copies or from the matrix castings;
   about twenty letters respaced; VV and vv set close, as one letter; the alternate &, m, n and t can be typed (Stylistic Set 2);
   the straight apostrophe works in every font.

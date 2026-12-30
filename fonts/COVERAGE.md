@@ -1,4 +1,4 @@
-# Coverage of Garamont 1592, version 1.000
+# Coverage of Garamont 1592, version 1.010
 
 Written by `scripts/release_garamont.py coverage` from the fonts. The Impression version of each font has the same characters.
 
